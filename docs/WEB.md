@@ -42,6 +42,8 @@ With Node.js 22 or later, run `node tools/offline.mjs`. Open `build/ArduChef.htm
 
 ## Publish to GitHub Pages
 
+The [social card](../web/assets/ArduChef-social.jpg) is ready for the repository’s **Settings → Social preview**. The site shares the same image through Open Graph and Twitter card tags in `web/index.html`. When hosting at a different address, update the canonical link and the absolute page and image URLs in that file. The [image prompt](social-card-prompt.json) uses the README banner as a reference.
+
 The [Pages workflow](../.github/workflows/pages.yml) is ready for a repository whose main branch is named `main`. Choose **Settings → Pages → Build and deployment → Source → GitHub Actions**. Then push to `main` or run **Publish ArduChef** from **Actions**. See [GitHub's guide to Pages workflows](https://docs.github.com/en/pages/getting-started-with-github-pages/using-custom-workflows-with-github-pages).
 
 The workflow checks the site, runs the tests, and publishes the contents of `web/` with the generated `ArduChef.html` alongside. The site uses relative URLs, including when served under a project name. To host elsewhere, copy `web/` as a directory with the same paths. Serve `.wasm` as `application/wasm`. The `.pack` files are gzip archives inside the application. Serve them as ordinary binary files so the browser can unpack and verify each download.

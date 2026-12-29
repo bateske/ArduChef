@@ -2,7 +2,7 @@ import {createServer} from 'node:http';
 import {readFile} from 'node:fs/promises';
 const types={
   css:'text/css', js:'text/javascript', html:'text/html', txt:'text/plain; charset=utf-8',
-  ttf:'font/ttf', webp:'image/webp', svg:'image/svg+xml', mp3:'audio/mpeg', wasm:'application/wasm',
+  ttf:'font/ttf', webp:'image/webp', jpg:'image/jpeg', svg:'image/svg+xml', mp3:'audio/mpeg', wasm:'application/wasm',
   bin:'application/octet-stream', pack:'application/octet-stream', glb:'model/gltf-binary', json:'application/json'
 };
 const port=Number(process.env.PORT||8055);

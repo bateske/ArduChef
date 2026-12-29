@@ -81,7 +81,8 @@ export function bundle(path, meta, fx, art) {
   const info = {
     schemaVersion:4, title, version:'1.1', author:'ArduChef', genre:'Utility',
     description:count+' recipes, a kitchen timer and '+slots+' personal recipe slots. A selects and B returns. Use USB sync to exchange recipes.',
-    license:'See credits.json and the included licenses', contributors:[], binaries:[binary]
+    license:'MIT for original ArduChef code only. See SOURCES.md, credits.json and the included licenses for other terms.',
+    contributors:[], binaries:[binary]
   };
   const files = [[binary.filename,readFileSync(path+'.hex')], ['cart.png',cartPng(art)]];
   if (fx) {
@@ -93,11 +94,12 @@ export function bundle(path, meta, fx, art) {
   }
   files.unshift(['info.json',Buffer.from(JSON.stringify(info,null,2)+'\n')]);
   files.push(
+    ['LICENSE',readFileSync('LICENSE')],
     ['Arduboy2-LICENSE.txt',readFileSync('deps/Arduboy2-master/LICENSE.txt')],
     ['DabFX-LICENSE.txt',readFileSync('deps/DabFX-LICENSE.txt')],
     ['credits.json',readFileSync('data/credits.json')]
   );
-  for (const file of ['docs/SOURCES.md','deps/GPL-2.txt','deps/LGPL-2.txt','deps/LGPL-2.1.txt','LICENSE']) {
+  for (const file of ['docs/SOURCES.md','deps/GPL-2.txt','deps/LGPL-2.txt','deps/LGPL-2.1.txt']) {
     if (existsSync(file)) files.push([file.split('/').at(-1),readFileSync(file)]);
   }
   const output = join(dirname(dirname(path)),name+'.arduboy');

@@ -88,6 +88,8 @@ for (const fx of [false,true]) {
     const info = JSON.parse(files.get('info.json'));
     assert.equal(info.schemaVersion,4);
     assert.equal(info.author,'ArduChef');
+    assert.match(info.license,/MIT for original ArduChef code only/);
+    assert.deepEqual(files.get('LICENSE'),readFileSync('LICENSE'));
     assert.equal(info.binaries.length,1);
     const [binary] = info.binaries;
     assert.equal(binary.device,fx ? 'ArduboyFX' : 'Arduboy');

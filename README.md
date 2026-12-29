@@ -48,4 +48,6 @@ Press **A** to open the book. Use **↑** and **↓** to turn pages and **B** to
 
 ---
 
+The [MIT License](LICENSE) covers ArduChef’s original code only. [Recipes](docs/SOURCES.md), artwork, audio and [third-party components](BUILDING.md#third-party-components) keep their own terms.
+
 [Cooking with ArduChef](docs/GUIDE.md) · [Where the recipes come from](docs/SOURCES.md) · [Downloads](https://github.com/bateske/ArduChef/releases/latest) · [Behind the scenes](BUILDING.md) · [Back to the top](#readme-top)

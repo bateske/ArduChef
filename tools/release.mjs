@@ -4,7 +4,7 @@ import {createHash} from 'node:crypto';
 import './verify.mjs';
 // Keep the standalone cookbook in step with the site, including new media.
 await import('./offline.mjs');
-const paths=['README.md','BUILDING.md','package.json','.gitattributes','.gitignore','.github/workflows/pages.yml','data/recipes.jsonl','data/credits.json',
+const paths=['LICENSE','README.md','BUILDING.md','package.json','.gitattributes','.gitignore','.github/workflows/pages.yml','data/recipes.jsonl','data/credits.json',
   'build/ArduChef.html','build/manifest.json','build/SHA256SUMS.txt'];
 for(const file of ['build/ArduChef.mp4','build/ArduChef-intro.mp4','build/Meet-Biscuit.mp4','build/Playtime.mp4','build/Yarn.mp4'])if(existsSync(file))paths.push(file);
 for(const root of ['art','docs','src','web','tools','tests','deps'])walk(root);

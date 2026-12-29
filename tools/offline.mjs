@@ -55,9 +55,13 @@ function inlineStyle(file) {
     (_,path)=>'url("'+dataURL(path)+'")');
   return '<style>'+css+'</style>';
 }
-const licenses=['Fredoka-OFL.txt','Nunito-OFL.txt','Arduboy2-LICENSE.txt','emulator/LICENSE.txt','three-LICENSE.txt']
-  .map(file=>source('vendor/'+file)).join('\n')+
-  '\n'+read('docs/CART.md','utf8').split('## Arduboy Webtools attribution').pop();
+const licenses=[
+  'ArduChef original code only. Recipes, artwork, audio and third-party components keep their own terms.',
+  read('LICENSE','utf8'),
+  ...['Fredoka-OFL.txt','Nunito-OFL.txt','Arduboy2-LICENSE.txt','emulator/LICENSE.txt','three-LICENSE.txt']
+    .map(file=>source('vendor/'+file)),
+  read('docs/CART.md','utf8').split('## Arduboy Webtools attribution').pop()
+].join('\n').replaceAll('\r\n','\n');
 let template=source('index.html');
 for(const file of ['style.css','tour.css']) {
   const tag='<link rel="stylesheet" href="'+file+'">';
