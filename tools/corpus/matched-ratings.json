@@ -1,0 +1,8634 @@
+{
+ "banana bread": [
+  3400,
+  16932.5
+ ],
+ "oatmeal raisin cookies": [
+  1848,
+  9216
+ ],
+ "chicken noodle soup": [
+  734,
+  3640.5
+ ],
+ "mexican rice": [
+  894,
+  4435.5
+ ],
+ "peanut butter cookies": [
+  841,
+  4120.5
+ ],
+ "roasted asparagus": [
+  627,
+  3134
+ ],
+ "chocolate chip cookies": [
+  960,
+  4614
+ ],
+ "chicken pot pie": [
+  1165,
+  5760.5
+ ],
+ "meatloaf": [
+  743,
+  3610
+ ],
+ "spaghetti carbonara": [
+  25,
+  115
+ ],
+ "risotto alla milanese": [
+  3,
+  15
+ ],
+ "ratatouille": [
+  94,
+  455.5
+ ],
+ "french onion soup": [
+  392,
+  1922
+ ],
+ "borscht": [
+  13,
+  59
+ ],
+ "miso soup": [
+  14,
+  67
+ ],
+ "guacamole": [
+  290,
+  1411
+ ],
+ "spanish tortilla": [
+  10,
+  50
+ ],
+ "moussaka": [
+  111,
+  545
+ ],
+ "basil pesto": [
+  168,
+  834
+ ],
+ "tacos al pastor": [
+  4,
+  17
+ ],
+ "menemen": [
+  2,
+  10
+ ],
+ "butter chicken": [
+  256,
+  1238
+ ],
+ "katsudon": [
+  20,
+  100
+ ],
+ "pad thai": [
+  59,
+  256
+ ],
+ "tiramisu": [
+  203,
+  989
+ ],
+ "gazpacho": [
+  69,
+  335.5
+ ],
+ "lomo saltado": [
+  2,
+  10
+ ],
+ "mapo tofu": [
+  1,
+  5
+ ],
+ "coq au vin": [
+  41,
+  202
+ ],
+ "kasespatzle": [
+  4,
+  14
+ ],
+ "bibimbap": [
+  2,
+  10
+ ],
+ "souvlaki": [
+  85,
+  419
+ ],
+ "chicken biryani": [
+  18,
+  86
+ ],
+ "shoyu ramen": [
+  1,
+  5
+ ],
+ "sauerbraten": [
+  32,
+  151
+ ],
+ "bucatini allamatriciana": [
+  3,
+  15
+ ],
+ "shakshuka": [
+  11,
+  50
+ ],
+ "hummus": [
+  430,
+  2109.5
+ ],
+ "harira": [
+  4,
+  19
+ ],
+ "goulash": [
+  107,
+  485
+ ],
+ "fish and chips": [
+  96,
+  478.5
+ ],
+ "shepherds pie": [
+  306,
+  1406.5
+ ],
+ "bacalhau bras": [
+  2,
+  10
+ ],
+ "chimichurri": [
+  91,
+  453
+ ],
+ "nasi goreng": [
+  26,
+  127
+ ],
+ "chicken adobo": [
+  30,
+  130
+ ],
+ "sinigang": [
+  1,
+  5
+ ],
+ "koshari": [
+  42,
+  210
+ ],
+ "tabbouleh": [
+  45,
+  207
+ ],
+ "new england clam chowder": [
+  103,
+  506.5
+ ],
+ "buffalo wings": [
+  65,
+  321.5
+ ],
+ "pizza margherita": [
+  20,
+  98
+ ],
+ "palak paneer": [
+  14,
+  70
+ ],
+ "samosa": [
+  6,
+  30
+ ],
+ "chiles rellenos": [
+  36,
+  169
+ ],
+ "pozole rojo": [
+  3,
+  15
+ ],
+ "roti canai": [
+  1,
+  4
+ ],
+ "stamppot": [
+  1,
+  5
+ ],
+ "ropa vieja": [
+  5,
+  22
+ ],
+ "moros y cristianos": [
+  1,
+  4
+ ],
+ "jerk chicken": [
+  29,
+  140
+ ],
+ "jollof rice": [
+  5,
+  24
+ ],
+ "arepas": [
+  8,
+  32
+ ],
+ "quiche lorraine": [
+  118,
+  578.5
+ ],
+ "tempura": [
+  3,
+  12
+ ],
+ "okonomiyaki": [
+  11,
+  55
+ ],
+ "baklava": [
+  136,
+  670
+ ],
+ "spanakopita": [
+  54,
+  266
+ ],
+ "patatas bravas": [
+  6,
+  27
+ ],
+ "sarmale": [
+  1,
+  5
+ ],
+ "mamaliga": [
+  2,
+  10
+ ],
+ "shopska salad": [
+  4,
+  18
+ ],
+ "irish stew": [
+  20,
+  97
+ ],
+ "soda bread": [
+  13,
+  65
+ ],
+ "cheese fondue": [
+  59,
+  286
+ ],
+ "rosti": [
+  1,
+  4
+ ],
+ "pastel de choclo": [
+  5,
+  22
+ ],
+ "cachapas": [
+  4,
+  16
+ ],
+ "mansaf": [
+  3,
+  10.5
+ ],
+ "algerian couscous": [
+  7,
+  29
+ ],
+ "chorba frik": [
+  3,
+  13.5
+ ],
+ "hainanese chicken rice": [
+  26,
+  127
+ ],
+ "chilli crab": [
+  4,
+  20
+ ],
+ "sukuma wiki": [
+  1,
+  3
+ ],
+ "chicken yassa": [
+  1,
+  5
+ ],
+ "bobotie": [
+  25,
+  112.5
+ ],
+ "chakalaka": [
+  6,
+  27
+ ],
+ "lamingtons": [
+  7,
+  33
+ ],
+ "australian meat pie": [
+  58,
+  290
+ ],
+ "pavlova": [
+  55,
+  269.5
+ ],
+ "poutine": [
+  25,
+  113
+ ],
+ "tourtiere": [
+  7,
+  26
+ ],
+ "gallo pinto": [
+  4,
+  19
+ ],
+ "fattoush": [
+  12,
+  59
+ ],
+ "larb": [
+  9,
+  45
+ ],
+ "panamanian sancocho": [
+  5,
+  25
+ ],
+ "rogan josh": [
+  47,
+  232
+ ],
+ "bouillabaisse": [
+  5,
+  25
+ ],
+ "tarte tatin": [
+  2,
+  10
+ ],
+ "cochinita pibil": [
+  13,
+  63.5
+ ],
+ "iskender kebab": [
+  4,
+  12
+ ],
+ "avgolemono": [
+  1,
+  3
+ ],
+ "beef stroganoff": [
+  615,
+  2829
+ ],
+ "key lime pie": [
+  164,
+  791.5
+ ],
+ "roast beef with yorkshire pudding": [
+  1,
+  4
+ ],
+ "sticky toffee pudding": [
+  7,
+  33
+ ],
+ "bigos": [
+  3,
+  14
+ ],
+ "aji de gallina": [
+  4,
+  17
+ ],
+ "caldo verde": [
+  6,
+  25.5
+ ],
+ "alfajores": [
+  4,
+  20
+ ],
+ "swedish apple cake": [
+  6,
+  30
+ ],
+ "colcannon": [
+  126,
+  619.5
+ ],
+ "injera": [
+  20,
+  90.5
+ ],
+ "egusi soup": [
+  2,
+  10
+ ],
+ "puff puff": [
+  3,
+  15
+ ],
+ "arroz con pollo": [
+  48,
+  225.5
+ ],
+ "jamaican patties": [
+  2,
+  6
+ ],
+ "rice and peas": [
+  17,
+  79
+ ],
+ "bircher muesli": [
+  25,
+  125
+ ],
+ "haleem": [
+  2,
+  10
+ ],
+ "mandazi": [
+  8,
+  36
+ ],
+ "bunny chow": [
+  1,
+  5
+ ],
+ "melktert": [
+  1,
+  5
+ ],
+ "tunisian chakchouka": [
+  5,
+  25
+ ],
+ "muhammara": [
+  11,
+  53
+ ],
+ "anzac biscuits": [
+  77,
+  373
+ ],
+ "afghan biscuits": [
+  8,
+  40
+ ],
+ "butter tarts": [
+  30,
+  146
+ ],
+ "montreal bagels": [
+  27,
+  135
+ ],
+ "pineapple cake": [
+  55,
+  262
+ ],
+ "coconut rice": [
+  92,
+  429.5
+ ],
+ "galayet bandora": [
+  1,
+  5
+ ],
+ "kleftiko": [
+  2,
+  10
+ ],
+ "spiced fruit salad": [
+  3,
+  15
+ ],
+ "burritos": [
+  13,
+  63
+ ],
+ "kung pao chicken": [
+  381,
+  1887.5
+ ],
+ "pizza dough": [
+  448,
+  2213.5
+ ],
+ "eggplant moussaka": [
+  3,
+  15
+ ],
+ "german potato salad": [
+  102,
+  498
+ ],
+ "omlet": [
+  2,
+  10
+ ],
+ "potato pancakes": [
+  89,
+  424
+ ],
+ "panna cotta": [
+  20,
+  95.5
+ ],
+ "stuffed baked potatoes": [
+  7,
+  35
+ ],
+ "spaghetti alla carbonara": [
+  56,
+  265.5
+ ],
+ "chili con carne": [
+  66,
+  313.5
+ ],
+ "cream of corn soup": [
+  6,
+  30
+ ],
+ "herb roasted pork loin": [
+  1,
+  5
+ ],
+ "lemon rice soup": [
+  8,
+  36.5
+ ],
+ "shrimp omelette": [
+  3,
+  15
+ ],
+ "baked salmon": [
+  532,
+  2614.5
+ ],
+ "cheese soup": [
+  18,
+  87
+ ],
+ "tomato and garlic soup": [
+  1,
+  5
+ ],
+ "crispy waffles": [
+  1,
+  5
+ ],
+ "spaghetti with tuna": [
+  1,
+  2
+ ],
+ "potato gratin": [
+  19,
+  92
+ ],
+ "zebra cake": [
+  3,
+  15
+ ],
+ "tropical fruit salad": [
+  3,
+  15
+ ],
+ "baked eggplants": [
+  1,
+  4
+ ],
+ "eggplant casserole": [
+  40,
+  191.5
+ ],
+ "cream of broccoli soup": [
+  381,
+  1882
+ ],
+ "marinated mushroom salad": [
+  4,
+  18.5
+ ],
+ "angel wings": [
+  1,
+  5
+ ],
+ "spiced hot chocolate": [
+  16,
+  80
+ ],
+ "florentine meatballs": [
+  8,
+  33
+ ],
+ "fajitas": [
+  6,
+  30
+ ],
+ "green pea soup": [
+  1,
+  5
+ ],
+ "baked fish with tomatoes": [
+  16,
+  80
+ ],
+ "green bean salad": [
+  41,
+  198.5
+ ],
+ "greek salad with mint": [
+  2,
+  10
+ ],
+ "frozen mocha cheesecake": [
+  8,
+  38.5
+ ],
+ "italian style vegetable soup": [
+  1,
+  5
+ ],
+ "yogurt cake": [
+  1,
+  4
+ ],
+ "baked stuffed tomatoes": [
+  11,
+  51
+ ],
+ "dolmades": [
+  11,
+  55
+ ],
+ "sweet and sour pork ribs": [
+  1,
+  3
+ ],
+ "breaded chicken cutlets": [
+  3,
+  15
+ ],
+ "sex on beach cocktail": [
+  2,
+  10
+ ],
+ "brownies": [
+  991,
+  4535
+ ],
+ "chocolate souffle": [
+  8,
+  36
+ ],
+ "nicoise salad": [
+  13,
+  65
+ ],
+ "romesco sauce": [
+  3,
+  15
+ ],
+ "greek butter cookies": [
+  16,
+  80
+ ],
+ "barley soup": [
+  2,
+  9
+ ],
+ "crepes": [
+  393,
+  1954.5
+ ],
+ "egg in basket": [
+  30,
+  146.5
+ ],
+ "french toast": [
+  208,
+  1007
+ ],
+ "poached eggs": [
+  65,
+  323
+ ],
+ "english tea": [
+  25,
+  125
+ ],
+ "pierogi dough": [
+  36,
+  178
+ ],
+ "red cabbage and apple salad": [
+  1,
+  4
+ ],
+ "lithuanian cold beetroot soup": [
+  2,
+  9
+ ],
+ "tzatziki sauce": [
+  24,
+  116
+ ],
+ "bechamel sauce": [
+  20,
+  100
+ ],
+ "scrambled eggs with cheese": [
+  4,
+  20
+ ],
+ "haupia": [
+  14,
+  58
+ ],
+ "cola chicken": [
+  13,
+  54.5
+ ],
+ "banana milkshake": [
+  67,
+  332
+ ],
+ "dal": [
+  18,
+  86
+ ],
+ "cream of pumpkin soup": [
+  11,
+  46.5
+ ],
+ "carrot cake": [
+  295,
+  1429
+ ],
+ "swedish meatballs": [
+  128,
+  572
+ ],
+ "four cheese pizza": [
+  1,
+  5
+ ],
+ "spinach lasagne": [
+  2,
+  10
+ ],
+ "polenta": [
+  29,
+  134.5
+ ],
+ "popovers": [
+  76,
+  365.5
+ ],
+ "potato salad": [
+  908,
+  4484
+ ],
+ "chocolate chip muffins": [
+  476,
+  2145
+ ],
+ "salt rising bread": [
+  2,
+  9
+ ],
+ "cream of celery soup": [
+  29,
+  139
+ ],
+ "waldorf salad": [
+  102,
+  507
+ ],
+ "potato kugel": [
+  5,
+  25
+ ],
+ "pina colada": [
+  39,
+  175.5
+ ],
+ "pizza calzone": [
+  2,
+  10
+ ],
+ "tartar sauce": [
+  297,
+  1478
+ ],
+ "strawberry lemonade": [
+  89,
+  439.5
+ ],
+ "raspberry lemonade": [
+  21,
+  97
+ ],
+ "limeade": [
+  9,
+  45
+ ],
+ "watermelon lemonade": [
+  118,
+  585
+ ],
+ "blackberry lemonade": [
+  10,
+  50
+ ],
+ "vanilla ice cream": [
+  74,
+  358
+ ],
+ "honey lemonade": [
+  10,
+  45
+ ],
+ "greek salad": [
+  153,
+  760
+ ],
+ "stuffed eggplant": [
+  6,
+  27
+ ],
+ "greek meatballs": [
+  1,
+  4
+ ],
+ "tabbouleh salad": [
+  12,
+  56
+ ],
+ "coconut ice cream": [
+  13,
+  63
+ ],
+ "hungarian goulash soup": [
+  9,
+  44
+ ],
+ "rasam": [
+  2,
+  9
+ ],
+ "vichyssoise": [
+  3,
+  12
+ ],
+ "chicken in creamy mushroom sauce": [
+  2,
+  5
+ ],
+ "shrimp risotto": [
+  2,
+  10
+ ],
+ "garlic bread": [
+  119,
+  583
+ ],
+ "cream of mushroom soup": [
+  346,
+  1709.5
+ ],
+ "peking duck": [
+  2,
+  10
+ ],
+ "cheese salad": [
+  4,
+  20
+ ],
+ "vegetable risotto": [
+  7,
+  28
+ ],
+ "poppy seed torte": [
+  1,
+  3
+ ],
+ "couscous with vegetables": [
+  3,
+  13.5
+ ],
+ "minestrone": [
+  96,
+  464.5
+ ],
+ "puff pastry": [
+  4,
+  12
+ ],
+ "fresh tomato sauce": [
+  17,
+  79.5
+ ],
+ "polish sausage": [
+  5,
+  23
+ ],
+ "english mustard": [
+  3,
+  15
+ ],
+ "orange mousse": [
+  5,
+  20
+ ],
+ "lemon jelly": [
+  1,
+  1
+ ],
+ "roast stuffed turkey": [
+  5,
+  25
+ ],
+ "lemon sponge cake": [
+  9,
+  45
+ ],
+ "royal icing": [
+  53,
+  253.5
+ ],
+ "dried fruit compote": [
+  4,
+  20
+ ],
+ "crispy potato pancakes": [
+  6,
+  30
+ ],
+ "chocolate ice cream": [
+  17,
+  83.5
+ ],
+ "cranberry ice": [
+  5,
+  25
+ ],
+ "coffee ice cream": [
+  15,
+  68.5
+ ],
+ "artichokes": [
+  2,
+  10
+ ],
+ "fried catfish": [
+  60,
+  297
+ ],
+ "fried bananas": [
+  35,
+  168.5
+ ],
+ "roasted potatoes": [
+  52,
+  256.5
+ ],
+ "fried sweet potatoes": [
+  19,
+  90
+ ],
+ "potato croquettes": [
+  8,
+  37.5
+ ],
+ "potatoes parmesan": [
+  4,
+  19
+ ],
+ "venison steaks": [
+  29,
+  145
+ ],
+ "chicken dumplings": [
+  5,
+  25
+ ],
+ "butter balls": [
+  24,
+  117
+ ],
+ "meat balls": [
+  3,
+  13.5
+ ],
+ "cheese balls": [
+  1,
+  5
+ ],
+ "chicken broth": [
+  6,
+  29
+ ],
+ "fried fish": [
+  12,
+  58
+ ],
+ "fried mushrooms": [
+  100,
+  500
+ ],
+ "beef short ribs with mushrooms": [
+  9,
+  45
+ ],
+ "beef stew": [
+  309,
+  1470.5
+ ],
+ "braised beef": [
+  1,
+  4
+ ],
+ "braised carrots": [
+  3,
+  13.5
+ ],
+ "fried barley": [
+  2,
+  10
+ ],
+ "chocolate": [
+  5,
+  25
+ ],
+ "fried rabbit": [
+  1,
+  5
+ ],
+ "braised beef heart": [
+  12,
+  60
+ ],
+ "shrimp pie": [
+  4,
+  20
+ ],
+ "veal pie": [
+  2,
+  9
+ ],
+ "chicken pie": [
+  26,
+  129
+ ],
+ "fish pie": [
+  20,
+  99
+ ],
+ "egg pastry": [
+  9,
+  45
+ ],
+ "beef rolls": [
+  3,
+  13.5
+ ],
+ "beef short ribs": [
+  12,
+  60
+ ],
+ "fatias douradas": [
+  1,
+  5
+ ],
+ "feijoada": [
+  4,
+  10
+ ],
+ "stuffed chicken": [
+  5,
+  23
+ ],
+ "caramelized chicken": [
+  3,
+  15
+ ],
+ "golden chicken": [
+  8,
+  37
+ ],
+ "fried oysters": [
+  2,
+  9
+ ],
+ "roasted chicken": [
+  16,
+  80
+ ],
+ "veal stew": [
+  4,
+  13
+ ],
+ "white sauce": [
+  10,
+  47
+ ],
+ "caper sauce": [
+  6,
+  29
+ ],
+ "plum sauce": [
+  28,
+  131
+ ],
+ "shrimp sauce": [
+  2,
+  10
+ ],
+ "chocolate sauce": [
+  36,
+  167
+ ],
+ "cream sauce": [
+  1,
+  5
+ ],
+ "parsley sauce": [
+  1,
+  5
+ ],
+ "tomato sauce": [
+  44,
+  208
+ ],
+ "lemon sauce": [
+  29,
+  145
+ ],
+ "chicken stew": [
+  112,
+  550
+ ],
+ "omelette": [
+  31,
+  154
+ ],
+ "fried eggs": [
+  1,
+  5
+ ],
+ "pancakes": [
+  1337,
+  6623
+ ],
+ "braised veal breast": [
+  2,
+  10
+ ],
+ "stuffed cucumbers": [
+  5,
+  22
+ ],
+ "sweet potato pudding": [
+  5,
+  25
+ ],
+ "bread pudding": [
+  243,
+  1178.5
+ ],
+ "fried cheese": [
+  10,
+  48
+ ],
+ "boiled cabbage": [
+  3,
+  12
+ ],
+ "braised cabbage": [
+  12,
+  53.5
+ ],
+ "braised red cabbage": [
+  12,
+  58
+ ],
+ "roast beef english style": [
+  3,
+  15
+ ],
+ "chicken salad": [
+  249,
+  1215.5
+ ],
+ "jicama salad": [
+  14,
+  67
+ ],
+ "cucumber salad": [
+  395,
+  1912.5
+ ],
+ "radish salad": [
+  22,
+  108
+ ],
+ "sorrel soup": [
+  2,
+  10
+ ],
+ "shrimp soup": [
+  1,
+  5
+ ],
+ "beef soup": [
+  4,
+  19
+ ],
+ "onion soup": [
+  23,
+  106.5
+ ],
+ "cauliflower soup": [
+  45,
+  209
+ ],
+ "asparagus soup": [
+  56,
+  269
+ ],
+ "winter soup": [
+  8,
+  39
+ ],
+ "lentil soup": [
+  121,
+  581.5
+ ],
+ "egg drop soup": [
+  248,
+  1225
+ ],
+ "ravioli soup": [
+  7,
+  31
+ ],
+ "cabbage soup": [
+  57,
+  272.5
+ ],
+ "tomato soup": [
+  178,
+  829.5
+ ],
+ "stuffed eggs": [
+  2,
+  10
+ ],
+ "stewed tomatoes": [
+  13,
+  59
+ ],
+ "stuffed artichokes": [
+  13,
+  63
+ ],
+ "sweet rice": [
+  10,
+  50
+ ],
+ "butter biscuits": [
+  12,
+  60
+ ],
+ "almond cake": [
+  13,
+  60
+ ],
+ "cheese cake": [
+  1,
+  5
+ ],
+ "almond cakes": [
+  1,
+  5
+ ],
+ "egg cakes": [
+  10,
+  45
+ ],
+ "shrimp salad": [
+  84,
+  410.5
+ ],
+ "lamb chops": [
+  6,
+  30
+ ],
+ "pastry cream": [
+  2,
+  9
+ ],
+ "couscous": [
+  12,
+  60
+ ],
+ "chicken pies": [
+  1,
+  5
+ ],
+ "boneless chicken": [
+  2,
+  9
+ ],
+ "apple jelly": [
+  9,
+  41.5
+ ],
+ "candied cherries": [
+  1,
+  5
+ ],
+ "pork loin": [
+  4,
+  20
+ ],
+ "quince jelly": [
+  2,
+  9
+ ],
+ "almond paste": [
+  19,
+  92
+ ],
+ "orange sauce": [
+  2,
+  10
+ ],
+ "ham sauce": [
+  7,
+  30
+ ],
+ "remoulade sauce": [
+  80,
+  397.5
+ ],
+ "apple pudding": [
+  31,
+  146
+ ],
+ "rice pudding": [
+  430,
+  2051.5
+ ],
+ "almond sponge cake": [
+  1,
+  2
+ ],
+ "sponge cake": [
+  22,
+  101.5
+ ],
+ "cream soup": [
+  1,
+  5
+ ],
+ "french cabbage soup": [
+  4,
+  20
+ ],
+ "toasted soup": [
+  2,
+  10
+ ],
+ "italian soup": [
+  2,
+  10
+ ],
+ "portuguese soup": [
+  6,
+  25
+ ],
+ "cheese pastries": [
+  1,
+  4
+ ],
+ "chicken fritters": [
+  5,
+  25
+ ],
+ "spinach pie": [
+  55,
+  253.5
+ ],
+ "lemon tart": [
+  36,
+  179
+ ],
+ "cream pie": [
+  1,
+  5
+ ],
+ "bacon pie": [
+  3,
+  15
+ ],
+ "apple cake": [
+  348,
+  1716.5
+ ],
+ "apple sauce": [
+  2,
+  10
+ ],
+ "apple strudel": [
+  39,
+  187.5
+ ],
+ "artichoke salad": [
+  14,
+  69
+ ],
+ "bean soup": [
+  17,
+  82
+ ],
+ "fried bread": [
+  17,
+  85
+ ],
+ "potato cake": [
+  6,
+  28
+ ],
+ "potato strudel": [
+  1,
+  4
+ ],
+ "potato soup": [
+  396,
+  1937.5
+ ],
+ "potato polenta": [
+  1,
+  5
+ ],
+ "mushroom sauce": [
+  25,
+  123
+ ],
+ "chicken in orange sauce": [
+  4,
+  20
+ ],
+ "chicken in tomato sauce": [
+  1,
+  3
+ ],
+ "chocolate bread": [
+  11,
+  47
+ ],
+ "chocolate soup": [
+  3,
+  15
+ ],
+ "chocolate wafers": [
+  2,
+  9
+ ],
+ "lemon ice cream": [
+  6,
+  29
+ ],
+ "semolina porridge": [
+  1,
+  5
+ ],
+ "fruit dumplings": [
+  5,
+  25
+ ],
+ "walnut pie": [
+  12,
+  59
+ ],
+ "millet porridge": [
+  20,
+  100
+ ],
+ "lettuce salad": [
+  3,
+  15
+ ],
+ "fresh cherry cake": [
+  1,
+  2
+ ],
+ "strawberry ice cream": [
+  21,
+  98.5
+ ],
+ "boiled cake": [
+  1,
+  4
+ ],
+ "hungarian goulash": [
+  165,
+  787
+ ],
+ "fish cutlets": [
+  1,
+  5
+ ],
+ "dutch eggs": [
+  1,
+  1
+ ],
+ "iced coffee": [
+  241,
+  1204
+ ],
+ "dill sauce": [
+  13,
+  59.5
+ ],
+ "cauliflower salad": [
+  50,
+  239
+ ],
+ "bread soup": [
+  2,
+  9
+ ],
+ "cream cake": [
+  1,
+  5
+ ],
+ "mushroom soup": [
+  59,
+  285
+ ],
+ "cabbage strudel": [
+  5,
+  24
+ ],
+ "coffee cake": [
+  53,
+  233.5
+ ],
+ "mayonnaise": [
+  180,
+  859
+ ],
+ "macaroni pudding": [
+  6,
+  20
+ ],
+ "almond crescents": [
+  6,
+  30
+ ],
+ "sour cherry soup": [
+  1,
+  5
+ ],
+ "cherry sauce": [
+  17,
+  83
+ ],
+ "hazelnut ice cream": [
+  2,
+  6
+ ],
+ "crumb cake": [
+  36,
+  179
+ ],
+ "cornmeal cake": [
+  7,
+  35
+ ],
+ "raspberry ice cream": [
+  13,
+  65
+ ],
+ "honey cake": [
+  45,
+  206
+ ],
+ "orange ice cream": [
+  3,
+  15
+ ],
+ "orange cake": [
+  49,
+  242
+ ],
+ "italian salad": [
+  13,
+  63
+ ],
+ "tomato salad": [
+  61,
+  303
+ ],
+ "hungarian pastry": [
+  10,
+  50
+ ],
+ "pork goulash": [
+  5,
+  20
+ ],
+ "fried chicken": [
+  46,
+  216
+ ],
+ "asparagus salad": [
+  23,
+  106.5
+ ],
+ "anchovy sauce": [
+  2,
+  10
+ ],
+ "ham strudel": [
+  6,
+  30
+ ],
+ "beer soup": [
+  2,
+  10
+ ],
+ "roasted turkey": [
+  7,
+  35
+ ],
+ "sour cream potatoes": [
+  1,
+  5
+ ],
+ "sour cream cake": [
+  6,
+  27
+ ],
+ "egg cups": [
+  2,
+  9
+ ],
+ "tutti frutti ice cream": [
+  1,
+  5
+ ],
+ "tarragon sauce": [
+  1,
+  5
+ ],
+ "stuffed potato": [
+  2,
+  9
+ ],
+ "cheese noodles": [
+  3,
+  12
+ ],
+ "cucumber sauce": [
+  6,
+  30
+ ],
+ "vanilla sauce": [
+  62,
+  296
+ ],
+ "vanilla custard": [
+  68,
+  306
+ ],
+ "celery salad": [
+  3,
+  15
+ ],
+ "celery soup": [
+  5,
+  23
+ ],
+ "vegetable soup": [
+  47,
+  215
+ ],
+ "duchess potatoes": [
+  8,
+  40
+ ],
+ "braised potatoes": [
+  1,
+  4
+ ],
+ "steamed potatoes": [
+  5,
+  20
+ ],
+ "strawberry compote": [
+  1,
+  5
+ ],
+ "apricot sauce": [
+  7,
+  31.5
+ ],
+ "almond tart": [
+  6,
+  29
+ ],
+ "almond cookies": [
+  17,
+  81
+ ],
+ "almond custard": [
+  1,
+  5
+ ],
+ "pineapple pudding": [
+  11,
+  54
+ ],
+ "apple fritters": [
+  72,
+  341.5
+ ],
+ "applesauce": [
+  261,
+  1301
+ ],
+ "apple pie": [
+  109,
+  528.5
+ ],
+ "poor knights": [
+  2,
+  8
+ ],
+ "asparagus gratin": [
+  2,
+  10
+ ],
+ "banana fritters": [
+  36,
+  166.5
+ ],
+ "biscuits": [
+  476,
+  2321.5
+ ],
+ "bishops bread": [
+  7,
+  35
+ ],
+ "blancmange": [
+  17,
+  83
+ ],
+ "blinde vinken": [
+  1,
+  4
+ ],
+ "buckwheat groats": [
+  1,
+  5
+ ],
+ "kale soup": [
+  11,
+  52
+ ],
+ "butter sauce": [
+  1,
+  4
+ ],
+ "rose water cookies": [
+  4,
+  14.5
+ ],
+ "bearnaise sauce": [
+  10,
+  42
+ ],
+ "cake": [
+  13,
+  61.5
+ ],
+ "caramel sauce": [
+  136,
+  675
+ ],
+ "apple charlotte": [
+  1,
+  5
+ ],
+ "charlotte russe": [
+  3,
+  10
+ ],
+ "chips": [
+  3,
+  9
+ ],
+ "potato chips": [
+  26,
+  130
+ ],
+ "chocolate custard": [
+  1,
+  5
+ ],
+ "lemon pudding": [
+  48,
+  217
+ ],
+ "lemon rice": [
+  128,
+  635.5
+ ],
+ "coconut cake": [
+  30,
+  131
+ ],
+ "custard sauce": [
+  4,
+  20
+ ],
+ "custard cream": [
+  2,
+  10
+ ],
+ "split pea soup": [
+  94,
+  455.5
+ ],
+ "boiled eggs": [
+  65,
+  325
+ ],
+ "egg salad": [
+  177,
+  832.5
+ ],
+ "pea puree": [
+  5,
+  22.5
+ ],
+ "pea soup": [
+  7,
+  31
+ ],
+ "pheasant": [
+  24,
+  120
+ ],
+ "french omelet": [
+  4,
+  20
+ ],
+ "shrimp": [
+  4,
+  16
+ ],
+ "fried potatoes": [
+  20,
+  95.5
+ ],
+ "fried banana": [
+  2,
+  9
+ ],
+ "baked apples": [
+  65,
+  316
+ ],
+ "stuffed onions": [
+  8,
+  35.5
+ ],
+ "ginger cookies": [
+  44,
+  211.5
+ ],
+ "roasted chestnuts": [
+  2,
+  8
+ ],
+ "scrambled eggs": [
+  53,
+  251
+ ],
+ "barley water": [
+  4,
+  20
+ ],
+ "stewed potatoes": [
+  2,
+  8
+ ],
+ "braised celery": [
+  8,
+  40
+ ],
+ "steamed rice": [
+  25,
+  125
+ ],
+ "stuffed cabbage": [
+  9,
+  45
+ ],
+ "stuffed peppers": [
+  61,
+  301
+ ],
+ "gevulde uien": [
+  1,
+  4
+ ],
+ "ham balls": [
+  29,
+  142
+ ],
+ "oatmeal cookies": [
+  169,
+  778.5
+ ],
+ "chicken ragout": [
+  2,
+  9
+ ],
+ "horseradish sauce": [
+  67,
+  328
+ ],
+ "hutspot": [
+  16,
+  78
+ ],
+ "cheese puffs": [
+  36,
+  171
+ ],
+ "veal ragout": [
+  3,
+  14
+ ],
+ "cinnamon sauce": [
+  2,
+  6
+ ],
+ "chestnut soup": [
+  3,
+  13.5
+ ],
+ "curry sauce": [
+  6,
+  23.5
+ ],
+ "cherry soup": [
+  5,
+  25
+ ],
+ "christmas cake": [
+  19,
+  95
+ ],
+ "chicken": [
+  171,
+  793
+ ],
+ "chicken marengo": [
+  10,
+  47
+ ],
+ "chicken soup": [
+  38,
+  177
+ ],
+ "chicken in sour cream": [
+  6,
+  24
+ ],
+ "noodles": [
+  39,
+  195
+ ],
+ "cabbage salad": [
+  13,
+  60
+ ],
+ "lobster soup": [
+  3,
+  15
+ ],
+ "lamb ragout": [
+  12,
+  60
+ ],
+ "lamb soup": [
+  2,
+  7
+ ],
+ "lemonade": [
+  255,
+  1247
+ ],
+ "almond macaroons": [
+  4,
+  20
+ ],
+ "maitre dhotel butter": [
+  5,
+  25
+ ],
+ "mussels": [
+  12,
+  60
+ ],
+ "mustard sauce": [
+  19,
+  95
+ ],
+ "meringues": [
+  1,
+  4
+ ],
+ "kisses": [
+  2,
+  6
+ ],
+ "almond brittle": [
+  2,
+  8
+ ],
+ "waffle": [
+  4,
+  15
+ ],
+ "oliebollen": [
+  2,
+  9
+ ],
+ "omelet": [
+  12,
+  58
+ ],
+ "pannekoeken": [
+  1,
+  4
+ ],
+ "piquant sauce": [
+  4,
+  18.5
+ ],
+ "leek soup": [
+  4,
+  16
+ ],
+ "rhubarb compote": [
+  9,
+  45
+ ],
+ "rhubarb sauce": [
+  8,
+  39
+ ],
+ "rhubarb custard": [
+  1,
+  5
+ ],
+ "french fries": [
+  67,
+  328.5
+ ],
+ "pear pancakes": [
+  1,
+  5
+ ],
+ "rice": [
+  15,
+  68.5
+ ],
+ "red cabbage": [
+  6,
+  30
+ ],
+ "red wine sauce": [
+  4,
+  20
+ ],
+ "russian salad": [
+  4,
+  20
+ ],
+ "brussels sprouts salad": [
+  11,
+  49.5
+ ],
+ "savoy cabbage": [
+  1,
+  4
+ ],
+ "meringue topping": [
+  14,
+  70
+ ],
+ "scones": [
+  103,
+  489.5
+ ],
+ "indonesian pork satay": [
+  8,
+  40
+ ],
+ "slemp": [
+  4,
+  20
+ ],
+ "asparagus bundles": [
+  5,
+  22.5
+ ],
+ "spice cake": [
+  44,
+  205
+ ],
+ "spinach": [
+  17,
+  82
+ ],
+ "spinach salad": [
+  148,
+  725
+ ],
+ "spinach soup": [
+  17,
+  77.5
+ ],
+ "spritz cookies": [
+  77,
+  383
+ ],
+ "brussels sprouts": [
+  72,
+  350
+ ],
+ "tea cakes": [
+  3,
+  13
+ ],
+ "tipsy cake": [
+  1,
+  3
+ ],
+ "truffle sauce": [
+  1,
+  5
+ ],
+ "vanilla milk": [
+  47,
+  223
+ ],
+ "pork chops": [
+  114,
+  541.5
+ ],
+ "fish cakes": [
+  10,
+  42
+ ],
+ "fruit pudding": [
+  5,
+  25
+ ],
+ "fruit salad": [
+  98,
+  471.5
+ ],
+ "wiener schnitzel": [
+  31,
+  142
+ ],
+ "wine punch": [
+  1,
+  5
+ ],
+ "witbrood": [
+  1,
+  5
+ ],
+ "white bread": [
+  88,
+  428
+ ],
+ "salmon": [
+  14,
+  67
+ ],
+ "salmon salad": [
+  30,
+  140
+ ],
+ "sauerkraut": [
+  31,
+  140
+ ],
+ "root vegetable soup": [
+  1,
+  5
+ ],
+ "asparagus omelet": [
+  7,
+  31.5
+ ],
+ "asparagus sauce": [
+  5,
+  22.5
+ ],
+ "baked potatoes": [
+  34,
+  170
+ ],
+ "baked eggs": [
+  16,
+  79
+ ],
+ "beef broth": [
+  1,
+  5
+ ],
+ "blueberry soup": [
+  7,
+  35
+ ],
+ "cauliflower": [
+  4,
+  18
+ ],
+ "soft boiled eggs": [
+  51,
+  255
+ ],
+ "brioche": [
+  66,
+  322
+ ],
+ "caramel cookies": [
+  1,
+  3
+ ],
+ "brown gravy": [
+  18,
+  84
+ ],
+ "brunede kartofler": [
+  10,
+  50
+ ],
+ "bread dumplings": [
+  3,
+  14
+ ],
+ "chocolate cake": [
+  262,
+  1252
+ ],
+ "chocolate meringues": [
+  1,
+  4
+ ],
+ "chow chow": [
+  2,
+  9
+ ],
+ "chateaubriand": [
+  1,
+  4
+ ],
+ "ginger snaps": [
+  6,
+  24.5
+ ],
+ "lemon cream": [
+  22,
+  110
+ ],
+ "lemon cake": [
+  54,
+  263
+ ],
+ "lemon souffle": [
+  1,
+  5
+ ],
+ "clam chowder": [
+  110,
+  542
+ ],
+ "corn bread": [
+  38,
+  171.5
+ ],
+ "cranberry pie": [
+  13,
+  64
+ ],
+ "custard pie": [
+  25,
+  122.5
+ ],
+ "doughnuts": [
+  19,
+  85
+ ],
+ "tarragon vinegar": [
+  2,
+  10
+ ],
+ "stuffed tomatoes": [
+  9,
+  36
+ ],
+ "stuffed cauliflower": [
+  1,
+  2
+ ],
+ "fish chowder": [
+  86,
+  424
+ ],
+ "horseradish cream": [
+  15,
+  75
+ ],
+ "cream waffles": [
+  2,
+  7
+ ],
+ "mock hollandaise sauce": [
+  9,
+  44
+ ],
+ "french bread": [
+  67,
+  328.5
+ ],
+ "fried perch": [
+  7,
+  35
+ ],
+ "fruit cookies": [
+  1,
+  5
+ ],
+ "gingerbread": [
+  89,
+  432
+ ],
+ "yeast pancakes": [
+  18,
+  90
+ ],
+ "glazed onions": [
+  17,
+  83
+ ],
+ "glazed ham": [
+  21,
+  103
+ ],
+ "greens": [
+  5,
+  24
+ ],
+ "squash soup": [
+  12,
+  59
+ ],
+ "carrot soup": [
+  46,
+  210
+ ],
+ "candied carrots": [
+  3,
+  12
+ ],
+ "glazed carrots": [
+  107,
+  527
+ ],
+ "venison hash": [
+  3,
+  9
+ ],
+ "ground beef": [
+  1,
+  5
+ ],
+ "danish apple cake": [
+  8,
+  37
+ ],
+ "raspberry syrup": [
+  5,
+  24
+ ],
+ "raspberry cake": [
+  8,
+  36.5
+ ],
+ "hollandaise sauce": [
+  89,
+  424.5
+ ],
+ "whiting": [
+  2,
+  10
+ ],
+ "fried cauliflower": [
+  8,
+  36
+ ],
+ "ginger cakes": [
+  1,
+  5
+ ],
+ "ginger sauce": [
+  5,
+  25
+ ],
+ "strawberry cake": [
+  56,
+  271.5
+ ],
+ "strawberry soup": [
+  21,
+  105
+ ],
+ "jerusalem artichoke soup": [
+  1,
+  3
+ ],
+ "cinnamon sticks": [
+  2,
+  9
+ ],
+ "caramel pudding": [
+  3,
+  13
+ ],
+ "carrot salad": [
+  33,
+  151
+ ],
+ "mashed potatoes": [
+  302,
+  1494.5
+ ],
+ "potato balls": [
+  2,
+  9
+ ],
+ "potatoes lyonnaise": [
+  7,
+  31.5
+ ],
+ "cherry ice": [
+  2,
+  10
+ ],
+ "buttermilk soup": [
+  1,
+  5
+ ],
+ "boiled ham": [
+  6,
+  30
+ ],
+ "boiled radishes": [
+  3,
+  10.5
+ ],
+ "cooked rice": [
+  2,
+  10
+ ],
+ "chicken pate": [
+  2,
+  10
+ ],
+ "layer cake": [
+  2,
+  10
+ ],
+ "roast lamb": [
+  2,
+  10
+ ],
+ "liver bread": [
+  6,
+  30
+ ],
+ "corn soup": [
+  3,
+  14
+ ],
+ "macaroni salad": [
+  411,
+  2016
+ ],
+ "macaroons": [
+  26,
+  124
+ ],
+ "marble cake": [
+  11,
+  48.5
+ ],
+ "meringue": [
+  7,
+  26
+ ],
+ "muffins": [
+  39,
+  187
+ ],
+ "oxtail soup": [
+  15,
+  69.5
+ ],
+ "roast beef": [
+  94,
+  464
+ ],
+ "cheese crackers": [
+  3,
+  10
+ ],
+ "parmesan croutons": [
+  6,
+  28
+ ],
+ "pearl barley soup": [
+  2,
+  10
+ ],
+ "pilaf": [
+  1,
+  5
+ ],
+ "piroshki": [
+  1,
+  3
+ ],
+ "whipped cream": [
+  49,
+  244
+ ],
+ "plum cake": [
+  6,
+  22.5
+ ],
+ "leek salad": [
+  2,
+  10
+ ],
+ "beef ragout": [
+  5,
+  21
+ ],
+ "ribs": [
+  40,
+  200
+ ],
+ "currant jelly": [
+  9,
+  39
+ ],
+ "rice souffle": [
+  10,
+  50
+ ],
+ "rice flour cake": [
+  7,
+  28
+ ],
+ "rice gruel": [
+  4,
+  20
+ ],
+ "english roast beef": [
+  3,
+  13.5
+ ],
+ "rye crackers": [
+  10,
+  50
+ ],
+ "whipped butter": [
+  11,
+  55
+ ],
+ "sand cake": [
+  2,
+  6
+ ],
+ "celery sauce": [
+  3,
+  12
+ ],
+ "mustard": [
+  9,
+  42.5
+ ],
+ "mustard sauce for fish": [
+  1,
+  5
+ ],
+ "brown stock": [
+  3,
+  15
+ ],
+ "butter horns": [
+  6,
+  30
+ ],
+ "cream puffs": [
+  39,
+  181.5
+ ],
+ "pineapple souffle": [
+  5,
+  24
+ ],
+ "fried eggplant": [
+  1,
+  4
+ ],
+ "roasted pork tenderloin": [
+  2,
+  10
+ ],
+ "sultana cake": [
+  12,
+  54
+ ],
+ "plum tart": [
+  29,
+  145
+ ],
+ "meat sauce": [
+  4,
+  19
+ ],
+ "tapioca pudding": [
+  19,
+  89.5
+ ],
+ "toast": [
+  7,
+  31.5
+ ],
+ "tomato butter": [
+  1,
+  5
+ ],
+ "cod au gratin": [
+  6,
+  29
+ ],
+ "thin pancakes": [
+  34,
+  170
+ ],
+ "herb salad": [
+  3,
+  15
+ ],
+ "waffles": [
+  756,
+  3493.5
+ ],
+ "water cakes": [
+  1,
+  5
+ ],
+ "vanilla cream": [
+  5,
+  25
+ ],
+ "vanilla pudding": [
+  95,
+  472
+ ],
+ "vanilla cookies": [
+  3,
+  9
+ ],
+ "vanilla souffle": [
+  2,
+  10
+ ],
+ "veal cutlets": [
+  5,
+  22.5
+ ],
+ "winter salad": [
+  21,
+  104
+ ],
+ "wedding cake": [
+  3,
+  13.5
+ ],
+ "apple souffle": [
+  3,
+  13.5
+ ],
+ "apple soup": [
+  1,
+  3
+ ],
+ "apple rings": [
+  1,
+  3
+ ],
+ "egg white cake": [
+  1,
+  2
+ ],
+ "oyster sauce": [
+  4,
+  20
+ ],
+ "beef steak": [
+  8,
+  33
+ ],
+ "carrots": [
+  12,
+  58
+ ],
+ "boiled chicken": [
+  8,
+  40
+ ],
+ "crab apple jelly": [
+  2,
+  6
+ ],
+ "hash": [
+  10,
+  50
+ ],
+ "lemon cream sauce": [
+  2,
+  8
+ ],
+ "macaroni": [
+  7,
+  32
+ ],
+ "stuffed beef tenderloin": [
+  4,
+  18
+ ],
+ "poached fish": [
+  5,
+  22.5
+ ],
+ "pudding": [
+  2,
+  10
+ ],
+ "bread rolls": [
+  15,
+  75
+ ],
+ "rye bread soup": [
+  1,
+  5
+ ],
+ "pain perdu": [
+  9,
+  43
+ ],
+ "candied orange peel": [
+  12,
+  60
+ ],
+ "apple dumplings": [
+  81,
+  399
+ ],
+ "aebleskiver": [
+  6,
+  27.5
+ ],
+ "apple slices": [
+  4,
+  20
+ ],
+ "eclairs": [
+  3,
+  15
+ ],
+ "breaded oysters": [
+  1,
+  2
+ ],
+ "stewed apples": [
+  1,
+  3
+ ],
+ "apfelkuchen": [
+  1,
+  5
+ ],
+ "apple rice": [
+  1,
+  4
+ ],
+ "blueberry compote": [
+  1,
+  4
+ ],
+ "beans": [
+  1,
+  3
+ ],
+ "dried beans": [
+  35,
+  175
+ ],
+ "green beans": [
+  167,
+  812
+ ],
+ "german meatballs": [
+  15,
+  74
+ ],
+ "bratwurst": [
+  13,
+  61
+ ],
+ "wine custard": [
+  1,
+  4
+ ],
+ "hot chocolate": [
+  47,
+  225
+ ],
+ "chocolate pudding": [
+  68,
+  329.5
+ ],
+ "chocolate torte": [
+  14,
+  70
+ ],
+ "lemon bread": [
+  36,
+  171
+ ],
+ "sour cream": [
+  8,
+  36
+ ],
+ "pancake": [
+  13,
+  65
+ ],
+ "green fish": [
+  1,
+  5
+ ],
+ "fried frog legs": [
+  1,
+  3
+ ],
+ "stuffed potatoes": [
+  3,
+  15
+ ],
+ "stuffed apples": [
+  7,
+  35
+ ],
+ "vegetable barley soup": [
+  29,
+  139
+ ],
+ "sliced cucumbers": [
+  5,
+  25
+ ],
+ "cucumbers in vinegar": [
+  28,
+  127.5
+ ],
+ "hamburger pudding": [
+  4,
+  14
+ ],
+ "mutton chops": [
+  1,
+  5
+ ],
+ "hasenpfeffer": [
+  3,
+  15
+ ],
+ "millet": [
+  2,
+  10
+ ],
+ "steamed pudding": [
+  3,
+  15
+ ],
+ "cocoa": [
+  16,
+  78
+ ],
+ "potato bread": [
+  12,
+  53
+ ],
+ "potato dumplings": [
+  20,
+  92.5
+ ],
+ "potato cakes": [
+  22,
+  98
+ ],
+ "potatoes with ham": [
+  1,
+  5
+ ],
+ "warm potato salad": [
+  6,
+  29
+ ],
+ "cherry cake": [
+  17,
+  79.5
+ ],
+ "cherry pudding": [
+  7,
+  34
+ ],
+ "cabbage rolls": [
+  101,
+  494
+ ],
+ "almond fingers": [
+  5,
+  25
+ ],
+ "milk rice": [
+  15,
+  75
+ ],
+ "noodle soup": [
+  1,
+  5
+ ],
+ "raisin sauce": [
+  1,
+  5
+ ],
+ "green salad": [
+  5,
+  23
+ ],
+ "snowballs": [
+  7,
+  32
+ ],
+ "french style mustard": [
+  3,
+  12
+ ],
+ "asparagus": [
+  95,
+  475
+ ],
+ "grape cake": [
+  1,
+  5
+ ],
+ "cinnamon stars": [
+  2,
+  10
+ ],
+ "lemon sugar": [
+  2,
+  10
+ ],
+ "poached salmon": [
+  6,
+  30
+ ],
+ "apple tart": [
+  19,
+  94
+ ],
+ "apples in pajamas": [
+  13,
+  65
+ ],
+ "apricot pastries": [
+  4,
+  20
+ ],
+ "asparagus with morels": [
+  1,
+  5
+ ],
+ "bishop bread": [
+  1,
+  5
+ ],
+ "black cake": [
+  10,
+  50
+ ],
+ "pretzels": [
+  37,
+  184
+ ],
+ "broccoli": [
+  7,
+  28
+ ],
+ "butter cake": [
+  10,
+  50
+ ],
+ "caramel cream": [
+  1,
+  5
+ ],
+ "champagne punch": [
+  42,
+  209
+ ],
+ "stuffed mushrooms": [
+  282,
+  1378
+ ],
+ "chocolate drops": [
+  2,
+  10
+ ],
+ "chocolate macaroons": [
+  9,
+  43
+ ],
+ "breaded cauliflower": [
+  16,
+  79
+ ],
+ "fried cucumbers": [
+  4,
+  20
+ ],
+ "croutons": [
+  190,
+  950
+ ],
+ "creme brulee": [
+  116,
+  566.5
+ ],
+ "date pudding": [
+  11,
+  54
+ ],
+ "date cake": [
+  9,
+  34
+ ],
+ "egg rolls": [
+  52,
+  240
+ ],
+ "russian soup": [
+  4,
+  18
+ ],
+ "potato souffle": [
+  5,
+  24
+ ],
+ "fried noodles": [
+  2,
+  10
+ ],
+ "fruit bread": [
+  2,
+  10
+ ],
+ "baked rice": [
+  40,
+  196
+ ],
+ "mixed salad": [
+  3,
+  15
+ ],
+ "yeast waffles": [
+  22,
+  110
+ ],
+ "barley broth": [
+  2,
+  7
+ ],
+ "glazed salmon": [
+  12,
+  53
+ ],
+ "gluhwein": [
+  5,
+  25
+ ],
+ "mulled wine": [
+  28,
+  138
+ ],
+ "semolina cake": [
+  1,
+  5
+ ],
+ "grog": [
+  2,
+  9
+ ],
+ "ham and eggs": [
+  4,
+  20
+ ],
+ "hazelnut meringues": [
+  1,
+  5
+ ],
+ "hazelnut cookies": [
+  2,
+  10
+ ],
+ "herb butter": [
+  3,
+  13
+ ],
+ "raspberry mousse": [
+  1,
+  4
+ ],
+ "coffee glaze": [
+  1,
+  5
+ ],
+ "kaiserschmarren": [
+  2,
+  9
+ ],
+ "cold strawberry soup": [
+  1,
+  5
+ ],
+ "cold raspberry soup": [
+  1,
+  4
+ ],
+ "potato hash": [
+  13,
+  65
+ ],
+ "cherry dumplings": [
+  1,
+  4
+ ],
+ "garlic sauce": [
+  13,
+  60
+ ],
+ "sauerkraut soup": [
+  11,
+  52
+ ],
+ "cheese souffle": [
+  10,
+  49
+ ],
+ "salmon on grill": [
+  1,
+  5
+ ],
+ "salmon fillets": [
+  11,
+  55
+ ],
+ "lemon ice": [
+  3,
+  14
+ ],
+ "linzertorte": [
+  1,
+  5
+ ],
+ "linzer torte": [
+  4,
+  17
+ ],
+ "pasta": [
+  61,
+  300
+ ],
+ "almond pudding": [
+  2,
+  10
+ ],
+ "poppy seed cake": [
+  25,
+  115
+ ],
+ "poppy seed filling": [
+  5,
+  25
+ ],
+ "mustard butter": [
+  1,
+  5
+ ],
+ "noodle casserole": [
+  5,
+  25
+ ],
+ "nut cake": [
+  1,
+  4
+ ],
+ "nut roll": [
+  6,
+  30
+ ],
+ "orange salad": [
+  7,
+  35
+ ],
+ "paprika chicken": [
+  24,
+  108
+ ],
+ "paprika potatoes": [
+  31,
+  145.5
+ ],
+ "parmesan rice": [
+  5,
+  17
+ ],
+ "polish salad": [
+  3,
+  15
+ ],
+ "sauteed potatoes": [
+  1,
+  5
+ ],
+ "pork loin roast": [
+  8,
+  38.5
+ ],
+ "pork schnitzel": [
+  28,
+  139
+ ],
+ "profiteroles": [
+  1,
+  5
+ ],
+ "noodle pudding": [
+  3,
+  11
+ ],
+ "quince paste": [
+  3,
+  15
+ ],
+ "mushroom ragout": [
+  3,
+  15
+ ],
+ "rice croquettes": [
+  4,
+  18
+ ],
+ "beef goulash": [
+  15,
+  68
+ ],
+ "risotto": [
+  75,
+  367
+ ],
+ "sachertorte": [
+  1,
+  5
+ ],
+ "vegetable salad": [
+  3,
+  14
+ ],
+ "white bean salad": [
+  10,
+  45.5
+ ],
+ "salpicon": [
+  1,
+  5
+ ],
+ "sand tarts": [
+  1,
+  5
+ ],
+ "hot mustard sauce": [
+  1,
+  5
+ ],
+ "sauteed kidneys": [
+  3,
+  15
+ ],
+ "scheiterhaufen": [
+  1,
+  5
+ ],
+ "chocolate cream": [
+  3,
+  15
+ ],
+ "chocolate glaze": [
+  22,
+  109
+ ],
+ "bread sauce": [
+  2,
+  7
+ ],
+ "spanish cream": [
+  1,
+  5
+ ],
+ "spinach noodles": [
+  5,
+  25
+ ],
+ "braided bread": [
+  2,
+  10
+ ],
+ "sweet cabbage": [
+  1,
+  5
+ ],
+ "topfenknodel": [
+  1,
+  5
+ ],
+ "vanillekipferl": [
+  1,
+  5
+ ],
+ "viennese torte": [
+  1,
+  4
+ ],
+ "warm cabbage salad": [
+  1,
+  5
+ ],
+ "wine cake": [
+  2,
+  10
+ ],
+ "english muffins": [
+  38,
+  178.5
+ ],
+ "chocolate babka": [
+  21,
+  105
+ ],
+ "baking powder babka": [
+  6,
+  30
+ ],
+ "stewed lamb": [
+  1,
+  5
+ ],
+ "baked steak": [
+  59,
+  295
+ ],
+ "french pancakes": [
+  1,
+  5
+ ],
+ "cornmeal pancakes": [
+  28,
+  138
+ ],
+ "polish pancakes": [
+  2,
+  9
+ ],
+ "squash pancakes": [
+  17,
+  85
+ ],
+ "rice pancakes": [
+  3,
+  15
+ ],
+ "ham and egg sandwiches": [
+  1,
+  4
+ ],
+ "spanish rolls": [
+  1,
+  5
+ ],
+ "breakfast rolls": [
+  3,
+  12
+ ],
+ "potato rolls": [
+  59,
+  295
+ ],
+ "whole wheat bread": [
+  64,
+  305
+ ],
+ "rye bread": [
+  16,
+  73
+ ],
+ "sugar cookies": [
+  293,
+  1330
+ ],
+ "chocolate cookies": [
+  19,
+  88.5
+ ],
+ "sour cream cookies": [
+  12,
+  57
+ ],
+ "peanut cookies": [
+  5,
+  23
+ ],
+ "fried tripe": [
+  4,
+  16
+ ],
+ "tea jelly": [
+  11,
+  44
+ ],
+ "golabki": [
+  21,
+  95
+ ],
+ "stuffed cabbage rolls": [
+  108,
+  535.5
+ ],
+ "graham muffins": [
+  1,
+  5
+ ],
+ "spanish scrambled eggs": [
+  4,
+  20
+ ],
+ "swiss scrambled eggs": [
+  3,
+  13.5
+ ],
+ "jambalaya": [
+  154,
+  757.5
+ ],
+ "jelly roll": [
+  32,
+  153
+ ],
+ "tomato sandwiches": [
+  4,
+  20
+ ],
+ "cheese canapes": [
+  2,
+  7
+ ],
+ "potatoes au gratin": [
+  42,
+  187
+ ],
+ "country style potatoes": [
+  1,
+  5
+ ],
+ "watermelon": [
+  2,
+  10
+ ],
+ "kedgeree": [
+  16,
+  66
+ ],
+ "fluffy dumplings": [
+  15,
+  74
+ ],
+ "pork cutlets": [
+  17,
+  81
+ ],
+ "chicken croquettes": [
+  38,
+  184
+ ],
+ "salmon croquettes": [
+  54,
+  242.5
+ ],
+ "steamed chicken": [
+  1,
+  5
+ ],
+ "peach pudding": [
+  1,
+  5
+ ],
+ "chocolate icing": [
+  11,
+  50
+ ],
+ "icing": [
+  23,
+  104
+ ],
+ "parsley butter": [
+  3,
+  15
+ ],
+ "cucumber salad with sour cream": [
+  4,
+  20
+ ],
+ "german dumplings": [
+  8,
+  36
+ ],
+ "braised cucumbers": [
+  1,
+  5
+ ],
+ "orangeade": [
+  1,
+  5
+ ],
+ "lemon pie": [
+  32,
+  157
+ ],
+ "rhubarb pie": [
+  16,
+  73.5
+ ],
+ "apple pandowdy": [
+  21,
+  95
+ ],
+ "baked bananas": [
+  51,
+  251
+ ],
+ "lazy dumplings": [
+  5,
+  25
+ ],
+ "turkish pilaf": [
+  2,
+  9
+ ],
+ "ginger cake": [
+  17,
+  85
+ ],
+ "summer soup": [
+  1,
+  5
+ ],
+ "mexican stew": [
+  6,
+  28
+ ],
+ "lamb stew": [
+  11,
+  50
+ ],
+ "oyster stew": [
+  54,
+  263
+ ],
+ "spinach dumplings": [
+  1,
+  5
+ ],
+ "potato fritters": [
+  3,
+  15
+ ],
+ "cheese fritters": [
+  4,
+  18
+ ],
+ "macedonian salad": [
+  2,
+  9
+ ],
+ "ham salad": [
+  46,
+  227
+ ],
+ "lentils": [
+  1,
+  4
+ ],
+ "french salad dressing": [
+  45,
+  225
+ ],
+ "creole sauce": [
+  10,
+  47
+ ],
+ "pot roast": [
+  235,
+  1167.5
+ ],
+ "baked ham": [
+  58,
+  288
+ ],
+ "ham with pasta": [
+  9,
+  40.5
+ ],
+ "baked sweet potatoes": [
+  37,
+  181
+ ],
+ "cranberry cake": [
+  16,
+  76.5
+ ],
+ "vinaigrette": [
+  38,
+  186.5
+ ],
+ "fruit soup": [
+  6,
+  29
+ ],
+ "tomato bisque": [
+  31,
+  153
+ ],
+ "pumpkin soup": [
+  91,
+  433
+ ],
+ "cucumber boats": [
+  16,
+  80
+ ],
+ "frog legs": [
+  2,
+  9
+ ],
+ "pork adobo": [
+  8,
+  31
+ ],
+ "lamb meatballs": [
+  5,
+  25
+ ],
+ "ambrosia": [
+  38,
+  183.5
+ ],
+ "fruit compote": [
+  8,
+  40
+ ],
+ "queen pudding": [
+  2,
+  9
+ ],
+ "stuffed zucchini": [
+  123,
+  601
+ ],
+ "stuffed peaches": [
+  4,
+  19
+ ],
+ "avocado salad": [
+  31,
+  148
+ ],
+ "beet salad": [
+  14,
+  67
+ ],
+ "braised fava beans": [
+  1,
+  5
+ ],
+ "leche asada": [
+  1,
+  3
+ ],
+ "fried milk": [
+  11,
+  44
+ ],
+ "migas": [
+  39,
+  194
+ ],
+ "meatball soup": [
+  53,
+  260
+ ],
+ "braised artichokes": [
+  18,
+  90
+ ],
+ "rolls": [
+  38,
+  176
+ ],
+ "roasted onions": [
+  9,
+  44
+ ],
+ "pork ribs": [
+  5,
+  23
+ ],
+ "candied watermelon rind": [
+  1,
+  5
+ ],
+ "pea salad": [
+  65,
+  318.5
+ ],
+ "pork stew": [
+  3,
+  15
+ ],
+ "flan de cafe": [
+  1,
+  4
+ ],
+ "chicken fricassee": [
+  11,
+  51.5
+ ],
+ "fried chicken strips": [
+  3,
+  15
+ ],
+ "cauliflower fritters": [
+  12,
+  59
+ ],
+ "corn fritters": [
+  109,
+  522
+ ],
+ "squash fritters": [
+  6,
+  28
+ ],
+ "cookies": [
+  52,
+  253.5
+ ],
+ "butter cookies": [
+  288,
+  1423
+ ],
+ "light cookies": [
+  1,
+  2
+ ],
+ "mushroom stew": [
+  10,
+  43
+ ],
+ "peach ice cream": [
+  32,
+  156
+ ],
+ "peach ice": [
+  1,
+  5
+ ],
+ "hard boiled eggs": [
+  141,
+  705
+ ],
+ "fried ham": [
+  9,
+  40.5
+ ],
+ "stuffed sole": [
+  2,
+  10
+ ],
+ "chocolate meringue": [
+  1,
+  5
+ ],
+ "corn cake": [
+  15,
+  74
+ ],
+ "drunken fish": [
+  2,
+  7
+ ],
+ "fried cabbage": [
+  100,
+  494
+ ],
+ "grilled salmon": [
+  102,
+  501
+ ],
+ "salsa": [
+  237,
+  1147.5
+ ],
+ "sauce": [
+  2,
+  10
+ ],
+ "salsa picante": [
+  2,
+  10
+ ],
+ "garden vegetable soup": [
+  52,
+  260
+ ],
+ "lettuce soup": [
+  10,
+  40
+ ],
+ "stuffed leg of lamb": [
+  2,
+  10
+ ],
+ "german cake": [
+  3,
+  15
+ ],
+ "asparagus omelette": [
+  1,
+  5
+ ],
+ "arroz blanco": [
+  1,
+  4
+ ],
+ "white rice": [
+  190,
+  943.5
+ ],
+ "bunuelos": [
+  16,
+  80
+ ],
+ "zucchini saute": [
+  10,
+  50
+ ],
+ "beef meatballs": [
+  5,
+  25
+ ],
+ "roast rabbit": [
+  1,
+  4
+ ],
+ "croquetas": [
+  2,
+  9
+ ],
+ "eggs la russe": [
+  2,
+  9
+ ],
+ "cooked asparagus": [
+  1,
+  4
+ ],
+ "rabbit stew": [
+  9,
+  45
+ ],
+ "turkey stew": [
+  6,
+  30
+ ],
+ "turkish eggs": [
+  8,
+  40
+ ],
+ "braised lentils": [
+  2,
+  7
+ ],
+ "garlic butter": [
+  88,
+  439
+ ],
+ "crab butter": [
+  13,
+  65
+ ],
+ "fish stew": [
+  28,
+  116
+ ],
+ "puffed potatoes": [
+  3,
+  15
+ ],
+ "pollo frito": [
+  1,
+  5
+ ],
+ "carrot potage": [
+  1,
+  4
+ ],
+ "belgian stew": [
+  1,
+  4
+ ],
+ "vegetable stew": [
+  2,
+  9
+ ],
+ "salsa blanca": [
+  1,
+  5
+ ],
+ "fried sardines": [
+  2,
+  8
+ ],
+ "leek cream soup": [
+  3,
+  15
+ ],
+ "provencal soup": [
+  1,
+  5
+ ],
+ "tinola": [
+  1,
+  5
+ ],
+ "spanish omelet": [
+  11,
+  53
+ ],
+ "chicken meatballs": [
+  8,
+  36
+ ],
+ "arroz con leche": [
+  5,
+  25
+ ],
+ "rice with milk": [
+  2,
+  8
+ ],
+ "fried squash": [
+  1,
+  5
+ ],
+ "steak": [
+  22,
+  108
+ ],
+ "orange sponge cake": [
+  5,
+  20
+ ],
+ "coconut pudding": [
+  1,
+  5
+ ],
+ "carne asada": [
+  20,
+  91.5
+ ],
+ "carne guisada": [
+  13,
+  61
+ ],
+ "almond biscotti": [
+  161,
+  784
+ ],
+ "chicken cutlets": [
+  11,
+  52.5
+ ],
+ "churros": [
+  18,
+  90
+ ],
+ "coconut candy": [
+  9,
+  44
+ ],
+ "cocktail": [
+  1,
+  5
+ ],
+ "cream": [
+  1,
+  5
+ ],
+ "avocado cream": [
+  1,
+  5
+ ],
+ "raspberry dessert": [
+  2,
+  10
+ ],
+ "stewed green beans": [
+  1,
+  5
+ ],
+ "empanadas": [
+  16,
+  80
+ ],
+ "cheese enchiladas": [
+  42,
+  197.5
+ ],
+ "garden salad": [
+  6,
+  30
+ ],
+ "chayote salad": [
+  4,
+  20
+ ],
+ "mexican salad": [
+  65,
+  324
+ ],
+ "crackers": [
+  14,
+  56
+ ],
+ "lemon cookies": [
+  28,
+  134
+ ],
+ "stewed chayote": [
+  6,
+  30
+ ],
+ "cinnamon ice cream": [
+  3,
+  15
+ ],
+ "ranch style eggs": [
+  1,
+  5
+ ],
+ "baked macaroni": [
+  14,
+  67
+ ],
+ "madeleines": [
+  2,
+  10
+ ],
+ "candied apples": [
+  6,
+  30
+ ],
+ "marzipan": [
+  4,
+  20
+ ],
+ "oatmeal muffins": [
+  107,
+  502.5
+ ],
+ "sweet rolls": [
+  6,
+  28.5
+ ],
+ "bread": [
+  67,
+  327
+ ],
+ "raisin bread": [
+  12,
+  54
+ ],
+ "potato puffs": [
+  15,
+  70
+ ],
+ "milk cake": [
+  1,
+  5
+ ],
+ "potato pie": [
+  11,
+  55
+ ],
+ "raisin cake": [
+  1,
+  5
+ ],
+ "banana cake": [
+  194,
+  935
+ ],
+ "chicken with olives": [
+  6,
+  28
+ ],
+ "chicken with capers": [
+  1,
+  5
+ ],
+ "polvorones": [
+  1,
+  5
+ ],
+ "shortbread cookies": [
+  129,
+  636.5
+ ],
+ "potato omelette": [
+  1,
+  5
+ ],
+ "quesadillas": [
+  44,
+  213.5
+ ],
+ "plantain fritters": [
+  1,
+  5
+ ],
+ "roasted tomato sauce": [
+  4,
+  20
+ ],
+ "crab soup": [
+  14,
+  68.5
+ ],
+ "white bean soup": [
+  16,
+  79
+ ],
+ "chickpea soup": [
+  5,
+  17
+ ],
+ "sausage soup": [
+  14,
+  70
+ ],
+ "sweet tamales": [
+  4,
+  20
+ ],
+ "tomatoes au gratin": [
+  2,
+  10
+ ],
+ "flour tortilla": [
+  64,
+  320
+ ],
+ "swiss chard": [
+  2,
+  10
+ ],
+ "adobo": [
+  2,
+  10
+ ],
+ "albondigas": [
+  7,
+  33
+ ],
+ "meatballs": [
+  219,
+  1065.5
+ ],
+ "rice meatballs": [
+  1,
+  5
+ ],
+ "veal meatballs": [
+  6,
+  30
+ ],
+ "roasted artichokes": [
+  8,
+  36
+ ],
+ "custard pudding": [
+  4,
+  18
+ ],
+ "candied almonds": [
+  26,
+  130
+ ],
+ "pomegranate syrup": [
+  3,
+  15
+ ],
+ "peach custard": [
+  1,
+  2
+ ],
+ "venison roast": [
+  1,
+  4
+ ],
+ "bacalao": [
+  1,
+  4
+ ],
+ "cod provencal": [
+  3,
+  15
+ ],
+ "barbacoa": [
+  12,
+  57
+ ],
+ "fried beets": [
+  2,
+  10
+ ],
+ "chocolate biscuits": [
+  4,
+  18
+ ],
+ "corn biscuits": [
+  1,
+  2
+ ],
+ "orange biscuits": [
+  10,
+  49
+ ],
+ "cheese biscuits": [
+  23,
+  109
+ ],
+ "wine biscuits": [
+  1,
+  4
+ ],
+ "corn pudding": [
+  212,
+  1040
+ ],
+ "fried squash puffs": [
+  1,
+  5
+ ],
+ "sweet potato fritters": [
+  4,
+  17
+ ],
+ "caldillo": [
+  7,
+  29.5
+ ],
+ "fried shrimp": [
+  16,
+  80
+ ],
+ "stuffed sweet potatoes": [
+  13,
+  64
+ ],
+ "almond meringue cookies": [
+  1,
+  3
+ ],
+ "chilaquiles": [
+  13,
+  64
+ ],
+ "chile verde": [
+  5,
+  24
+ ],
+ "green chile sauce": [
+  11,
+  53
+ ],
+ "stuffed poblano peppers": [
+  8,
+  40
+ ],
+ "stuffed chiles with cheese": [
+  1,
+  5
+ ],
+ "party ribs": [
+  3,
+  15
+ ],
+ "lamb ribs": [
+  2,
+  6
+ ],
+ "italian meatballs": [
+  106,
+  517.5
+ ],
+ "sauteed green beans": [
+  5,
+  22
+ ],
+ "meat pies": [
+  22,
+  104
+ ],
+ "empanadillas de carne": [
+  1,
+  5
+ ],
+ "enchiladas": [
+  89,
+  426
+ ],
+ "french crepes": [
+  3,
+  15
+ ],
+ "english pancakes": [
+  10,
+  33
+ ],
+ "zucchini salad": [
+  5,
+  22.5
+ ],
+ "pea and tomato salad": [
+  4,
+  20
+ ],
+ "biscuit": [
+  2,
+  10
+ ],
+ "fried chickpeas": [
+  1,
+  4
+ ],
+ "stewed chickpeas": [
+  2,
+  9
+ ],
+ "gazpacho andaluz": [
+  2,
+  10
+ ],
+ "red snapper stew": [
+  3,
+  12
+ ],
+ "oven stew": [
+  1,
+  5
+ ],
+ "venison stew": [
+  49,
+  245
+ ],
+ "ice cream": [
+  15,
+  75
+ ],
+ "cherry ice cream": [
+  1,
+  4
+ ],
+ "bitter orange ice cream": [
+  3,
+  10.5
+ ],
+ "pineapple ice cream": [
+  4,
+  20
+ ],
+ "custard ice cream": [
+  5,
+  21
+ ],
+ "grilled mushrooms": [
+  38,
+  190
+ ],
+ "pomegranate jelly": [
+  4,
+  20
+ ],
+ "apple syrup": [
+  10,
+  50
+ ],
+ "coconut milk": [
+  4,
+  18
+ ],
+ "almond milk": [
+  19,
+  91
+ ],
+ "limonada": [
+  12,
+  53
+ ],
+ "roasted pork loin": [
+  1,
+  5
+ ],
+ "stuffed pork loin": [
+  4,
+  20
+ ],
+ "cuban stew": [
+  1,
+  5
+ ],
+ "zucchini cake": [
+  28,
+  139
+ ],
+ "grilled oysters": [
+  4,
+  20
+ ],
+ "peanut brittle": [
+  71,
+  344
+ ],
+ "egg pie": [
+  2,
+  10
+ ],
+ "milk pie": [
+  11,
+  49
+ ],
+ "fish": [
+  1,
+  4
+ ],
+ "turkey hash": [
+  13,
+  61
+ ],
+ "pineapple water": [
+  11,
+  55
+ ],
+ "pina asada": [
+  5,
+  22.5
+ ],
+ "chicken dish": [
+  4,
+  16
+ ],
+ "braised chicken": [
+  2,
+  10
+ ],
+ "garden chicken": [
+  7,
+  35
+ ],
+ "grilled chicken": [
+  18,
+  83
+ ],
+ "drunken chicken": [
+  5,
+  21.5
+ ],
+ "chicken with almonds": [
+  1,
+  5
+ ],
+ "chicken in mustard sauce": [
+  13,
+  65
+ ],
+ "chicken in wine": [
+  10,
+  50
+ ],
+ "lemon dessert": [
+  7,
+  35
+ ],
+ "pineapple dessert": [
+  6,
+  24
+ ],
+ "pine nut dessert": [
+  1,
+  4
+ ],
+ "chestnut stew": [
+  1,
+  5
+ ],
+ "cabbage stew": [
+  7,
+  35
+ ],
+ "chickpea stew": [
+  7,
+  32.5
+ ],
+ "lentil stew": [
+  29,
+  143
+ ],
+ "cream cheese": [
+  20,
+  100
+ ],
+ "marinated salmon": [
+  11,
+  55
+ ],
+ "clam sauce": [
+  2,
+  6
+ ],
+ "italian tomato sauce": [
+  10,
+  47
+ ],
+ "bay leaf sauce": [
+  1,
+  4
+ ],
+ "sangria": [
+  247,
+  1230
+ ],
+ "spanish sangria": [
+  6,
+  29
+ ],
+ "garlic soup": [
+  42,
+  200
+ ],
+ "sopa de albondigas": [
+  19,
+  95
+ ],
+ "cabbage soup with cheese": [
+  11,
+  55
+ ],
+ "polenta soup": [
+  2,
+  9
+ ],
+ "sopa de tortilla": [
+  1,
+  5
+ ],
+ "tortilla soup": [
+  19,
+  91
+ ],
+ "potato puff": [
+  18,
+  84
+ ],
+ "tinga": [
+  13,
+  65
+ ],
+ "tinga poblana": [
+  5,
+  25
+ ],
+ "pumpkin cake": [
+  55,
+  273
+ ],
+ "squash cake": [
+  8,
+  40
+ ],
+ "sweet potato cake": [
+  6,
+  29
+ ],
+ "fresh coconut cake": [
+  2,
+  9
+ ],
+ "torta de elote": [
+  3,
+  15
+ ],
+ "turkey pie": [
+  1,
+  5
+ ],
+ "sour cherry cake": [
+  10,
+  50
+ ],
+ "fried potato cake": [
+  6,
+  30
+ ],
+ "pear cake": [
+  8,
+  37
+ ],
+ "crazy cake": [
+  26,
+  119
+ ],
+ "spanish egg tortilla": [
+  2,
+  10
+ ],
+ "mushroom toasts": [
+  6,
+  29
+ ],
+ "caffe latte gelato": [
+  2,
+  10
+ ],
+ "grilled artichokes": [
+  12,
+  54
+ ],
+ "fried carrots": [
+  7,
+  31.5
+ ],
+ "stuffed shells": [
+  45,
+  213.5
+ ],
+ "anchovy crostini": [
+  4,
+  20
+ ],
+ "green beans in egg sauce": [
+  2,
+  9
+ ],
+ "fried apples": [
+  48,
+  233
+ ],
+ "banana ice cream": [
+  20,
+  94
+ ],
+ "gnocchi alla romana": [
+  1,
+  5
+ ],
+ "potato gnocchi": [
+  19,
+  94
+ ],
+ "passatelli soup": [
+  1,
+  4
+ ],
+ "osso buco": [
+  1,
+  5
+ ],
+ "braised veal shanks": [
+  1,
+  5
+ ],
+ "almond balls": [
+  3,
+  14
+ ],
+ "pasta margherita": [
+  1,
+  5
+ ],
+ "meat pie": [
+  10,
+  47.5
+ ],
+ "peas with prosciutto": [
+  3,
+  15
+ ],
+ "deviled chicken": [
+  26,
+  122
+ ],
+ "pollo alla cacciatora": [
+  2,
+  10
+ ],
+ "hunter style chicken": [
+  1,
+  4
+ ],
+ "risotto with peas": [
+  7,
+  35
+ ],
+ "salsa verde": [
+  25,
+  123
+ ],
+ "green sauce": [
+  1,
+  5
+ ],
+ "saltimbocca alla romana": [
+  4,
+  20
+ ],
+ "lemon syrup": [
+  11,
+  55
+ ],
+ "chicken souffle": [
+  1,
+  5
+ ],
+ "torta di riso": [
+  3,
+  15
+ ],
+ "tomato tart": [
+  6,
+  30
+ ],
+ "zucchini tart": [
+  3,
+  12
+ ],
+ "yellow squash soup": [
+  1,
+  3
+ ],
+ "casserole": [
+  37,
+  157.5
+ ],
+ "rice casserole": [
+  13,
+  57
+ ],
+ "mushrooms in cream": [
+  14,
+  70
+ ],
+ "cod croquettes": [
+  2,
+  10
+ ],
+ "lamb chops au gratin": [
+  1,
+  5
+ ],
+ "turkey": [
+  7,
+  35
+ ],
+ "meat stock": [
+  1,
+  5
+ ],
+ "vegetable stock": [
+  29,
+  140.5
+ ],
+ "filet mignon": [
+  2,
+  10
+ ],
+ "pork tenderloin": [
+  877,
+  4380.5
+ ],
+ "meringue cookies": [
+  30,
+  137
+ ],
+ "grilled eggs": [
+  3,
+  15
+ ],
+ "creamed eggs": [
+  2,
+  10
+ ],
+ "gratineed onion soup": [
+  5,
+  25
+ ],
+ "pate choux": [
+  8,
+  38
+ ],
+ "oxtail stew": [
+  2,
+  8
+ ],
+ "rissoles": [
+  30,
+  141.5
+ ],
+ "riz au lait": [
+  3,
+  13.5
+ ],
+ "garlic butter sauce": [
+  5,
+  20
+ ],
+ "ravigote sauce": [
+  1,
+  4
+ ],
+ "poached egg soup": [
+  1,
+  3
+ ],
+ "tuna": [
+  15,
+  75
+ ],
+ "bread stuffing": [
+  52,
+  260
+ ],
+ "angel cake": [
+  1,
+  5
+ ],
+ "apple meringue": [
+  1,
+  5
+ ],
+ "apple meringue pie": [
+  1,
+  5
+ ],
+ "apple pot pie": [
+  1,
+  4
+ ],
+ "apple snow": [
+  4,
+  20
+ ],
+ "asparagus on toast": [
+  1,
+  4
+ ],
+ "baked apple dumplings": [
+  3,
+  15
+ ],
+ "baked apple pudding": [
+  16,
+  80
+ ],
+ "baked clams": [
+  3,
+  15
+ ],
+ "baked custard": [
+  49,
+  220.5
+ ],
+ "baked fish": [
+  77,
+  377
+ ],
+ "baked grits": [
+  2,
+  8
+ ],
+ "baked onions": [
+  7,
+  35
+ ],
+ "baked pears": [
+  14,
+  70
+ ],
+ "baked tomatoes": [
+  39,
+  186
+ ],
+ "banana pie": [
+  6,
+  27
+ ],
+ "batter bread": [
+  5,
+  21
+ ],
+ "bavarian cream": [
+  22,
+  103
+ ],
+ "blackberry roll": [
+  1,
+  3
+ ],
+ "blackberry syrup": [
+  6,
+  30
+ ],
+ "boiled custard": [
+  6,
+  30
+ ],
+ "boiled okra": [
+  3,
+  15
+ ],
+ "boston brown bread": [
+  23,
+  109
+ ],
+ "brabant potatoes": [
+  2,
+  10
+ ],
+ "brandy sauce": [
+  2,
+  8
+ ],
+ "bread and butter pudding": [
+  29,
+  143
+ ],
+ "brioches": [
+  1,
+  4
+ ],
+ "broiled fish": [
+  2,
+  10
+ ],
+ "broiled oysters": [
+  3,
+  15
+ ],
+ "broiled tomatoes": [
+  18,
+  89
+ ],
+ "brown bread": [
+  17,
+  84
+ ],
+ "buttermilk bread": [
+  27,
+  126
+ ],
+ "buttermilk cake": [
+  19,
+  87.5
+ ],
+ "cafe au lait": [
+  13,
+  62.5
+ ],
+ "caramel": [
+  2,
+  9
+ ],
+ "caramel cake": [
+  21,
+  101
+ ],
+ "caramel ice cream": [
+  1,
+  5
+ ],
+ "caramel oranges": [
+  3,
+  12
+ ],
+ "caramels": [
+  32,
+  155.5
+ ],
+ "champagne cocktail": [
+  11,
+  55
+ ],
+ "cheese straws": [
+  57,
+  272.5
+ ],
+ "cherry jelly": [
+  20,
+  100
+ ],
+ "cherry pie": [
+  182,
+  909
+ ],
+ "chicken and rice": [
+  35,
+  151.5
+ ],
+ "chicken with mushrooms": [
+  19,
+  85.5
+ ],
+ "chili sauce": [
+  44,
+  210
+ ],
+ "chocolate caramels": [
+  1,
+  5
+ ],
+ "chocolate cream drops": [
+  1,
+  5
+ ],
+ "chocolate cream pie": [
+  263,
+  1305.5
+ ],
+ "chocolate ice": [
+  1,
+  5
+ ],
+ "chocolate layer cake": [
+  2,
+  10
+ ],
+ "chocolate marble cake": [
+  4,
+  20
+ ],
+ "chocolate puddings": [
+  3,
+  15
+ ],
+ "christmas plum pudding": [
+  8,
+  40
+ ],
+ "cinnamon biscuits": [
+  81,
+  403
+ ],
+ "clam fritters": [
+  1,
+  5
+ ],
+ "clam pie": [
+  1,
+  5
+ ],
+ "coconut pie": [
+  20,
+  98
+ ],
+ "coconut soup": [
+  5,
+  25
+ ],
+ "coffee bavarian cream": [
+  1,
+  5
+ ],
+ "corn dodgers": [
+  4,
+  14.5
+ ],
+ "corn on cob": [
+  80,
+  400
+ ],
+ "corn oysters": [
+  9,
+  44
+ ],
+ "corn salad": [
+  42,
+  203
+ ],
+ "cornmeal bread": [
+  1,
+  4
+ ],
+ "cornmeal muffins": [
+  19,
+  88
+ ],
+ "cornmeal mush": [
+  18,
+  89
+ ],
+ "cornmeal waffles": [
+  13,
+  60
+ ],
+ "cottage pudding": [
+  3,
+  15
+ ],
+ "cranberry sauce": [
+  226,
+  1114
+ ],
+ "crawfish bisque": [
+  2,
+  10
+ ],
+ "cream of asparagus soup": [
+  61,
+  297
+ ],
+ "cream of onion soup": [
+  15,
+  75
+ ],
+ "cream of tomato soup": [
+  66,
+  323
+ ],
+ "creamed celery": [
+  3,
+  15
+ ],
+ "creamed corn": [
+  105,
+  513.5
+ ],
+ "creamed potatoes": [
+  3,
+  13
+ ],
+ "creamed turnips": [
+  1,
+  4
+ ],
+ "creole jambalaya": [
+  19,
+  95
+ ],
+ "crumpets": [
+  59,
+  283.5
+ ],
+ "curry": [
+  2,
+  9
+ ],
+ "pound cake": [
+  53,
+  260
+ ],
+ "deviled oysters": [
+  8,
+  39
+ ],
+ "drawn butter": [
+  1,
+  4
+ ],
+ "drop biscuits": [
+  18,
+  82.5
+ ],
+ "duck sauce": [
+  8,
+  24
+ ],
+ "egg muffins": [
+  1,
+  4
+ ],
+ "eggplant fritters": [
+  4,
+  20
+ ],
+ "family bread": [
+  1,
+  5
+ ],
+ "fig cake": [
+  3,
+  15
+ ],
+ "flannel cakes": [
+  3,
+  14
+ ],
+ "floating island": [
+  1,
+  1
+ ],
+ "fried corn": [
+  25,
+  116
+ ],
+ "fried plantains": [
+  10,
+  47.5
+ ],
+ "fried soft shell crabs": [
+  3,
+  15
+ ],
+ "fried tomatoes": [
+  4,
+  12
+ ],
+ "frozen bananas": [
+  21,
+  104
+ ],
+ "frozen oranges": [
+  3,
+  15
+ ],
+ "griddle cakes": [
+  3,
+  15
+ ],
+ "hard sauce": [
+  1,
+  5
+ ],
+ "hominy cakes": [
+  1,
+  5
+ ],
+ "hot lemonade": [
+  3,
+  15
+ ],
+ "indian pudding": [
+  7,
+  32
+ ],
+ "johnny cake": [
+  8,
+  36
+ ],
+ "lady fingers": [
+  12,
+  59
+ ],
+ "lemon drops": [
+  6,
+  27
+ ],
+ "lemon layer cake": [
+  14,
+  62.5
+ ],
+ "lemon meringue pie": [
+  89,
+  422.5
+ ],
+ "lemon sherbet": [
+  9,
+  45
+ ],
+ "lentil salad": [
+  41,
+  196
+ ],
+ "love knots": [
+  2,
+  8
+ ],
+ "lyonnaise potatoes": [
+  8,
+  40
+ ],
+ "macaroni au gratin": [
+  2,
+  9
+ ],
+ "madeira sauce": [
+  10,
+  50
+ ],
+ "mashed parsnips": [
+  5,
+  25
+ ],
+ "molasses cake": [
+  4,
+  18
+ ],
+ "molasses cookies": [
+  80,
+  399
+ ],
+ "molasses pie": [
+  2,
+  8
+ ],
+ "okra gumbo": [
+  7,
+  31
+ ],
+ "omelette souffle": [
+  2,
+  10
+ ],
+ "orange sherbet": [
+  6,
+  27
+ ],
+ "ox tail soup": [
+  2,
+  10
+ ],
+ "oyster dressing": [
+  7,
+  33
+ ],
+ "oyster stuffing for turkey": [
+  3,
+  15
+ ],
+ "peach pie": [
+  74,
+  370
+ ],
+ "peach sherbet": [
+  2,
+  8
+ ],
+ "peach tart": [
+  6,
+  30
+ ],
+ "pear pie": [
+  17,
+  76.5
+ ],
+ "peppermint drops": [
+  2,
+  9
+ ],
+ "pie crust": [
+  270,
+  1335
+ ],
+ "pineapple layer cake": [
+  3,
+  14
+ ],
+ "pineapple pie": [
+  34,
+  164.5
+ ],
+ "pineapple sherbet": [
+  9,
+  45
+ ],
+ "piquant tomato sauce": [
+  4,
+  20
+ ],
+ "plain muffins": [
+  2,
+  6
+ ],
+ "plain waffles": [
+  2,
+  10
+ ],
+ "pork and apple pie": [
+  1,
+  1
+ ],
+ "pumpkin pudding": [
+  32,
+  146.5
+ ],
+ "queen cake": [
+  2,
+  9
+ ],
+ "rainbow cake": [
+  9,
+  41
+ ],
+ "raspberry pie": [
+  15,
+  75
+ ],
+ "raspberry pudding": [
+  7,
+  35
+ ],
+ "rice custard": [
+  73,
+  365
+ ],
+ "rice griddle cakes": [
+  1,
+  5
+ ],
+ "rice milk": [
+  3,
+  12
+ ],
+ "roast chicken": [
+  50,
+  247
+ ],
+ "roast loin of pork": [
+  9,
+  45
+ ],
+ "roasted salmon": [
+  2,
+  10
+ ],
+ "rum punch": [
+  6,
+  26
+ ],
+ "rum sauce": [
+  4,
+  20
+ ],
+ "sally lunn": [
+  2,
+  10
+ ],
+ "savory soup": [
+  1,
+  5
+ ],
+ "scalloped oysters": [
+  9,
+  45
+ ],
+ "shirred eggs": [
+  18,
+  87
+ ],
+ "silver cake": [
+  1,
+  5
+ ],
+ "smothered chicken": [
+  77,
+  364.5
+ ],
+ "snow balls": [
+  1,
+  1
+ ],
+ "spiced peaches": [
+  14,
+  62.5
+ ],
+ "french": [
+  5,
+  22.5
+ ],
+ "strawberry bavarian cream": [
+  13,
+  65
+ ],
+ "strawberry jelly": [
+  2,
+  9
+ ],
+ "strawberry punch": [
+  17,
+  84
+ ],
+ "stuffed green peppers": [
+  2,
+  9
+ ],
+ "sugar plums": [
+  8,
+  37
+ ],
+ "sunshine cake": [
+  1,
+  5
+ ],
+ "sweet corn bread": [
+  3,
+  15
+ ],
+ "sweet potato biscuit": [
+  6,
+  28
+ ],
+ "sweet potato buns": [
+  4,
+  18
+ ],
+ "sweet potato custard pie": [
+  1,
+  4
+ ],
+ "sweet potato pone": [
+  1,
+  4
+ ],
+ "sweet potato waffles": [
+  11,
+  54
+ ],
+ "sweet potatoes": [
+  21,
+  104
+ ],
+ "syllabub": [
+  4,
+  18
+ ],
+ "tamales": [
+  1,
+  5
+ ],
+ "tapioca cream": [
+  1,
+  4
+ ],
+ "tea biscuits": [
+  29,
+  125.5
+ ],
+ "tomato omelette": [
+  1,
+  5
+ ],
+ "trifle": [
+  32,
+  151
+ ],
+ "tutti frutti cake": [
+  1,
+  5
+ ],
+ "veal cutlets breaded": [
+  2,
+  9
+ ],
+ "watermelon sherbet": [
+  1,
+  4
+ ],
+ "welsh rarebit": [
+  31,
+  153.5
+ ],
+ "white cake": [
+  228,
+  963.5
+ ],
+ "white sponge cake": [
+  5,
+  22.5
+ ],
+ "white wine punch": [
+  2,
+  9
+ ],
+ "white wine sauce": [
+  2,
+  6
+ ],
+ "roast duck": [
+  44,
+  220
+ ],
+ "orange icing": [
+  6,
+  27
+ ],
+ "artichoke soup": [
+  6,
+  26.5
+ ],
+ "baked bean soup": [
+  1,
+  5
+ ],
+ "banana salad": [
+  5,
+  22
+ ],
+ "beet soup": [
+  2,
+  10
+ ],
+ "boiled corn": [
+  2,
+  4
+ ],
+ "boiled onions": [
+  3,
+  13.5
+ ],
+ "boiled rice": [
+  2,
+  7
+ ],
+ "boston baked beans": [
+  38,
+  177
+ ],
+ "bran muffins": [
+  187,
+  907
+ ],
+ "chicken la king": [
+  49,
+  237
+ ],
+ "clam soup": [
+  1,
+  5
+ ],
+ "beef consomme": [
+  1,
+  5
+ ],
+ "corn griddle cakes": [
+  6,
+  30
+ ],
+ "corn puffs": [
+  1,
+  4
+ ],
+ "cornstarch pudding": [
+  3,
+  15
+ ],
+ "cottage cheese": [
+  23,
+  105
+ ],
+ "creamed cauliflower": [
+  5,
+  20
+ ],
+ "cumberland sauce": [
+  4,
+  20
+ ],
+ "custard filling": [
+  2,
+  6
+ ],
+ "dinner rolls": [
+  210,
+  946
+ ],
+ "dumplings": [
+  180,
+  890
+ ],
+ "eggs in nest": [
+  26,
+  130
+ ],
+ "french potatoes": [
+  81,
+  366.5
+ ],
+ "fried hominy": [
+  4,
+  20
+ ],
+ "frozen pudding": [
+  1,
+  4
+ ],
+ "glazed sweet potatoes": [
+  7,
+  33
+ ],
+ "ham soup": [
+  2,
+  9
+ ],
+ "scalloped tomatoes": [
+  16,
+  68.5
+ ],
+ "lobster bisque": [
+  76,
+  379
+ ],
+ "lobster chowder": [
+  3,
+  15
+ ],
+ "iced tea": [
+  53,
+  263
+ ],
+ "cabbage with apples": [
+  5,
+  22.5
+ ],
+ "fish stock": [
+  9,
+  42
+ ],
+ "roast turkey": [
+  204,
+  1020
+ ],
+ "creamed chicken": [
+  9,
+  37
+ ],
+ "chicken sandwiches": [
+  3,
+  13.5
+ ],
+ "cinnamon cake": [
+  4,
+  17
+ ],
+ "cinnamon coffee cake": [
+  170,
+  838
+ ],
+ "caramel custard": [
+  5,
+  21.5
+ ],
+ "chestnut stuffing": [
+  2,
+  10
+ ],
+ "oatmeal bread": [
+  42,
+  193.5
+ ],
+ "oatmeal waffles": [
+  18,
+  87
+ ],
+ "custard": [
+  35,
+  172
+ ],
+ "cauliflower au gratin": [
+  49,
+  235.5
+ ],
+ "cauliflower puree": [
+  10,
+  49
+ ],
+ "lentil croquettes": [
+  10,
+  45
+ ],
+ "meat loaf": [
+  11,
+  50
+ ],
+ "lima beans": [
+  7,
+  35
+ ],
+ "salmon soup": [
+  20,
+  100
+ ],
+ "corn pancakes": [
+  3,
+  13.5
+ ],
+ "milk toast": [
+  10,
+  46
+ ],
+ "sweet potatoes au gratin": [
+  5,
+  24
+ ],
+ "strawberry mousse": [
+  49,
+  242
+ ],
+ "strawberry shortcake": [
+  52,
+  252
+ ],
+ "strawberry sauce": [
+  36,
+  177
+ ],
+ "strawberry pie": [
+  101,
+  489
+ ],
+ "mashed sweet potatoes": [
+  137,
+  670
+ ],
+ "spice cookies": [
+  1,
+  5
+ ],
+ "shrimps": [
+  1,
+  4
+ ],
+ "mint sauce": [
+  12,
+  54
+ ],
+ "mulligatawny soup": [
+  25,
+  121
+ ],
+ "huckleberry pie": [
+  5,
+  22.5
+ ],
+ "blueberry pie": [
+  239,
+  1191
+ ],
+ "vegetarian nut loaf": [
+  1,
+  4
+ ],
+ "broiled mushrooms": [
+  4,
+  18
+ ],
+ "fried spaghetti": [
+  16,
+  64
+ ],
+ "parker house rolls": [
+  14,
+  70
+ ],
+ "asparagus souffle": [
+  3,
+  12
+ ],
+ "peach salad": [
+  8,
+  40
+ ],
+ "spinach rolls": [
+  10,
+  50
+ ],
+ "spinach timbale": [
+  3,
+  15
+ ],
+ "spinach souffle": [
+  36,
+  160
+ ],
+ "pumpkin pie": [
+  315,
+  1538
+ ],
+ "red cabbage salad": [
+  15,
+  71
+ ],
+ "pear salad": [
+  8,
+  36
+ ],
+ "raisin cookies": [
+  3,
+  14
+ ],
+ "french dressing": [
+  44,
+  201
+ ],
+ "rhubarb pudding": [
+  7,
+  30.5
+ ],
+ "rhubarb juice": [
+  1,
+  5
+ ],
+ "crab salad": [
+  21,
+  101
+ ],
+ "red cabbage soup": [
+  3,
+  15
+ ],
+ "rice balls": [
+  6,
+  25
+ ],
+ "salad dressing": [
+  63,
+  308
+ ],
+ "salmon mousse": [
+  8,
+  37
+ ],
+ "fried frogs legs": [
+  3,
+  15
+ ],
+ "sardine sandwiches": [
+  2,
+  10
+ ],
+ "mushroom croquettes": [
+  2,
+  9
+ ],
+ "onions au gratin": [
+  3,
+  12
+ ],
+ "sugared cranberries": [
+  23,
+  115
+ ],
+ "candied sweet potatoes": [
+  38,
+  185
+ ],
+ "stuffed celery": [
+  25,
+  120
+ ],
+ "stuffed tomato": [
+  2,
+  9
+ ],
+ "chocolate bread pudding": [
+  22,
+  106
+ ],
+ "ham": [
+  27,
+  135
+ ],
+ "finnish pancake": [
+  5,
+  19
+ ],
+ "finnish coffee bread": [
+  11,
+  55
+ ],
+ "sweet potato souffle": [
+  74,
+  369
+ ],
+ "apple tapioca": [
+  1,
+  5
+ ],
+ "tomato puree": [
+  2,
+  10
+ ],
+ "stuffed clams": [
+  5,
+  25
+ ],
+ "stuffed vegetables": [
+  6,
+  30
+ ],
+ "hungarian stew": [
+  2,
+  9
+ ],
+ "hungarian veal stew": [
+  5,
+  22.5
+ ],
+ "baked cabbage": [
+  29,
+  136
+ ],
+ "baked halibut": [
+  66,
+  326.5
+ ],
+ "baked summer squash": [
+  3,
+  12
+ ],
+ "baked winter squash": [
+  2,
+  7
+ ],
+ "baked spaghetti": [
+  235,
+  1146.5
+ ],
+ "baked sliced potatoes": [
+  6,
+  27
+ ],
+ "baked scallops": [
+  11,
+  44
+ ],
+ "baked mushrooms": [
+  23,
+  109
+ ],
+ "butter frosting": [
+  3,
+  10
+ ],
+ "patty shells": [
+  1,
+  1
+ ],
+ "whole wheat muffins": [
+  6,
+  27
+ ],
+ "mothers cookies": [
+  1,
+  5
+ ],
+ "orange rice pudding": [
+  12,
+  56.5
+ ],
+ "creamed mushroom soup": [
+  1,
+  5
+ ],
+ "halibut steaks": [
+  6,
+  30
+ ],
+ "beef pie": [
+  4,
+  16
+ ],
+ "boiled spinach": [
+  6,
+  27
+ ],
+ "mixed berry compote": [
+  1,
+  5
+ ],
+ "chocolate cream puffs": [
+  7,
+  35
+ ],
+ "wheat bread": [
+  20,
+  97.5
+ ],
+ "wine jelly": [
+  10,
+  47
+ ],
+ "grandmothers apple cake": [
+  1,
+  4
+ ],
+ "soup": [
+  5,
+  22
+ ],
+ "french potato salad": [
+  24,
+  116
+ ],
+ "cauliflower gratin": [
+  6,
+  27
+ ],
+ "raspberry squares": [
+  11,
+  49
+ ],
+ "oat cookies": [
+  8,
+  40
+ ],
+ "indian rice": [
+  11,
+  55
+ ],
+ "irish lamb stew": [
+  18,
+  89
+ ],
+ "christmas porridge": [
+  1,
+  5
+ ],
+ "dumpling": [
+  2,
+  10
+ ],
+ "oven baked fish": [
+  51,
+  255
+ ],
+ "coconut bread": [
+  41,
+  200
+ ],
+ "sausage cake": [
+  3,
+  15
+ ],
+ "buttermilk pudding": [
+  3,
+  15
+ ],
+ "macaroni gratin": [
+  2,
+  8
+ ],
+ "macaroni and cheese": [
+  572,
+  2752
+ ],
+ "swedish pancakes": [
+  92,
+  429
+ ],
+ "red wine jelly": [
+  3,
+  15
+ ],
+ "saffransbrod": [
+  2,
+  10
+ ],
+ "saffron bread": [
+  1,
+  4
+ ],
+ "brussels sprouts soup": [
+  6,
+  30
+ ],
+ "swedish potato salad": [
+  3,
+  13.5
+ ],
+ "tomato beef": [
+  2,
+  6
+ ],
+ "german apple cake": [
+  213,
+  1064
+ ],
+ "oven pancake": [
+  8,
+  33
+ ],
+ "vanilla cake": [
+  27,
+  100.5
+ ],
+ "vegetarian potato soup": [
+  4,
+  20
+ ],
+ "vegetable broth": [
+  2,
+  9
+ ],
+ "wienerschnitzel": [
+  17,
+  85
+ ],
+ "baked egg custard": [
+  4,
+  20
+ ],
+ "apple pancake": [
+  5,
+  21
+ ],
+ "apple bread": [
+  248,
+  1232
+ ],
+ "baked lemon pudding": [
+  5,
+  25
+ ],
+ "baked rice pudding": [
+  57,
+  254
+ ],
+ "banana and orange salad": [
+  8,
+  40
+ ],
+ "beef gravy": [
+  31,
+  155
+ ],
+ "beef olives": [
+  1,
+  4
+ ],
+ "beef stock": [
+  14,
+  70
+ ],
+ "brandy smash": [
+  1,
+  5
+ ],
+ "breakfast salad": [
+  2,
+  10
+ ],
+ "bubble and squeak": [
+  36,
+  167
+ ],
+ "cheesecakes": [
+  1,
+  4
+ ],
+ "chicken pudding": [
+  1,
+  5
+ ],
+ "cock leekie": [
+  1,
+  5
+ ],
+ "cock leekie soup": [
+  4,
+  18
+ ],
+ "curried tomatoes": [
+  5,
+  25
+ ],
+ "curried vegetables": [
+  6,
+  24
+ ],
+ "digestive biscuits": [
+  13,
+  65
+ ],
+ "easter cake": [
+  5,
+  25
+ ],
+ "fish patties": [
+  2,
+  8
+ ],
+ "flan": [
+  100,
+  497
+ ],
+ "fried bread crumbs": [
+  2,
+  10
+ ],
+ "galette": [
+  2,
+  10
+ ],
+ "giblet gravy": [
+  21,
+  105
+ ],
+ "gravy soup": [
+  2,
+  9
+ ],
+ "hasty pudding": [
+  2,
+  10
+ ],
+ "italian bread": [
+  159,
+  789
+ ],
+ "macaroni and cheese salad": [
+  31,
+  155
+ ],
+ "macaroni cheese": [
+  9,
+  41
+ ],
+ "mint julep": [
+  8,
+  29
+ ],
+ "nottingham pudding": [
+  1,
+  5
+ ],
+ "piccalilli": [
+  4,
+  19
+ ],
+ "pikelets": [
+  21,
+  105
+ ],
+ "pink pancakes": [
+  5,
+  25
+ ],
+ "potato and tomato pie": [
+  1,
+  5
+ ],
+ "potato scones": [
+  4,
+  17
+ ],
+ "prawn salad": [
+  2,
+  9
+ ],
+ "queen cakes": [
+  1,
+  5
+ ],
+ "rock cakes": [
+  11,
+  47.5
+ ],
+ "roux": [
+  2,
+  10
+ ],
+ "salmon pie": [
+  11,
+  47
+ ],
+ "scotch broth": [
+  14,
+  65
+ ],
+ "scotch collops": [
+  1,
+  5
+ ],
+ "scotch shortbread": [
+  9,
+  38
+ ],
+ "snow cream": [
+  10,
+  50
+ ],
+ "spanish salad": [
+  1,
+  5
+ ],
+ "steak and kidney pie": [
+  23,
+  113
+ ],
+ "steak and kidney pudding": [
+  3,
+  15
+ ],
+ "steak sauce": [
+  34,
+  151.5
+ ],
+ "tamarind drink": [
+  1,
+  5
+ ],
+ "bakewell pudding": [
+  2,
+  7
+ ],
+ "to make bread": [
+  1,
+  4
+ ],
+ "tomato pie": [
+  84,
+  402
+ ],
+ "veal stock": [
+  1,
+  5
+ ],
+ "welsh rabbit": [
+  3,
+  14
+ ],
+ "angels on horseback": [
+  4,
+  20
+ ],
+ "apfel kuchen": [
+  1,
+  5
+ ],
+ "apple butter": [
+  104,
+  512.5
+ ],
+ "apple custard": [
+  4,
+  20
+ ],
+ "apple puff": [
+  1,
+  4
+ ],
+ "apple salad": [
+  33,
+  152.5
+ ],
+ "baked cauliflower": [
+  23,
+  104.5
+ ],
+ "baked celery": [
+  10,
+  40
+ ],
+ "baked parsnips": [
+  1,
+  5
+ ],
+ "baked squash": [
+  1,
+  4
+ ],
+ "baking powder biscuits": [
+  99,
+  493
+ ],
+ "banana cream pie": [
+  331,
+  1636.5
+ ],
+ "banana pudding": [
+  254,
+  1207
+ ],
+ "banana sauce": [
+  1,
+  5
+ ],
+ "bean salad": [
+  20,
+  97
+ ],
+ "beet relish": [
+  6,
+  27
+ ],
+ "beets": [
+  4,
+  18
+ ],
+ "berry pudding": [
+  1,
+  5
+ ],
+ "black pepper cake": [
+  1,
+  4
+ ],
+ "blueberry pudding": [
+  12,
+  60
+ ],
+ "boiled salad dressing": [
+  2,
+  10
+ ],
+ "brunswick stew": [
+  25,
+  113
+ ],
+ "buns": [
+  62,
+  310
+ ],
+ "buttermilk pie": [
+  206,
+  1027.5
+ ],
+ "cabbage omelet": [
+  5,
+  25
+ ],
+ "canadian coffee": [
+  17,
+  85
+ ],
+ "carrot pie": [
+  3,
+  13
+ ],
+ "carrots and onions": [
+  7,
+  35
+ ],
+ "castle pudding": [
+  5,
+  25
+ ],
+ "cheese croquettes": [
+  2,
+  9
+ ],
+ "cheese pie": [
+  4,
+  20
+ ],
+ "cheese sauce": [
+  54,
+  249
+ ],
+ "chelsea buns": [
+  2,
+  10
+ ],
+ "": [
+  4,
+  19
+ ],
+ "chocolate eclairs": [
+  5,
+  22
+ ],
+ "chocolate fudge": [
+  42,
+  196
+ ],
+ "chocolate pie": [
+  53,
+  251.5
+ ],
+ "chocolate sponge": [
+  1,
+  4
+ ],
+ "chocolate tarts": [
+  2,
+  10
+ ],
+ "cinnamon rolls": [
+  118,
+  548
+ ],
+ "coddled eggs": [
+  1,
+  5
+ ],
+ "corn chowder": [
+  131,
+  624
+ ],
+ "corn muffins": [
+  126,
+  615.5
+ ],
+ "corn relish": [
+  10,
+  45
+ ],
+ "corn scallop": [
+  1,
+  5
+ ],
+ "corned beef hash": [
+  51,
+  245.5
+ ],
+ "cornstarch cake": [
+  1,
+  4
+ ],
+ "crackle candy": [
+  2,
+  10
+ ],
+ "cranberry tart": [
+  1,
+  5
+ ],
+ "cream of carrot soup": [
+  89,
+  441
+ ],
+ "cream of lettuce soup": [
+  3,
+  13
+ ],
+ "cream of turnip soup": [
+  2,
+  10
+ ],
+ "creamed cucumbers": [
+  8,
+  39
+ ],
+ "creamed onions": [
+  13,
+  61
+ ],
+ "creamed parsnips": [
+  3,
+  15
+ ],
+ "creamed salmon": [
+  2,
+  6
+ ],
+ "crows nest": [
+  2,
+  10
+ ],
+ "cucumber relish": [
+  49,
+  236
+ ],
+ "cup pudding": [
+  4,
+  18
+ ],
+ "currant loaf": [
+  2,
+  8
+ ],
+ "currant tarts": [
+  1,
+  5
+ ],
+ "curried chicken": [
+  21,
+  96
+ ],
+ "dahl soup": [
+  7,
+  35
+ ],
+ "date pie": [
+  5,
+  25
+ ],
+ "delmonico potatoes": [
+  4,
+  20
+ ],
+ "deviled ham": [
+  3,
+  14
+ ],
+ "duchess soup": [
+  4,
+  20
+ ],
+ "dumplings for stew": [
+  2,
+  10
+ ],
+ "dundee cake": [
+  1,
+  5
+ ],
+ "easter cookies": [
+  2,
+  10
+ ],
+ "eccles cakes": [
+  4,
+  20
+ ],
+ "egg and bacon pie": [
+  5,
+  23
+ ],
+ "finnan haddie": [
+  2,
+  10
+ ],
+ "fudge": [
+  121,
+  554
+ ],
+ "fudge cake": [
+  7,
+  31
+ ],
+ "german red cabbage": [
+  5,
+  22.5
+ ],
+ "ginger cream": [
+  1,
+  4
+ ],
+ "graham wafers": [
+  2,
+  10
+ ],
+ "grape jelly": [
+  47,
+  234
+ ],
+ "grape nut pudding": [
+  22,
+  110
+ ],
+ "hermits": [
+  7,
+  35
+ ],
+ "hickory nut cake": [
+  3,
+  9
+ ],
+ "honey caramels": [
+  1,
+  3
+ ],
+ "hot biscuits": [
+  1,
+  5
+ ],
+ "hot corn salad": [
+  3,
+  13.5
+ ],
+ "ice cream cake": [
+  22,
+  99
+ ],
+ "lemon butter": [
+  8,
+  40
+ ],
+ "lemon trifle": [
+  8,
+  40
+ ],
+ "lima bean soup": [
+  5,
+  21
+ ],
+ "macaroni and tomatoes": [
+  29,
+  142
+ ],
+ "maple cream candy": [
+  4,
+  20
+ ],
+ "maple cream fudge": [
+  2,
+  2
+ ],
+ "maple fudge": [
+  16,
+  52
+ ],
+ "maple mousse": [
+  2,
+  9
+ ],
+ "maple syrup pie": [
+  14,
+  65
+ ],
+ "maple syrup tarts": [
+  4,
+  18
+ ],
+ "marshmallows": [
+  53,
+  258
+ ],
+ "molasses creams": [
+  3,
+  15
+ ],
+ "nut bread": [
+  5,
+  20.5
+ ],
+ "oatmeal drop cookies": [
+  2,
+  10
+ ],
+ "one egg cake": [
+  1,
+  5
+ ],
+ "onion souffle": [
+  1,
+  5
+ ],
+ "oxford sausage": [
+  1,
+  5
+ ],
+ "peach butter": [
+  13,
+  65
+ ],
+ "peanut soup": [
+  4,
+  14
+ ],
+ "pineapple salad": [
+  5,
+  25
+ ],
+ "pork pot pie": [
+  1,
+  5
+ ],
+ "brisket": [
+  48,
+  239
+ ],
+ "potato biscuits": [
+  1,
+  5
+ ],
+ "potato patties": [
+  4,
+  15
+ ],
+ "prune whip": [
+  2,
+  10
+ ],
+ "queen of puddings": [
+  2,
+  10
+ ],
+ "raspberry vinegar": [
+  7,
+  34
+ ],
+ "rhubarb custard pie": [
+  40,
+  181.5
+ ],
+ "roast leg of lamb": [
+  79,
+  389
+ ],
+ "roasted tomatoes": [
+  4,
+  20
+ ],
+ "russian cream": [
+  3,
+  12
+ ],
+ "russian tea": [
+  15,
+  72
+ ],
+ "salmon balls": [
+  2,
+  10
+ ],
+ "salmon loaf": [
+  40,
+  189
+ ],
+ "salmon patties": [
+  242,
+  1181.5
+ ],
+ "salmon puffs": [
+  7,
+  34
+ ],
+ "salmon sandwiches": [
+  3,
+  15
+ ],
+ "salmon souffle": [
+  13,
+  65
+ ],
+ "saratoga chips": [
+  8,
+  40
+ ],
+ "sardines on toast": [
+  2,
+  8
+ ],
+ "sausage rolls": [
+  69,
+  341
+ ],
+ "savory eggs": [
+  1,
+  5
+ ],
+ "scalloped apples": [
+  14,
+  61
+ ],
+ "scalloped asparagus": [
+  15,
+  75
+ ],
+ "scalloped cabbage": [
+  5,
+  25
+ ],
+ "scotch scones": [
+  1,
+  3
+ ],
+ "scripture cake": [
+  1,
+  5
+ ],
+ "shortbread": [
+  97,
+  471.5
+ ],
+ "snow cake": [
+  1,
+  5
+ ],
+ "snowball cake": [
+  4,
+  20
+ ],
+ "soft gingerbread": [
+  6,
+  28
+ ],
+ "sour cream pie": [
+  4,
+  20
+ ],
+ "spiced grapes": [
+  7,
+  28
+ ],
+ "spoon bread": [
+  7,
+  35
+ ],
+ "steamed brown bread": [
+  1,
+  5
+ ],
+ "succotash": [
+  16,
+  74.5
+ ],
+ "summer pudding": [
+  7,
+  35
+ ],
+ "sweet potato salad": [
+  32,
+  155.5
+ ],
+ "syrup": [
+  50,
+  250
+ ],
+ "tart shells": [
+  4,
+  18
+ ],
+ "tea scones": [
+  2,
+  8
+ ],
+ "toad in hole": [
+  39,
+  189.5
+ ],
+ "tomato bisque soup": [
+  6,
+  26
+ ],
+ "tomato chutney": [
+  11,
+  51.5
+ ],
+ "tripe soup": [
+  1,
+  5
+ ],
+ "turkey soup": [
+  81,
+  400
+ ],
+ "vanilla wafers": [
+  22,
+  101
+ ],
+ "vegetable sauce": [
+  1,
+  5
+ ],
+ "vienna bread": [
+  5,
+  25
+ ],
+ "vinegar pie": [
+  2,
+  9
+ ],
+ "watercress sandwiches": [
+  4,
+  18
+ ],
+ "watermelon cake": [
+  24,
+  110.5
+ ],
+ "white wedding cake": [
+  60,
+  300
+ ],
+ "yeast rolls": [
+  17,
+  81
+ ],
+ "yorkshire pudding": [
+  86,
+  425
+ ],
+ "almond chicken": [
+  39,
+  191
+ ],
+ "beef chop suey": [
+  6,
+  23
+ ],
+ "chicken chop suey": [
+  1,
+  4
+ ],
+ "chicken hash": [
+  7,
+  34
+ ],
+ "chicken mushroom soup": [
+  2,
+  9
+ ],
+ "chow mein": [
+  2,
+  10
+ ],
+ "duck soup": [
+  5,
+  25
+ ],
+ "fried rice": [
+  526,
+  2589
+ ],
+ "pineapple chicken": [
+  76,
+  352
+ ],
+ "steamed duck": [
+  1,
+  5
+ ],
+ "walnut chicken": [
+  18,
+  87.5
+ ],
+ "breakfast sausage": [
+  49,
+  223.5
+ ],
+ "browned potatoes with roast": [
+  1,
+  4
+ ],
+ "cherry salad": [
+  9,
+  43
+ ],
+ "cooked salad dressing": [
+  1,
+  5
+ ],
+ "corn cakes": [
+  14,
+  68.5
+ ],
+ "cream filling": [
+  8,
+  36
+ ],
+ "creamed eggs on toast": [
+  29,
+  136
+ ],
+ "deviled eggs": [
+  525,
+  2581
+ ],
+ "divinity fudge": [
+  14,
+  70
+ ],
+ "fondant": [
+  7,
+  35
+ ],
+ "fruit punch": [
+  5,
+  24
+ ],
+ "ginger pears": [
+  2,
+  9
+ ],
+ "green papaya salad": [
+  5,
+  25
+ ],
+ "hot chocolate sauce for ice cream": [
+  1,
+  5
+ ],
+ "italian dressing": [
+  47,
+  227
+ ],
+ "mango butter": [
+  4,
+  20
+ ],
+ "mango sauce": [
+  1,
+  5
+ ],
+ "maple frosting": [
+  9,
+  40
+ ],
+ "maple syrup cake": [
+  2,
+  9
+ ],
+ "marshmallow cake": [
+  1,
+  4
+ ],
+ "marshmallow dessert": [
+  1,
+  5
+ ],
+ "potato doughnuts": [
+  3,
+  14
+ ],
+ "orange cookies": [
+  10,
+  37
+ ],
+ "orange filling": [
+  3,
+  15
+ ],
+ "perfection salad": [
+  2,
+  10
+ ],
+ "pineapple lemonade": [
+  10,
+  50
+ ],
+ "pineapple punch": [
+  14,
+  69
+ ],
+ "plain cookies": [
+  6,
+  30
+ ],
+ "potato chowder": [
+  10,
+  46
+ ],
+ "ribbon sandwiches": [
+  2,
+  8
+ ],
+ "scalloped corn": [
+  41,
+  190.5
+ ],
+ "scalloped onions": [
+  1,
+  5
+ ],
+ "scalloped potatoes": [
+  962,
+  4774.5
+ ],
+ "war cake": [
+  7,
+  35
+ ],
+ "yeast bread": [
+  155,
+  771
+ ],
+ "beef vindaloo": [
+  6,
+  28
+ ],
+ "chicken curry": [
+  192,
+  930
+ ],
+ "coconut rice pudding": [
+  7,
+  33
+ ],
+ "egg curry": [
+  31,
+  130
+ ],
+ "egg bara": [
+  1,
+  5
+ ],
+ "egg chop": [
+  2,
+  9
+ ],
+ "haggis": [
+  4,
+  12
+ ],
+ "kabab": [
+  1,
+  5
+ ],
+ "macaroni pie": [
+  1,
+  5
+ ],
+ "mango fool": [
+  3,
+  15
+ ],
+ "meat curry": [
+  5,
+  23
+ ],
+ "negus": [
+  1,
+  5
+ ],
+ "tamarind chutney": [
+  1,
+  2
+ ],
+ "sweet and sour cabbage": [
+  6,
+  29
+ ],
+ "orange jelly candy": [
+  4,
+  8
+ ],
+ "mushroom omelette": [
+  14,
+  68
+ ],
+ "pepper steak": [
+  212,
+  1032.5
+ ],
+ "sweet and sour fish": [
+  5,
+  25
+ ],
+ "almond rice": [
+  8,
+  39
+ ],
+ "kuchen": [
+  2,
+  10
+ ],
+ "apple delight": [
+  10,
+  45.5
+ ],
+ "apple kugel": [
+  1,
+  4
+ ],
+ "baked beets": [
+  80,
+  398
+ ],
+ "baked mackerel": [
+  2,
+  8
+ ],
+ "baked pike": [
+  1,
+  4
+ ],
+ "baked rhubarb": [
+  10,
+  48
+ ],
+ "baked trout": [
+  3,
+  13.5
+ ],
+ "baking powder dumplings": [
+  3,
+  15
+ ],
+ "banana filling": [
+  1,
+  3
+ ],
+ "beet greens": [
+  3,
+  15
+ ],
+ "borsht": [
+  1,
+  4
+ ],
+ "braised oxtails": [
+  2,
+  8
+ ],
+ "caramel layer cake": [
+  3,
+  14
+ ],
+ "cardamom cookies": [
+  12,
+  59
+ ],
+ "celery relish": [
+  6,
+  30
+ ],
+ "cheese blintzes": [
+  21,
+  95.5
+ ],
+ "cheese bread": [
+  63,
+  304
+ ],
+ "cherry conserve": [
+  1,
+  5
+ ],
+ "cherry strudel": [
+  6,
+  19
+ ],
+ "chestnuts and prunes": [
+  1,
+  5
+ ],
+ "chicken casserole": [
+  137,
+  627
+ ],
+ "chicken livers": [
+  1,
+  5
+ ],
+ "cinnamon buns": [
+  33,
+  149
+ ],
+ "cottage cheese salad": [
+  26,
+  125.5
+ ],
+ "cream cheese salad": [
+  1,
+  5
+ ],
+ "cream salmon": [
+  2,
+  10
+ ],
+ "creamed mushrooms": [
+  7,
+  34
+ ],
+ "crescent rolls": [
+  32,
+  156
+ ],
+ "curried eggs": [
+  18,
+  85.5
+ ],
+ "curried potatoes": [
+  3,
+  14
+ ],
+ "divinity": [
+  77,
+  372
+ ],
+ "egg custard": [
+  4,
+  20
+ ],
+ "eggless butterless milkless cake": [
+  3,
+  15
+ ],
+ "eggplant": [
+  2,
+  10
+ ],
+ "eggplant salad": [
+  1,
+  4
+ ],
+ "fish sandwiches": [
+  1,
+  5
+ ],
+ "flemish carrots": [
+  1,
+  3
+ ],
+ "frozen custard": [
+  7,
+  30.5
+ ],
+ "fruit and nut salad": [
+  1,
+  5
+ ],
+ "fruit loaf": [
+  11,
+  55
+ ],
+ "german fried potatoes": [
+  7,
+  31.5
+ ],
+ "grated apple pie": [
+  2,
+  9
+ ],
+ "hominy": [
+  1,
+  5
+ ],
+ "oatmeal": [
+  23,
+  113
+ ],
+ "kugel": [
+  5,
+  22.5
+ ],
+ "lebkuchen": [
+  4,
+  20
+ ],
+ "lemon carrots": [
+  8,
+  40
+ ],
+ "lemon cream filling": [
+  2,
+  9
+ ],
+ "lemon fish": [
+  5,
+  22.5
+ ],
+ "marshmallow filling": [
+  5,
+  25
+ ],
+ "mocha frosting": [
+  8,
+  35
+ ],
+ "mushroom and barley soup": [
+  6,
+  27
+ ],
+ "noodle kugel": [
+  29,
+  130.5
+ ],
+ "pfeffernuesse": [
+  3,
+  15
+ ],
+ "peach dumplings": [
+  5,
+  23.5
+ ],
+ "peach kuchen": [
+  8,
+  39
+ ],
+ "pineapple fritters": [
+  7,
+  29
+ ],
+ "plum pie": [
+  26,
+  130
+ ],
+ "potato stuffing": [
+  2,
+  10
+ ],
+ "potatoes": [
+  32,
+  144
+ ],
+ "prepared mustard": [
+  2,
+  6
+ ],
+ "prune cake": [
+  3,
+  14
+ ],
+ "roast potatoes": [
+  62,
+  308
+ ],
+ "russian dressing": [
+  9,
+  44
+ ],
+ "russian tea cakes": [
+  89,
+  445
+ ],
+ "sausage roll": [
+  1,
+  5
+ ],
+ "sauted mushrooms": [
+  5,
+  25
+ ],
+ "scalloped mushrooms": [
+  2,
+  9
+ ],
+ "sour milk pancakes": [
+  12,
+  54
+ ],
+ "spanish cauliflower": [
+  4,
+  20
+ ],
+ "spanish rice": [
+  448,
+  2167.5
+ ],
+ "stewed prunes": [
+  8,
+  40
+ ],
+ "stollen": [
+  2,
+  9
+ ],
+ "strawberries": [
+  2,
+  10
+ ],
+ "strawberry dessert": [
+  7,
+  34
+ ],
+ "stuffed dates": [
+  16,
+  80
+ ],
+ "stuffed figs": [
+  2,
+  10
+ ],
+ "sugar syrup": [
+  5,
+  25
+ ],
+ "sweet potato pie": [
+  144,
+  712
+ ],
+ "sweet potatoes and apples": [
+  11,
+  55
+ ],
+ "sweet sour fish": [
+  1,
+  5
+ ],
+ "turkish coffee": [
+  36,
+  180
+ ],
+ "veal soup": [
+  2,
+  9
+ ],
+ "whipped cream pie": [
+  4,
+  16
+ ],
+ "zwieback": [
+  2,
+  10
+ ],
+ "imam bayildi": [
+  6,
+  27
+ ],
+ "yoghurt": [
+  1,
+  5
+ ],
+ "cherry tart": [
+  3,
+  8
+ ],
+ "curried beef": [
+  1,
+  5
+ ],
+ "golden pudding": [
+  1,
+  4
+ ],
+ "gooseberry tart": [
+  1,
+  4
+ ],
+ "lobster curry": [
+  2,
+  10
+ ],
+ "parsnip soup": [
+  5,
+  20
+ ],
+ "potato soup ii": [
+  6,
+  24
+ ],
+ "sage and onion stuffing": [
+  10,
+  45
+ ],
+ "strawberries and cream": [
+  27,
+  135
+ ],
+ "turnip soup": [
+  4,
+  16
+ ],
+ "white gingerbread": [
+  1,
+  5
+ ],
+ "baked indian pudding": [
+  1,
+  5
+ ],
+ "pilau": [
+  1,
+  5
+ ],
+ "pot pie": [
+  14,
+  64.5
+ ],
+ "squash pudding": [
+  6,
+  30
+ ],
+ "apple rice pudding": [
+  7,
+  35
+ ],
+ "apricot sorbet": [
+  10,
+  50
+ ],
+ "green soup": [
+  5,
+  25
+ ],
+ "baked alaska": [
+  4,
+  18
+ ],
+ "baked bluefish": [
+  3,
+  15
+ ],
+ "baked chicken": [
+  342,
+  1699
+ ],
+ "baked omelet": [
+  4,
+  18
+ ],
+ "baked pickerel": [
+  2,
+  10
+ ],
+ "baked white fish": [
+  1,
+  5
+ ],
+ "barbecued ham": [
+  1,
+  4
+ ],
+ "barbecued lamb": [
+  2,
+  9
+ ],
+ "berry tarts": [
+  2,
+  9
+ ],
+ "blackberry pie": [
+  36,
+  163
+ ],
+ "boiled dinner": [
+  3,
+  13
+ ],
+ "boston cream pie": [
+  71,
+  313.5
+ ],
+ "broccoli and eggs": [
+  4,
+  20
+ ],
+ "broiled salmon": [
+  1,
+  5
+ ],
+ "cheap sponge cake": [
+  1,
+  2
+ ],
+ "cherry brandy": [
+  1,
+  5
+ ],
+ "chicken and macaroni": [
+  1,
+  5
+ ],
+ "chicken en casserole": [
+  2,
+  8
+ ],
+ "chicken gumbo": [
+  48,
+  229.5
+ ],
+ "chicken patties": [
+  10,
+  47
+ ],
+ "chicken salad ii": [
+  1,
+  4
+ ],
+ "chicken turnovers": [
+  13,
+  63
+ ],
+ "chocolate charlotte russe": [
+  1,
+  1
+ ],
+ "chocolate mousse": [
+  208,
+  962.5
+ ],
+ "clotted cream": [
+  14,
+  58
+ ],
+ "club sandwiches": [
+  7,
+  31.5
+ ],
+ "coffee sauce": [
+  2,
+  10
+ ],
+ "cottage pie": [
+  11,
+  54
+ ],
+ "crab pie": [
+  4,
+  20
+ ],
+ "cream meringues": [
+  1,
+  5
+ ],
+ "cream of artichoke soup": [
+  11,
+  52
+ ],
+ "cream of cauliflower soup": [
+  56,
+  267.5
+ ],
+ "cream of watercress soup": [
+  3,
+  10.5
+ ],
+ "cream scones": [
+  50,
+  244
+ ],
+ "cucumber and tomato salad": [
+  21,
+  94
+ ],
+ "curry chicken": [
+  91,
+  455
+ ],
+ "dutch apple cake": [
+  8,
+  40
+ ],
+ "egg salad ii": [
+  4,
+  18
+ ],
+ "eggs la goldenrod": [
+  11,
+  55
+ ],
+ "escalloped potatoes": [
+  3,
+  12
+ ],
+ "floating islands": [
+  1,
+  5
+ ],
+ "flummery": [
+  1,
+  4
+ ],
+ "french chocolate cake": [
+  4,
+  20
+ ],
+ "french fried onions": [
+  47,
+  235
+ ],
+ "fried pork chops": [
+  27,
+  131
+ ],
+ "german chocolate cookies": [
+  5,
+  25
+ ],
+ "german fruit pie": [
+  1,
+  5
+ ],
+ "golden corn cake": [
+  1,
+  4
+ ],
+ "gooseberry fool": [
+  1,
+  5
+ ],
+ "shortcake": [
+  60,
+  296
+ ],
+ "gravy": [
+  22,
+  96.5
+ ],
+ "green apple pie": [
+  4,
+  20
+ ],
+ "green tomato pie": [
+  12,
+  56
+ ],
+ "gumbo": [
+  160,
+  798
+ ],
+ "halibut soup": [
+  1,
+  5
+ ],
+ "ham sandwiches": [
+  37,
+  185
+ ],
+ "hamburger steak": [
+  9,
+  42
+ ],
+ "harvard beets": [
+  18,
+  85
+ ],
+ "horehound candy": [
+  2,
+  10
+ ],
+ "hot potato salad": [
+  7,
+  31.5
+ ],
+ "hot water gingerbread": [
+  2,
+  9
+ ],
+ "indian corn": [
+  5,
+  18.5
+ ],
+ "irish potato soup": [
+  13,
+  65
+ ],
+ "italian meringue": [
+  4,
+  15.5
+ ],
+ "leek and potato soup": [
+  99,
+  491
+ ],
+ "lemon cream pie": [
+  1,
+  5
+ ],
+ "lobster pie": [
+  11,
+  52
+ ],
+ "milk frosting": [
+  3,
+  7.5
+ ],
+ "molasses pound cake": [
+  1,
+  5
+ ],
+ "soda": [
+  1,
+  5
+ ],
+ "mulled cider": [
+  7,
+  34
+ ],
+ "mushrooms on toast": [
+  17,
+  85
+ ],
+ "okra and tomatoes": [
+  13,
+  65
+ ],
+ "orange": [
+  1,
+  5
+ ],
+ "oyster stuffing": [
+  13,
+  59
+ ],
+ "peach cobbler": [
+  705,
+  3478.5
+ ],
+ "peaches and cream": [
+  15,
+  70
+ ],
+ "pepper vinegar": [
+  3,
+  15
+ ],
+ "pork pie": [
+  2,
+  6
+ ],
+ "potato griddle cakes": [
+  3,
+  15
+ ],
+ "praline ice cream": [
+  1,
+  5
+ ],
+ "pralines": [
+  50,
+  247
+ ],
+ "pressed lamb": [
+  1,
+  5
+ ],
+ "punch": [
+  55,
+  264.5
+ ],
+ "raspberry cordial": [
+  7,
+  34
+ ],
+ "raspberry cream tart": [
+  2,
+  8
+ ],
+ "raspberry whip": [
+  2,
+  10
+ ],
+ "ravioli": [
+  13,
+  55
+ ],
+ "rich coffee cake": [
+  1,
+  5
+ ],
+ "roast": [
+  1,
+  5
+ ],
+ "roast chestnuts": [
+  19,
+  95
+ ],
+ "apple": [
+  2,
+  10
+ ],
+ "scalloped chicken": [
+  5,
+  23
+ ],
+ "shredded potatoes": [
+  1,
+  5
+ ],
+ "smoked salmon": [
+  19,
+  94
+ ],
+ "soft molasses cookies": [
+  329,
+  1645
+ ],
+ "spiced plums": [
+  3,
+  13.5
+ ],
+ "spring vegetable soup": [
+  7,
+  35
+ ],
+ "steamed cabbage": [
+  2,
+  7
+ ],
+ "steamed fish": [
+  1,
+  5
+ ],
+ "stuffed baked tomatoes": [
+  3,
+  15
+ ],
+ "stuffed tomato salad": [
+  1,
+  4
+ ],
+ "stuffing": [
+  106,
+  508
+ ],
+ "summer salad": [
+  15,
+  71
+ ],
+ "sweet potato balls": [
+  6,
+  25
+ ],
+ "swiss potato soup": [
+  1,
+  5
+ ],
+ "tapioca custard pudding": [
+  3,
+  12
+ ],
+ "tomato": [
+  7,
+  35
+ ],
+ "tomato and cucumber salad": [
+  22,
+  102.5
+ ],
+ "tomato sauce ii": [
+  9,
+  45
+ ],
+ "tomato toast": [
+  3,
+  15
+ ],
+ "twin mountain muffins": [
+  1,
+  5
+ ],
+ "velvet cakes": [
+  1,
+  5
+ ],
+ "venison soup": [
+  1,
+  5
+ ],
+ "walnut creams": [
+  1,
+  5
+ ],
+ "watercress and cucumber salad": [
+  1,
+  5
+ ],
+ "whipped cream cake": [
+  1,
+  3
+ ],
+ "winter vegetable soup": [
+  11,
+  51
+ ],
+ "elderberry jelly": [
+  2,
+  10
+ ],
+ "blueberry sauce": [
+  35,
+  169.5
+ ],
+ "potato mush": [
+  1,
+  4
+ ],
+ "cranberries": [
+  1,
+  5
+ ],
+ "bublanina": [
+  1,
+  5
+ ],
+ "babka": [
+  6,
+  30
+ ],
+ "sugar bread": [
+  2,
+  6
+ ],
+ "asparagus with mushrooms": [
+  10,
+  47
+ ],
+ "lemon rolls": [
+  1,
+  5
+ ],
+ "cream wafers": [
+  10,
+  50
+ ],
+ "duck in red wine": [
+  1,
+  5
+ ],
+ "stuffed lettuce salad": [
+  2,
+  6
+ ],
+ "french sponge cookies": [
+  1,
+  5
+ ],
+ "beef cutlets": [
+  1,
+  5
+ ],
+ "raisin pie": [
+  5,
+  24
+ ],
+ "grape pie": [
+  3,
+  9
+ ],
+ "pear sauce": [
+  19,
+  95
+ ],
+ "barley pudding": [
+  1,
+  5
+ ],
+ "strawberry cooler": [
+  6,
+  30
+ ],
+ "strawberry snow": [
+  20,
+  98
+ ],
+ "kapusta": [
+  6,
+  30
+ ],
+ "coconut kisses": [
+  8,
+  32
+ ],
+ "kolacky": [
+  2,
+  8
+ ],
+ "fruit tarts": [
+  2,
+  8
+ ],
+ "cinnamon cookies": [
+  440,
+  2195
+ ],
+ "coffee cooler": [
+  6,
+  30
+ ],
+ "buttermilk pancakes": [
+  555,
+  2769
+ ],
+ "raspberry compote": [
+  3,
+  12
+ ],
+ "raspberry souffle": [
+  3,
+  13.5
+ ],
+ "almond bread": [
+  11,
+  55
+ ],
+ "butter rolls": [
+  2,
+  8
+ ],
+ "butter noodles": [
+  21,
+  105
+ ],
+ "carrot souffle": [
+  102,
+  507
+ ],
+ "harvest drink": [
+  2,
+  8
+ ],
+ "blackberry sauce": [
+  9,
+  45
+ ],
+ "baked noodles": [
+  16,
+  80
+ ],
+ "hoe cakes": [
+  7,
+  23
+ ],
+ "sour cream soup": [
+  2,
+  10
+ ],
+ "sugar glaze": [
+  1,
+  4
+ ],
+ "vanilla glaze": [
+  4,
+  20
+ ],
+ "roasted almonds": [
+  15,
+  65.5
+ ],
+ "rice with mushrooms": [
+  6,
+  28
+ ],
+ "rosettes": [
+  13,
+  65
+ ],
+ "dutch salad": [
+  1,
+  5
+ ],
+ "mushroom salad": [
+  14,
+  65
+ ],
+ "salad sandwiches": [
+  1,
+  4
+ ],
+ "pork loaf": [
+  2,
+  10
+ ],
+ "coconut layer cake": [
+  21,
+  93
+ ],
+ "cinnamon frosting": [
+  2,
+  10
+ ],
+ "cinnamon souffle": [
+  3,
+  12
+ ],
+ "fried cornmeal mush": [
+  9,
+  44
+ ],
+ "meringue kisses": [
+  8,
+  39
+ ],
+ "egg puff": [
+  5,
+  22.5
+ ],
+ "apple roll": [
+  15,
+  67.5
+ ],
+ "chocolate roll": [
+  1,
+  4
+ ],
+ "stuffed veal brisket": [
+  1,
+  5
+ ],
+ "cottage cheese pie": [
+  5,
+  15
+ ],
+ "smoked pork": [
+  6,
+  30
+ ],
+ "baked stuffed eggs": [
+  3,
+  14
+ ],
+ "spare ribs with sauerkraut": [
+  2,
+  8
+ ],
+ "zelniky": [
+  3,
+  15
+ ],
+ "corn custard": [
+  6,
+  30
+ ],
+ "chocolate butter": [
+  4,
+  20
+ ],
+ "schnitzel": [
+  38,
+  190
+ ],
+ "almond puffs": [
+  1,
+  5
+ ],
+ "spinach with cream": [
+  3,
+  15
+ ],
+ "strudel": [
+  1,
+  5
+ ]
+}

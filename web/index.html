@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#fff7e9">
+<meta name="description" content="Find something good to cook, keep your favorite recipes, and take a little cookbook along on your Arduboy.">
+<title>ArduChef · A pocket cookbook</title>
+<link rel="icon" type="image/svg+xml" href="assets/chef-hat.svg">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="tour.css">
+</head>
+<body class="discover">
+<header class="mast">
+  <div class="wrap toprow">
+    <button class="brand" id="home" aria-label="ArduChef home"><img src="assets/mark.webp" alt="ArduChef"></button>
+    <nav aria-label="Main">
+      <button id="discover" data-icon="compass" aria-current="page" data-sound="turn">Discover</button>
+      <button id="library" data-icon="book" data-sound="turn">My cookbook</button>
+      <button id="device" data-icon="console" data-sound="breeze">My Arduboy<span class="signal" hidden></span></button>
+    </nav>
+    <div class="utilities">
+      <button class="circle" id="search" data-icon="search" aria-label="Search recipes" title="Search recipes"></button>
+      <button class="circle" id="sound" aria-pressed="true" aria-label="Kitchen sounds"><i data-icon="volume"></i><i data-icon="muted"></i></button>
+    </div>
+  </div>
+</header>
+<div id="notice" role="status" hidden></div>
+<main>
+ <div class="wrap">
+  <section id="recipe" aria-labelledby="name">
+    <div class="plate">
+      <div class="linen"></div>
+      <div class="photo"><img id="hero" fetchpriority="high" alt=""><div id="handmade" hidden><i data-icon="book"></i><span>From my cookbook</span></div></div>
+      <i class="tape"></i>
+      <div id="picker">
+        <button id="previous" aria-label="Previous recipe" class="circle" data-icon="left" data-sound="turn"></button>
+        <button id="shuffle" data-icon="shuffle" data-sound="turn">Surprise me</button>
+        <button id="following" aria-label="Next recipe" class="circle" data-icon="right" data-sound="turn"></button>
+      </div>
+    </div>
+    <article>
+      <div class="eyebrow" id="pick"><span data-icon="chef"></span><span id="origin">Chef’s pick</span><span class="stitch"></span><i data-icon="heart"></i></div>
+      <h1 id="name" aria-live="polite" aria-atomic="true"></h1>
+      <div id="details"><span data-icon="basket" id="total"></span><span data-icon="pot" id="stepsCount"></span><button id="timer" data-icon="clock" title="Kitchen timer">Timer</button></div>
+      <div class="tabs">
+        <button id="items" aria-pressed="true" data-sound="turn">Ingredients</button>
+        <button id="directions" aria-pressed="false" data-sound="turn">Directions</button>
+      </div>
+      <div class="paper" tabindex="0" role="region" aria-labelledby="name items">
+        <div id="lines"></div>
+        <small id="credit"></small>
+      </div>
+      <button id="moreLines" class="link" hidden></button>
+      <div class="primary">
+        <button id="add" class="accent" data-sound="almond"></button>
+        <button id="send" class="circle" data-icon="send" title="Send to Arduboy" aria-label="Send recipe to Arduboy"></button>
+      </div>
+      <button id="back" class="link" data-icon="left" hidden>My cookbook</button>
+    </article>
+  </section>
+  <section id="more">
+    <div class="section-head"><h2>More to try</h2><button class="link" id="browse">View all <i data-icon="right"></i></button></div>
+    <div id="suggestions" class="cards"></div>
+  </section>
+  <section id="book" hidden>
+    <div class="section-head"><h1>My cookbook</h1><button class="accent" data-icon="plus" id="new">New recipe</button></div>
+    <div class="toolbar"><label class="query"><i data-icon="search"></i><input type="search" id="filter" placeholder="Find a recipe or ingredient" aria-label="Search my cookbook"></label>
+      <button id="import" data-icon="import">Import</button><button id="export" data-icon="export">Export</button><button id="openBin" data-icon="chip" title="Edit a saved Arduboy FX cookbook or cartridge backup (.bin)">Edit FX book</button>
+    </div>
+    <div id="attachment" hidden><span id="binName"></span><button id="detach">Detach file</button></div>
+    <p class="saved"><span><b id="count">0</b> saved</span> <span id="saved"></span></p>
+    <div id="empty" hidden><img src="assets/mark.webp" alt=""><h2>A place for your favorites</h2><p>Save a dish from Discover, write down a recipe or bring in a collection.</p><button class="accent" id="emptyDiscover">Find a recipe</button></div>
+    <div id="list" class="cards"></div>
+    <div id="pager" hidden><button id="prev" data-icon="left" aria-label="Previous page"></button><span id="range"></span><button id="next" data-icon="right" aria-label="Next page"></button></div>
+  </section>
+ </div>
+</main>
+<footer class="wrap"><span>ArduChef <span class="tagline"><i data-icon="heart"></i> A pocket cookbook</span></span><button id="help" class="link">Help &amp; recipe credits</button></footer>
+<input id="files" type="file" multiple hidden accept=".json,.jsonld,.jsonl,.ndjson,.csv,.tsv,.md,.markdown,.txt,.html,.htm,.xml,.recipeml,.sqlite,.sqlite3,.db,.db3,.bin">
+<dialog id="editor" aria-labelledby="mode">
+  <div class="section-head"><h2 id="mode"></h2><button class="circle" id="closeEditor" data-icon="x" aria-label="Close recipe editor"></button></div>
+  <form id="edit">
+    <label>Recipe name<input id="title" required placeholder="Grandma’s apple cake"></label>
+    <label>Ingredients <small>One per line</small><textarea id="ingredients" rows="5" required placeholder="2 apples&#10;1 cup flour"></textarea></label>
+    <label>Directions <small>One step per line</small><textarea id="steps" rows="5" required placeholder="Peel and slice the apples."></textarea></label>
+    <label>Recipe credit <small>Optional</small><input id="source"></label>
+    <div class="saved"><span id="fits"></span><span id="bytes"></span></div><meter id="size" min="0" max="495"></meter>
+    <div class="actions"><button type="button" class="link" id="remove" data-icon="trash">Delete</button><button id="save" class="accent" data-icon="book">Save recipe</button></div>
+  </form>
+</dialog>
+<dialog id="panel" aria-labelledby="deviceTitle">
+  <div class="section-head"><h2 id="deviceTitle">My Arduboy</h2><button id="closePanel" class="circle" data-icon="x" aria-label="Close Arduboy"></button></div>
+  <p id="targetLabel"></p>
+  <div id="game">
+    <div class="unit">
+      <img src="assets/arduboy.webp" alt="Arduboy FX-C">
+      <div id="screen"></div>
+      <button data-key="U" aria-label="Up"></button><button data-key="D" aria-label="Down"></button>
+      <button data-key="L" aria-label="Left"></button><button data-key="R" aria-label="Right"></button>
+      <button data-key="A" aria-label="A"></button><button data-key="B" aria-label="B"></button>
+    </div>
+    <div class="gamebar"><button class="circle" id="restart" aria-label="Restart emulator" title="Restart emulator" data-icon="reset"></button><span>Use the buttons or arrow keys<br><b>A</b> Select &nbsp; <b>B</b> Back</span><button class="circle" aria-pressed="false" id="gameSound" title="Emulator sound" aria-label="Emulator sound"><i data-icon="volume"></i><i data-icon="muted"></i></button></div>
+  </div>
+  <div class="tools">
+    <button id="transfer" class="accent" data-icon="send">Transfer recipes</button>
+    <button id="connect" data-icon="usb">Connect an Arduboy</button>
+    <button id="install" data-icon="import">Install ArduChef</button>
+    <button id="cartTools" class="link">Manage an FX cartridge</button>
+  </div>
+  <p id="usbTip">For USB, open ArduChef and choose <b>USB sync</b>. Connect with a data cable using a desktop browser such as Chrome or Edge.</p>
+</dialog>
+<dialog id="dialog" aria-labelledby="dialogTitle">
+  <div class="section-head"><h2 id="dialogTitle"></h2><button id="close" class="circle" data-icon="x" aria-label="Close"></button></div>
+  <div id="content"></div>
+</dialog>
+<dialog id="switcher" aria-labelledby="switchTitle">
+  <h2 id="switchTitle">Your Arduboy is here!</h2>
+  <p>Normally, recipes go to your connected Arduboy. You can keep using the emulator until you unplug and reconnect.</p>
+  <button class="accent" id="physical">Use my Arduboy</button><button id="virtual">Keep using the emulator</button>
+</dialog>
+<button class="accent" id="alarm" hidden data-icon="clock">Time’s up! Tap to dismiss</button>
+<script type="module" src="app.js"></script>
+</body>
+</html>

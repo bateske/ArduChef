@@ -1,0 +1,512 @@
+{
+  "tool": "OpenAI built-in image generation",
+  "transparent_background": true,
+  "prompt": "Make one transparent e-commerce cookbook product thumbnail. Use the supplied recipe illustration as the edit target. Isolate ONLY the finished meal and the dish or glass it is served in. Preserve the delicious food, portion, garnishes on the food, warm photographic light and the beautiful original serving ware including the red rim and little red floral details when present. Remove the entire kitten including paws, chef hat and whisk, any other utensils or detached props, the cloth napkin, table, scene and background. Reconstruct the complete vessel and any hidden edges naturally. Frame the WHOLE silhouette, including the entire base and rim, with transparent margin on every side. Center tightly within a square with about 5% empty space on each limiting edge, clear three-quarter view from slightly above, crisp enough to read at a tiny size. No text or captions. True alpha transparency, no floor, no cast shadow outside the object, no colored background, no checkerboard.",
+  "items": [
+    {
+      "recipe": "BANANA BREAD",
+      "input": "web/dishes/001.webp",
+      "thumbnail": "web/thumbs/001.webp"
+    },
+    {
+      "recipe": "PANCAKES",
+      "input": "web/dishes/002.webp",
+      "thumbnail": "web/thumbs/002.webp"
+    },
+    {
+      "recipe": "POTATO SALAD",
+      "input": "web/dishes/003.webp",
+      "thumbnail": "web/thumbs/003.webp"
+    },
+    {
+      "recipe": "OATMEAL RAISIN COOKIES",
+      "input": "web/dishes/004.webp",
+      "thumbnail": "web/thumbs/004.webp"
+    },
+    {
+      "recipe": "CHICKEN POT PIE",
+      "input": "web/dishes/005.webp",
+      "thumbnail": "web/thumbs/005.webp"
+    },
+    {
+      "recipe": "SCALLOPED POTATOES",
+      "input": "web/dishes/006.webp",
+      "thumbnail": "web/thumbs/006.webp"
+    },
+    {
+      "recipe": "POTATO SOUP",
+      "input": "web/dishes/007.webp",
+      "thumbnail": "web/thumbs/007.webp"
+    },
+    {
+      "recipe": "MEXICAN RICE",
+      "input": "web/dishes/008.webp",
+      "thumbnail": "web/thumbs/008.webp"
+    },
+    {
+      "recipe": "WAFFLES",
+      "input": "web/dishes/009.webp",
+      "thumbnail": "web/thumbs/009.webp"
+    },
+    {
+      "recipe": "BROWNIES",
+      "input": "web/dishes/010.webp",
+      "thumbnail": "web/thumbs/010.webp"
+    },
+    {
+      "recipe": "MEATLOAF",
+      "input": "web/dishes/011.webp",
+      "thumbnail": "web/thumbs/011.webp"
+    },
+    {
+      "recipe": "MACARONI AND CHEESE",
+      "input": "web/dishes/012.webp",
+      "thumbnail": "web/thumbs/012.webp"
+    },
+    {
+      "recipe": "RICE PUDDING",
+      "input": "web/dishes/013.webp",
+      "thumbnail": "web/thumbs/013.webp"
+    },
+    {
+      "recipe": "PEANUT BUTTER COOKIES",
+      "input": "web/dishes/014.webp",
+      "thumbnail": "web/thumbs/014.webp"
+    },
+    {
+      "recipe": "CHOCOLATE CHIP COOKIES",
+      "input": "web/dishes/015.webp",
+      "thumbnail": "web/thumbs/015.webp"
+    },
+    {
+      "recipe": "MASHED POTATOES",
+      "input": "web/dishes/016.webp",
+      "thumbnail": "web/thumbs/016.webp"
+    },
+    {
+      "recipe": "CHICKEN NOODLE SOUP",
+      "input": "web/dishes/017.webp",
+      "thumbnail": "web/thumbs/017.webp"
+    },
+    {
+      "recipe": "ROASTED ASPARAGUS",
+      "input": "web/dishes/018.webp",
+      "thumbnail": "web/thumbs/018.webp"
+    },
+    {
+      "recipe": "BAKED SALMON",
+      "input": "web/dishes/019.webp",
+      "thumbnail": "web/thumbs/019.webp"
+    },
+    {
+      "recipe": "FRIED RICE",
+      "input": "web/dishes/020.webp",
+      "thumbnail": "web/thumbs/020.webp"
+    },
+    {
+      "recipe": "FRENCH ONION SOUP",
+      "input": "web/dishes/021.webp",
+      "thumbnail": "web/thumbs/021.webp"
+    },
+    {
+      "recipe": "HUMMUS",
+      "input": "web/dishes/022.webp",
+      "thumbnail": "web/thumbs/022.webp"
+    },
+    {
+      "recipe": "PIZZA DOUGH",
+      "input": "web/dishes/023.webp",
+      "thumbnail": "web/thumbs/023.webp"
+    },
+    {
+      "recipe": "CREPES",
+      "input": "web/dishes/024.webp",
+      "thumbnail": "web/thumbs/024.webp"
+    },
+    {
+      "recipe": "FRENCH TOAST",
+      "input": "web/dishes/025.webp",
+      "thumbnail": "web/thumbs/025.webp"
+    },
+    {
+      "recipe": "CHOCOLATE CHIP MUFFINS",
+      "input": "web/dishes/026.webp",
+      "thumbnail": "web/thumbs/026.webp"
+    },
+    {
+      "recipe": "GUACAMOLE",
+      "input": "web/dishes/027.webp",
+      "thumbnail": "web/thumbs/027.webp"
+    },
+    {
+      "recipe": "BASIL PESTO",
+      "input": "web/dishes/028.webp",
+      "thumbnail": "web/thumbs/028.webp"
+    },
+    {
+      "recipe": "GREEK SALAD",
+      "input": "web/dishes/029.webp",
+      "thumbnail": "web/thumbs/029.webp"
+    },
+    {
+      "recipe": "GARLIC BREAD",
+      "input": "web/dishes/030.webp",
+      "thumbnail": "web/thumbs/030.webp"
+    },
+    {
+      "recipe": "SCRAMBLED EGGS",
+      "input": "web/dishes/031.webp",
+      "thumbnail": "web/thumbs/031.webp"
+    },
+    {
+      "recipe": "CHIMICHURRI",
+      "input": "web/dishes/032.webp",
+      "thumbnail": "web/thumbs/032.webp"
+    },
+    {
+      "recipe": "STRAWBERRY LEMONADE",
+      "input": "web/dishes/033.webp",
+      "thumbnail": "web/thumbs/033.webp",
+      "append": "Only the full drink in its glass and garnishes on or in that glass. Remove the lower plate and the other objects around it."
+    },
+    {
+      "recipe": "RATATOUILLE",
+      "input": "web/dishes/034.webp",
+      "thumbnail": "web/thumbs/034.webp"
+    },
+    {
+      "recipe": "SWEDISH MEATBALLS",
+      "input": "web/dishes/035.webp",
+      "thumbnail": "web/thumbs/035.webp"
+    },
+    {
+      "recipe": "BANANA MILKSHAKE",
+      "input": "web/dishes/036.webp",
+      "thumbnail": "web/thumbs/036.webp",
+      "append": "Only the full drink in its glass and garnishes on or in that glass. Remove the lower plate and the other objects around it."
+    },
+    {
+      "recipe": "BEEF STROGANOFF",
+      "input": "web/dishes/037.webp",
+      "thumbnail": "web/thumbs/037.webp"
+    },
+    {
+      "recipe": "TARTAR SAUCE (SOS TATARSKI)",
+      "input": "web/dishes/038.webp",
+      "thumbnail": "web/thumbs/038.webp"
+    },
+    {
+      "recipe": "KUNG PAO CHICKEN",
+      "input": "web/dishes/039.webp",
+      "thumbnail": "web/thumbs/039.webp"
+    },
+    {
+      "recipe": "CARROT CAKE",
+      "input": "web/dishes/040.webp",
+      "thumbnail": "web/thumbs/040.webp"
+    },
+    {
+      "recipe": "CREAM OF MUSHROOM SOUP",
+      "input": "web/dishes/041.webp",
+      "thumbnail": "web/thumbs/041.webp"
+    },
+    {
+      "recipe": "CREAM OF BROCCOLI SOUP",
+      "input": "web/dishes/042.webp",
+      "thumbnail": "web/thumbs/042.webp"
+    },
+    {
+      "recipe": "BUTTER CHICKEN",
+      "input": "web/dishes/043.webp",
+      "thumbnail": "web/thumbs/043.webp"
+    },
+    {
+      "recipe": "SHEPHERD'S PIE",
+      "input": "web/dishes/044.webp",
+      "thumbnail": "web/thumbs/044.webp"
+    },
+    {
+      "recipe": "TIRAMISU",
+      "input": "web/dishes/045.webp",
+      "thumbnail": "web/thumbs/045.webp"
+    },
+    {
+      "recipe": "POTATO PANCAKES",
+      "input": "web/dishes/046.webp",
+      "thumbnail": "web/thumbs/046.webp"
+    },
+    {
+      "recipe": "KEY LIME PIE",
+      "input": "web/dishes/047.webp",
+      "thumbnail": "web/thumbs/047.webp"
+    },
+    {
+      "recipe": "WALDORF SALAD",
+      "input": "web/dishes/048.webp",
+      "thumbnail": "web/thumbs/048.webp"
+    },
+    {
+      "recipe": "COLCANNON",
+      "input": "web/dishes/049.webp",
+      "thumbnail": "web/thumbs/049.webp"
+    },
+    {
+      "recipe": "CLASSIC POACHED EGGS",
+      "input": "web/dishes/050.webp",
+      "thumbnail": "web/thumbs/050.webp"
+    },
+    {
+      "recipe": "GOULASH",
+      "input": "web/dishes/051.webp",
+      "thumbnail": "web/thumbs/051.webp"
+    },
+    {
+      "recipe": "BAKLAVA",
+      "input": "web/dishes/052.webp",
+      "thumbnail": "web/thumbs/052.webp"
+    },
+    {
+      "recipe": "VANILLA ICE CREAM",
+      "input": "web/dishes/053.webp",
+      "thumbnail": "web/thumbs/053.webp"
+    },
+    {
+      "recipe": "QUICHE LORRAINE",
+      "input": "web/dishes/054.webp",
+      "thumbnail": "web/thumbs/054.webp"
+    },
+    {
+      "recipe": "WATERMELON LEMONADE",
+      "input": "web/dishes/055.webp",
+      "thumbnail": "web/thumbs/055.webp",
+      "append": "Only the full drink in its glass and garnishes on or in that glass. Remove the lower plate and the other objects around it."
+    },
+    {
+      "recipe": "GAZPACHO",
+      "input": "web/dishes/056.webp",
+      "thumbnail": "web/thumbs/056.webp"
+    },
+    {
+      "recipe": "SOUVLAKI (SUWLAKI)",
+      "input": "web/dishes/057.webp",
+      "thumbnail": "web/thumbs/057.webp"
+    },
+    {
+      "recipe": "MOUSSAKA",
+      "input": "web/dishes/058.webp",
+      "thumbnail": "web/thumbs/058.webp"
+    },
+    {
+      "recipe": "NEW ENGLAND CLAM CHOWDER",
+      "input": "web/dishes/059.webp",
+      "thumbnail": "web/thumbs/059.webp"
+    },
+    {
+      "recipe": "FISH AND CHIPS",
+      "input": "web/dishes/060.webp",
+      "thumbnail": "web/thumbs/060.webp"
+    },
+    {
+      "recipe": "CHEESE FONDUE",
+      "input": "web/dishes/061.webp",
+      "thumbnail": "web/thumbs/061.webp"
+    },
+    {
+      "recipe": "GERMAN POTATO SALAD",
+      "input": "web/dishes/062.webp",
+      "thumbnail": "web/thumbs/062.webp"
+    },
+    {
+      "recipe": "POPOVERS",
+      "input": "web/dishes/063.webp",
+      "thumbnail": "web/thumbs/063.webp"
+    },
+    {
+      "recipe": "MINESTRONE",
+      "input": "web/dishes/064.webp",
+      "thumbnail": "web/thumbs/064.webp"
+    },
+    {
+      "recipe": "COCONUT RICE",
+      "input": "web/dishes/065.webp",
+      "thumbnail": "web/thumbs/065.webp"
+    },
+    {
+      "recipe": "ANZAC BISCUITS",
+      "input": "web/dishes/066.webp",
+      "thumbnail": "web/thumbs/066.webp"
+    },
+    {
+      "recipe": "SPANAKOPITA",
+      "input": "web/dishes/067.webp",
+      "thumbnail": "web/thumbs/067.webp"
+    },
+    {
+      "recipe": "PINEAPPLE CAKE",
+      "input": "web/dishes/068.webp",
+      "thumbnail": "web/thumbs/068.webp"
+    },
+    {
+      "recipe": "AUSTRALIAN MEAT PIE",
+      "input": "web/dishes/069.webp",
+      "thumbnail": "web/thumbs/069.webp"
+    },
+    {
+      "recipe": "CHILI CON CARNE (MEXICAN BEEF AND BEAN CHILI)",
+      "input": "web/dishes/070.webp",
+      "thumbnail": "web/thumbs/070.webp"
+    },
+    {
+      "recipe": "BUFFALO WINGS",
+      "input": "web/dishes/071.webp",
+      "thumbnail": "web/thumbs/071.webp"
+    },
+    {
+      "recipe": "PAVLOVA",
+      "input": "web/dishes/072.webp",
+      "thumbnail": "web/thumbs/072.webp"
+    },
+    {
+      "recipe": "GREEN BEAN SALAD (SALATKA Z FASOLKI SZPARAGOWEJ)",
+      "input": "web/dishes/073.webp",
+      "thumbnail": "web/thumbs/073.webp"
+    },
+    {
+      "recipe": "BUTTER TARTS",
+      "input": "web/dishes/074.webp",
+      "thumbnail": "web/thumbs/074.webp"
+    },
+    {
+      "recipe": "SPAGHETTI ALLA CARBONARA",
+      "input": "web/dishes/075.webp",
+      "thumbnail": "web/thumbs/075.webp"
+    },
+    {
+      "recipe": "ROGAN JOSH",
+      "input": "web/dishes/076.webp",
+      "thumbnail": "web/thumbs/076.webp"
+    },
+    {
+      "recipe": "CREAM OF CELERY SOUP",
+      "input": "web/dishes/077.webp",
+      "thumbnail": "web/thumbs/077.webp"
+    },
+    {
+      "recipe": "IRISH STEW",
+      "input": "web/dishes/078.webp",
+      "thumbnail": "web/thumbs/078.webp"
+    },
+    {
+      "recipe": "ROYAL ICING",
+      "input": "web/dishes/079.webp",
+      "thumbnail": "web/thumbs/079.webp"
+    },
+    {
+      "recipe": "KOSHARI",
+      "input": "web/dishes/080.webp",
+      "thumbnail": "web/thumbs/080.webp"
+    },
+    {
+      "recipe": "ARROZ CON POLLO",
+      "input": "web/dishes/081.webp",
+      "thumbnail": "web/thumbs/081.webp"
+    },
+    {
+      "recipe": "COQ AU VIN",
+      "input": "web/dishes/082.webp",
+      "thumbnail": "web/thumbs/082.webp"
+    },
+    {
+      "recipe": "POLENTA (ITALIAN CORNMEAL PORRIDGE)",
+      "input": "web/dishes/083.webp",
+      "thumbnail": "web/thumbs/083.webp"
+    },
+    {
+      "recipe": "PAD THAI",
+      "input": "web/dishes/084.webp",
+      "thumbnail": "web/thumbs/084.webp"
+    },
+    {
+      "recipe": "PIEROGI DOUGH",
+      "input": "web/dishes/085.webp",
+      "thumbnail": "web/thumbs/085.webp"
+    },
+    {
+      "recipe": "CHILES RELLENOS",
+      "input": "web/dishes/086.webp",
+      "thumbnail": "web/thumbs/086.webp"
+    },
+    {
+      "recipe": "BECHAMEL SAUCE (SOS BESZAMELOWY)",
+      "input": "web/dishes/087.webp",
+      "thumbnail": "web/thumbs/087.webp"
+    },
+    {
+      "recipe": "TABBOULEH",
+      "input": "web/dishes/088.webp",
+      "thumbnail": "web/thumbs/088.webp"
+    },
+    {
+      "recipe": "EGGPLANT CASSEROLE (ZAPIEKANKA Z BAKLAZANOW)",
+      "input": "web/dishes/089.webp",
+      "thumbnail": "web/thumbs/089.webp"
+    },
+    {
+      "recipe": "CHOCOLATE ICE CREAM",
+      "input": "web/dishes/090.webp",
+      "thumbnail": "web/thumbs/090.webp"
+    },
+    {
+      "recipe": "PINA COLADA",
+      "input": "web/dishes/091.webp",
+      "thumbnail": "web/thumbs/091.webp",
+      "append": "Only the full drink in its glass and garnishes on or in that glass. Remove the lower plate and the other objects around it."
+    },
+    {
+      "recipe": "MONTREAL BAGELS",
+      "input": "web/dishes/092.webp",
+      "thumbnail": "web/thumbs/092.webp"
+    },
+    {
+      "recipe": "JERK CHICKEN",
+      "input": "web/dishes/093.webp",
+      "thumbnail": "web/thumbs/093.webp"
+    },
+    {
+      "recipe": "SAUERBRATEN",
+      "input": "web/dishes/094.webp",
+      "thumbnail": "web/thumbs/094.webp"
+    },
+    {
+      "recipe": "BIRCHER MUESLI",
+      "input": "web/dishes/095.webp",
+      "thumbnail": "web/thumbs/095.webp"
+    },
+    {
+      "recipe": "EGG IN A BASKET",
+      "input": "web/dishes/096.webp",
+      "thumbnail": "web/thumbs/096.webp"
+    },
+    {
+      "recipe": "TRADITIONAL ENGLISH TEA",
+      "input": "web/dishes/097.webp",
+      "thumbnail": "web/thumbs/097.webp",
+      "append": "The cup of tea and its saucer only. Remove the milk jug and loose sugar."
+    },
+    {
+      "recipe": "NASI GORENG",
+      "input": "web/dishes/098.webp",
+      "thumbnail": "web/thumbs/098.webp"
+    },
+    {
+      "recipe": "BOBOTIE",
+      "input": "web/dishes/099.webp",
+      "thumbnail": "web/thumbs/099.webp"
+    },
+    {
+      "recipe": "HAINANESE CHICKEN RICE",
+      "input": "web/dishes/100.webp",
+      "thumbnail": "web/thumbs/100.webp"
+    }
+  ]
+}

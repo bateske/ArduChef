@@ -1,0 +1,182 @@
+[
+  {
+    "source":"ArduChef 01", "title":"Banana Bread",
+    "ingredients":["3 ripe bananas","1 egg","1/3 cup melted butter","1/2 cup sugar","1 1/2 cups flour","1 tsp baking soda","1/4 tsp salt"],
+    "steps":["Heat oven to 350 F. Line a 9x5 inch loaf pan.","Mash bananas. Mix in egg, butter and sugar.","Whisk dry items. Fold into mash. Fill pan.","Bake 50-60 min until a tester comes out clean. Cool on a rack."]
+  },
+  {
+    "source":"ArduChef 02", "title":"Oatmeal Raisin Cookies",
+    "ingredients":["1/2 cup soft butter","2/3 cup brown sugar","1 egg","3/4 cup flour","1/2 tsp baking soda","1/2 tsp cinnamon","1/4 tsp salt","1 1/2 cups rolled oats","1/2 cup raisins"],
+    "steps":["Heat oven to 350 F.","Cream butter and sugar. Beat in egg.","Mix dry items, then stir into batter with raisins.","Drop spoonfuls 2 inches apart on lined trays. Bake 11-14 min until set and golden."]
+  },
+  {
+    "source":"ArduChef 03", "title":"Chicken Noodle Soup",
+    "ingredients":["1 tbsp olive oil","1 diced onion","2 sliced carrots","2 celery stalks, diced","6 cups chicken broth","1 cup dry egg noodles","2 cups cooked chicken, chopped","salt and pepper"],
+    "steps":["Soften vegetables in oil for 6 min.","Add broth and boil. Add noodles and simmer per package until tender.","Add chicken and heat through to 165 F. Season to taste."]
+  },
+  {
+    "source":"ArduChef 04", "title":"Mexican Rice",
+    "ingredients":["1 cup white long grain rice","1 tbsp oil","1/2 onion, diced","1 garlic clove, minced","1/2 cup tomato sauce","1 1/2 cups vegetable broth","1/2 tsp cumin"],
+    "steps":["Toast rice in oil on medium until golden.","Add onion. Soften 3 min. Stir in garlic and cumin.","Pour in broth and tomato sauce. Boil, cover and cook on low 18 min.","Rest covered off heat 10 min. Fluff."]
+  },
+  {
+    "source":"ArduChef 05", "title":"Peanut Butter Cookies",
+    "ingredients":["1 cup smooth peanut butter","3/4 cup sugar","1 egg"],
+    "steps":["Heat oven to 350 F.","Mix everything. Roll into 18 balls on a lined tray. Press flat with a fork.","Bake 10-12 min until set and golden at edges. Cool on tray."]
+  },
+  {
+    "source":"ArduChef 06", "title":"Roasted Asparagus",
+    "ingredients":["1 lb asparagus","1 tbsp olive oil","1/4 tsp salt","1 tbsp lemon juice"],
+    "steps":["Heat oven to 425 F. Trim woody ends.","Toss spears with oil and salt. Spread in one layer.","Roast 9-14 min until tender. Finish with lemon."]
+  },
+  {
+    "source":"ArduChef 07", "title":"Chocolate Chip Cookies",
+    "ingredients":["1/2 cup soft butter","1/2 cup brown sugar","1/4 cup sugar","1 egg","1 tsp vanilla","1 1/4 cups flour","1/2 tsp baking soda","1/4 tsp salt","1 cup chocolate chips"],
+    "steps":["Heat oven to 350 F. Cream butter with sugars. Beat in egg and vanilla.","Combine dry items. Mix into batter with chips.","Drop tablespoons 2 inches apart on lined trays. Bake 10-13 min until set with golden edges."]
+  },
+  {
+    "source":"ArduChef 08", "title":"Chicken Pot Pie",
+    "ingredients":["2 tbsp butter","2 tbsp flour","1 cup chicken broth","1/2 cup milk","2 cups cooked diced chicken","2 cups thawed mixed vegetables","1/2 tsp thyme","1 ready pie crust"],
+    "steps":["Heat oven to 400 F.","Melt butter, stir in flour and cook 1 min. Whisk in broth and milk. Simmer until thick.","Add chicken, veg and thyme. Spoon into a deep 9 inch pie dish.","Top with pastry. Cut vents. Bake 30-40 min until golden and center reaches 165 F."]
+  },
+  {
+    "source":"ArduChef 09", "title":"Meatloaf",
+    "ingredients":["1 lb ground beef","1 egg","1/2 cup breadcrumbs","1/4 cup milk","1/4 cup minced onion","1/2 tsp salt","1/4 tsp pepper","3 tbsp ketchup"],
+    "steps":["Heat oven to 350 F.","Soak crumbs in milk 5 min. Mix gently with all but ketchup.","Form a 7x4 inch loaf on a rimmed tray. Spread ketchup over top.","Bake 45-55 min until center reads 160 F. Rest 10 min."]
+  },
+  {
+    "source":"Archive 1911 B37:2068", "title":"Pancakes",
+    "ingredients":["1 cup flour","1/2 tsp salt","1 1/2 tsp baking powder","1 egg","3/4 cup milk","1 tbsp melted butter","oil for pan"],
+    "steps":["Mix dry items. Whisk egg, milk and butter separately.","Fold together just until combined.","Spoon batter onto a lightly oiled skillet on medium.","Flip when bubbles pop and edges set. Cook until golden on both sides and done inside."]
+  },
+  {
+    "source":"Archive 1928 B30:2052", "title":"Waffles",
+    "ingredients":["2 cups flour","1 1/2 cups milk","3 tsp baking powder","1/2 tsp salt","1 tbsp melted butter","2 eggs, separated","oil for iron"],
+    "steps":["Heat and oil waffle iron. Mix dry items.","Whisk yolks with milk and butter. Stir into flour mix.","Beat whites to soft peaks. Fold into batter.","Cook in iron until crisp, golden and set through."]
+  },
+  {
+    "source":"Archive 1911 B37:2274", "title":"Potato Soup",
+    "ingredients":["3 potatoes, cubed","1 onion, chopped","4 cups milk","2 celery stalks","2 tbsp butter","1 tbsp flour","1 tsp salt","1/2 tsp pepper"],
+    "steps":["Boil potatoes and onion in water until tender. Drain and mash.","Heat milk with celery until steaming. Remove celery.","Blend butter and flour. Whisk into milk. Add mash, salt and pepper. Simmer, stirring, for 5 min."]
+  },
+  {
+    "source":"Archive 1911 B37:1700", "title":"Macaroni and Cheese",
+    "ingredients":["1 cup dry macaroni","1 cup grated cheddar","2 cups milk","2 tbsp butter","2 tbsp flour","1/3 cup breadcrumbs","salt and pepper"],
+    "steps":["Heat oven to 375 F. Boil pasta per packet and drain.","Melt butter. Stir in flour for 1 min. Whisk in milk. Simmer until thick.","Off heat mix in cheese. Season and add macaroni.","Top with crumbs in baking dish. Bake 15-20 min until golden and 165 F inside."]
+  },
+  {
+    "source":"Archive 1917 B38:91", "title":"Fried Rice",
+    "ingredients":["2 tbsp oil","2 beaten eggs","1 cup diced cooked chicken","1 cup peas and carrots","3 cups cooked rice","2 tbsp soy sauce"],
+    "steps":["In a hot skillet scramble eggs in half the oil until firm. Set aside.","Fry vegetables and chicken in remaining oil until hot.","Add rice and soy sauce. Break up lumps. Return eggs and toss until heated through to 165 F."]
+  },
+  {
+    "source":"Archive 1919 B40:439", "title":"Scalloped Potatoes",
+    "ingredients":["2 lb potatoes","1 small onion","2 tbsp butter","2 tbsp flour","2 cups milk","1 tsp salt","1/4 tsp pepper"],
+    "steps":["Heat oven to 375 F. Slice potatoes and onion thinly.","Melt butter, stir in flour 1 min. Whisk in milk. Season and simmer until thick.","Layer sliced vegetables and sauce in a 2 quart dish. Cover and bake 45 min.","Uncover. Bake 20-30 min more until tender and 165 F inside."]
+  },
+  {
+    "source":"Archive 1911 B37:2658", "title":"Scrambled Eggs",
+    "ingredients":["6 eggs","2 tbsp milk","1/2 tsp salt","pepper","2 tbsp butter"],
+    "steps":["Beat eggs with milk, salt and pepper.","Melt butter in a skillet over medium-low heat.","Pour in eggs. Gently fold toward center until firm throughout. Serve hot."]
+  },
+  {
+    "source":"Archive 1883 B14:2288", "title":"Rice Pudding",
+    "ingredients":["1 liter milk","1 cup short grain rice","1/2 cup sugar","2 tbsp butter","pinch of salt","cinnamon"],
+    "steps":["Heat milk until steaming. Stir in rinsed rice.","Simmer on low 30-40 min until rice is soft. Stir often.","Add butter, sugar and salt. Stir until creamy. Dust with cinnamon."]
+  },
+  {
+    "source":"Archive 1905 B12:894", "title":"Mashed Potatoes",
+    "ingredients":["500 g potatoes","125 ml warm milk","1 tbsp butter","1/2 tsp salt"],
+    "steps":["Peel and cube potatoes. Cover with cold water and bring to a boil.","Simmer 15-20 min until fork tender. Drain.","Mash with butter and salt. Beat in milk a splash at a time until fluffy."]
+  },
+  {
+    "source":"ORC 0689 CC BY-SA", "title":"Potato Salad",
+    "ingredients":["5 medium potatoes","3 eggs","1 stalk celery","2 tbsp parsley","2 tbsp olive oil","salt and pepper"],
+    "steps":["Boil potatoes until tender. Cool and cube.","Hard-boil eggs until firm, cool and peel. Chop eggs, celery and parsley.","Toss all with olive oil. Season to taste. Chill until serving."]
+  },
+  {
+    "source":"ORC 0500 CC BY-SA", "title":"Brownies",
+    "ingredients":["120 g butter","115 g dark chocolate","2 eggs","1/3 cup sugar","1 tsp vanilla","1/3 cup flour","1/4 tsp salt","1/4 cup chocolate chips"],
+    "steps":["Heat oven to 350 F. Line an 8 inch square pan.","Melt butter and dark chocolate on low. Cool slightly.","Beat eggs with sugar and vanilla. Stir in chocolate. Fold in flour, salt and chips.","Spread in pan. Bake 20-25 min until set with moist crumbs on tester."]
+  },
+  {
+    "source":"ORC 0127 CC BY-SA", "title":"Baked Salmon",
+    "ingredients":["500 g salmon fillet","1 tbsp lemon juice","4 lemon slices","2 tsp butter","1 tbsp chopped basil","salt and pepper"],
+    "steps":["Heat oven to 180 C. Lay salmon in a baking dish.","Season with lemon juice, basil, salt and pepper. Dot with butter.","Bake about 20 min until center reaches 63 C. Garnish with lemon slices."]
+  },
+  {
+    "source":"ORC 0921 CC BY-SA", "title":"Hummus",
+    "ingredients":["2 cups cooked chickpeas","1 garlic clove","juice of 1 lemon","3 tbsp tahini","2 tbsp olive oil","salt and cumin","chopped parsley"],
+    "steps":["Blend chickpeas with garlic, lemon, tahini and oil.","Add cold water a spoon at a time until smooth. Season to taste with salt and cumin. Top with parsley."]
+  },
+  {
+    "source":"ORC 0019 CC BY-SA", "title":"Pizza Dough",
+    "ingredients":["2 tsp dry yeast","1 tbsp sugar","1 tsp salt","250 ml lukewarm water","480 g plain flour","toppings of choice"],
+    "steps":["Dissolve yeast and sugar in water. Mix in flour and salt. Knead until smooth.","Divide into two balls. Cover and let rise until puffy, about 45 min.","Heat oven to 230 C. Stretch each ball into a round on a tray.","Add toppings. Bake 15-20 min until golden."]
+  },
+  {
+    "source":"ORC 0523 CC BY-SA", "title":"Crepes",
+    "ingredients":["250 g flour","600 ml milk","3 eggs","10 g melted butter","2 g salt","butter for pan"],
+    "steps":["Whisk flour, salt and eggs. Beat in 500 ml milk and melted butter until smooth.","Cover and chill overnight. Stir in last 100 ml milk.","Pour a thin layer in a hot buttered skillet. Cook 2 min. Flip and cook 1 min more until set."]
+  },
+  {
+    "source":"ORC 0528 CC BY-SA", "title":"French Toast",
+    "ingredients":["1 egg","50 ml milk","1 bread roll, sliced","1 tbsp butter","salt and pepper"],
+    "steps":["Beat egg with milk, salt and pepper.","Melt butter over medium heat. Dip bread in egg on both sides.","Fry until golden on both sides and center reaches 160 F."]
+  },
+  {
+    "source":"ORC 0739 CC BY-SA", "title":"Greek Salad",
+    "ingredients":["3 tomatoes","1 bell pepper","1 small cucumber","1 red onion","75 g olives","150 g feta","5 tbsp olive oil","2 tbsp wine vinegar","salt and oregano"],
+    "steps":["Chop tomatoes and pepper. Slice cucumber and onion.","Toss with olives and cubed feta. Dress with oil and vinegar. Season to taste."]
+  },
+  {
+    "source":"ORC 0723 CC BY-SA", "title":"Strawberry Lemonade",
+    "ingredients":["500 g strawberries","1 lemon","1 liter water","3 tbsp powdered sugar","ice and mint"],
+    "steps":["Rinse and hull berries. Juice lemon.","Blend berries, juice, sugar and a few mint leaves.","Stir in water. Serve over ice with fresh mint."]
+  },
+  {
+    "source":"ORC 0855 CC BY-SA", "title":"Garlic Bread",
+    "ingredients":["1 baguette","2 garlic cloves","50 g soft butter","pinch of salt","1 tbsp chopped parsley"],
+    "steps":["Heat oven to 190 C. Crush garlic. Mix with butter, salt and parsley.","Slice baguette most of the way through at regular intervals. Spread butter between slices.","Wrap in foil and bake 15 min. Serve hot."]
+  },
+  {
+    "source":"ORC 0645 CC BY-SA", "title":"Banana Milkshake",
+    "ingredients":["1 ripe banana","300 ml milk","1 scoop vanilla ice cream","1 tsp lemon juice","pinch of cinnamon"],
+    "steps":["Peel banana and drizzle with lemon juice.","Blend with milk and ice cream until frothy. Pour into glasses and dust with cinnamon."]
+  },
+  {
+    "source":"ORC 0659 CC BY-SA", "title":"Swedish Meatballs",
+    "ingredients":["300 g ground beef","125 ml breadcrumbs","60 ml cream","1 red onion","1 egg","2 tbsp honey","salt and pepper","2 tbsp butter"],
+    "steps":["Soak crumbs in cream. Mince onion. Soften in half the butter and cool.","Mix with beef, egg, honey, crumbs, salt and pepper. Roll into small balls.","Fry in remaining butter on medium heat, turning until golden and 71 C inside."]
+  },
+  {
+    "source":"ORC 0690 CC BY-SA", "title":"Chocolate Chip Muffins",
+    "ingredients":["320 g flour","2 tsp baking powder","100 g sugar","2 tsp vanilla sugar","1 egg","125 ml oil","250 ml milk","100 g milk chocolate"],
+    "steps":["Heat oven to 160 C. Line a muffin tin.","Whisk dry items together. Add egg, oil and milk. Stir until just combined.","Divide into cups. Press chocolate chunks into batter. Bake about 25 min until a tester comes out clean."]
+  },
+  {
+    "source":"UniTools 008 CC BY-SA", "title":"Guacamole",
+    "ingredients":["3 ripe avocados","1 lime","1/2 red onion","1 jalapeno","3 sprigs cilantro","1 tomato","salt"],
+    "steps":["Scoop avocado flesh into a bowl. Add lime juice and salt. Mash roughly.","Finely chop onion, seeded jalapeno and cilantro. Stir into avocado.","Seed and dice tomato. Fold in gently. Serve at once."]
+  },
+  {
+    "source":"UniTools 004 CC BY-SA", "title":"French Onion Soup",
+    "ingredients":["1 kg sliced onions","50 g butter","1 tbsp flour","150 ml white wine","1.2 liters beef stock","8 baguette toasts","150 g grated Gruyere","2 thyme sprigs","salt and pepper"],
+    "steps":["Cook onions in butter on medium for 45 min, stirring often until deep brown.","Stir in flour for 2 min. Add wine, scrape pan and reduce by half.","Add stock and thyme. Simmer 20 min. Season.","Ladle into broiler-safe bowls. Top with toasts and cheese. Broil until bubbling."]
+  },
+  {
+    "source":"UniTools 003 CC BY-SA", "title":"Ratatouille",
+    "ingredients":["1 eggplant","2 zucchini","2 bell peppers","600 g tomatoes","1 onion","3 garlic cloves","6 tbsp olive oil","3 thyme sprigs","basil, salt and pepper"],
+    "steps":["Cube vegetables. Brown eggplant, zucchini and peppers in oil in separate batches. Set aside.","Soften onion in oil. Add minced garlic and thyme for 30 sec.","Add tomatoes and simmer 20 min until thick. Return vegetables. Season and warm 10 min. Add basil."]
+  },
+  {
+    "source":"UniTools 017 CC BY-SA", "title":"Basil Pesto",
+    "ingredients":["60 g basil leaves","30 g pine nuts","1 garlic clove","50 g grated Parmesan","25 g grated pecorino","100 ml olive oil","pinch of coarse salt"],
+    "steps":["Wash and dry basil. Crush garlic and salt in a mortar.","Grind in pine nuts, then basil in handfuls. Mix in cheeses.","Drizzle oil in while grinding until smooth. Serve fresh."]
+  },
+  {
+    "source":"UniTools 065 CC BY-SA", "title":"Chimichurri",
+    "ingredients":["60 g parsley","2 tbsp dried oregano","6 garlic cloves","1 tsp chili flakes","60 ml red wine vinegar","180 ml olive oil","60 ml warm water","1 tsp coarse salt"],
+    "steps":["Dissolve salt in water. Soak oregano in vinegar for 5 min.","Finely chop parsley and garlic. Mix all ingredients. Chill for 2 hours before serving."]
+  }
+]

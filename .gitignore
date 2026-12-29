@@ -1,0 +1,11 @@
+build/
+data/cache/
+node_modules/
+*.blend[0-9]*
+*.blend@
+*.blend~
+__pycache__/
+*.pyc
+*.log
+.DS_Store
+Thumbs.db
