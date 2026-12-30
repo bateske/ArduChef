@@ -87,7 +87,7 @@ function makeCredits(featured) {
     'The MIT License below covers ArduChef’s original code only. Recipes, artwork, audio and third-party components keep their own terms.',
     text('LICENSE').trim(),
     'The kitchen effects were made with Sound. Two foley recordings were trimmed, filtered and mixed into four short cues.',
-    'Biscuit’s voice and purr were generated with OpenAI Sound.',
+    'Biscuit’s voice was performed with Chatterbox from a reference take made with OpenAI Sound. His purr was generated with OpenAI Sound.',
     'The dish illustrations and meal thumbnails were made with OpenAI image generation.',
     'Arduboy Webtools\n'+text('docs/CART.md').split('## Arduboy Webtools attribution').pop().trim(),
     ...notices.map(file=>file+'\n'+text(file).trim()),
