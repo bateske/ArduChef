@@ -24,7 +24,9 @@ body:has(dialog[open]) #biscuit,#biscuit[data-state=away]>:not(#toys){visibility
 #tourCopy{margin:13px auto 0;line-height:1.38;text-wrap:pretty}
 #tourActions{gap:14px;margin-top:20px}
 #tourNext{min-width:56%;padding:13px 25px;font-size:20px}
-#tourNext:focus:not(:focus-visible){outline:none}
+/* The focus ring goes around the button and the solid lip beneath it. */
+#tourNext:focus{outline:3px solid transparent}
+#tourNext:focus-visible:before{content:"";position:absolute;inset:-8px -8px -11px;border:3px solid #da6602;border-radius:44px;pointer-events:none}
 #tourRepeat{max-width:min(306px,90vw);border:2px solid white;font-size:19px;text-align:left;
   padding:13px 19px 14px 22px;color:#81331f;background:#fffef8;box-shadow:0 4px 0 #f2c194,0 9px 24px #71301829;
   border-radius:27px;line-height:1.18;gap:12px;text-wrap:balance}

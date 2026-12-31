@@ -44,6 +44,13 @@ function rect(el,x,y,w,h){
   pos(el,x,y);el.style.width=w+'px';el.style.height=h+'px';
 }
 
+// The red buttons stand on a solid lip painted below their box. Count it as
+// part of the button, so a highlight sits evenly around what people see.
+function lip(el){
+  const edge=getComputedStyle(el).boxShadow.match(/\) 0px (\d+)px 0px 0px(?! inset)/);
+  return edge?Number(edge[1]):0;
+}
+
 export function initTour(play,discover) {
   $('sound').insertAdjacentHTML('beforebegin',`<button id="treat" class="circle" hidden aria-label="Give Biscuit a treat" title="Give Biscuit a treat" aria-pressed="false" data-sound="almond">${fish}</button>`);
   document.body.insertAdjacentHTML('beforeend',`
@@ -274,7 +281,11 @@ export function initTour(play,discover) {
     const b=el?.getBoundingClientRect();
     const spotlight=b&&b.width&&b.bottom>0&&b.top<h;
     ring.hidden=!spotlight;$('tourGlow').hidden=!!spotlight;
-    if(spotlight)rect(ring,b.left-7,b.top-6,b.width+14,b.height+12);
+    if(spotlight){
+      // Keep the fractions. Rounding would nudge the ring off center.
+      ring.style.left=b.left-7+'px';ring.style.top=b.top-7+'px';
+      ring.style.width=b.width+14+'px';ring.style.height=b.height+14+lip(el)+'px';
+    }
     const cw=card.offsetWidth,ch=card.offsetHeight,bh=bubble.offsetHeight,bw=bubble.offsetWidth;
     const side=wide&&(spotlight||h<570);
     let cx=(w-cw)/2,cy=(h-ch)/2,X=w*.5,Y,S,by,below=false;
