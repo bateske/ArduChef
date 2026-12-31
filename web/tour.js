@@ -2,6 +2,7 @@ import {$,icon,asset} from './ui.js';
 import {createKitten} from './kitten.js';
 import {initPointer} from './pointer.js';
 import {Yarn} from './yarn.js';
+import {Gait,planRun,follow,TALL} from './gait.js';
 
 const lessons=[
   ['hi',null,'A little kitchen tour?',
@@ -39,6 +40,9 @@ const read=k=>{try{return localStorage.getItem(k);}catch{return null;}};
 function remember(k,v){try{localStorage.setItem(k,v);}catch{/* Private browsing. */}}
 const clamp=(x,a,b)=>Math.max(a,Math.min(b,x));
 const mix=(a,b,t)=>a+(b-a)*t;
+// The kitchen floor tips away from the cook, the same way it does in yarn.js.
+// A step up the screen covers more ground than it looks.
+const tilt=.6;
 const pos=(el,x,y)=>{el.style.left=Math.round(x)+'px';el.style.top=Math.round(y)+'px';};
 function rect(el,x,y,w,h){
   pos(el,x,y);el.style.width=w+'px';el.style.height=h+'px';
@@ -106,9 +110,13 @@ export function initTour(play,discover) {
   audio.volume=.76;
   let muted=read(voiceKey)==='off',index=0,stage='away',since=0,lastTouch=0,goodbye=0;
   let loaded=false,draw,visible=false,frame=0,previous=0,started=0,layoutPending=false;
-  let x=0,y=0,size=0,move=null,phase=0,yaw=0,eyeX=0,eyeY=0,tx=0,ty=0,point=0;
+  let x=0,y=0,size=0,move=null,eyeX=0,eyeY=0,tx=0,ty=0,point=0;
   let stroke=0,petUntil=0,wakes=0,zoom=0,nap=0,grab=null,hunger=0,game=null;
-  let speed=0,swat=0,lift=0,targetPoint=0,armedFrom='away';
+  let swat=0,lift=0,targetPoint=0,armedFrom='away';
+  const gait=new Gait(-.182);
+  // Every mood fades in and out. Nothing he does switches on in one frame.
+  let moods={};
+  const mood=(name,to,rate,dt)=>follow(moods[name]??={x:0,v:0},to,rate,dt);
   let found=0,nextPeek=0,peekSide=0;
   let greeting=0,visiting=false,ready=false,coat;
   const W=()=>host.clientWidth,H=()=>host.clientHeight;
@@ -172,7 +180,7 @@ export function initTour(play,discover) {
     if(home) {
       stopPetting();
       glance=null;attention=0;delete host.dataset.looking;
-      move=null;visible=false;grab=null;hunger=stroke=petUntil=wakes=nap=swat=point=targetPoint=peekSide=0;
+      move=null;visible=false;grab=null;hunger=stroke=petUntil=wakes=nap=swat=point=targetPoint=peekSide=0;moods={};
       canvas.hidden=poster.hidden=hit.hidden=shadow.hidden=true;
       $('purr').replaceChildren();
     }
@@ -240,29 +248,48 @@ export function initTour(play,discover) {
   $('sound').addEventListener('click',mutedUI);
   bubble.onclick=listen;
 
-  function journey(X,Y,S,duration,done,jump=0) {
-    const length=Math.hypot(x-X,y-Y);
-    if(!visible||reduce.matches||!length||!duration){
+  // Set off for a spot on the page. Anything further than a step or two is a
+  // run of whole bounds, so he always arrives on his paws. `curve` takes him
+  // round in an arc that ends facing the cook. See planRun() for the rest.
+  function journey(X,Y,S,duration,done,{curve=false,climb=false,...style}={}) {
+    const dx=X-x,dy=climb?0:(Y-y)/tilt,length=Math.hypot(dx,dy),unit=S/TALL;
+    if(!visible||reduce.matches||!Math.hypot(x-X,y-Y)||!duration){
       x=X;y=Y;size=S;move=null;done?.();return;
     }
-    move={x,y,size,X,Y,S,begin:performance.now(),duration,done,jump,length};
+    const seconds=duration/1000;
+    const plan=length>unit*1.1?planRun(length/unit,seconds,style):null;
+    let bowX=0,bowY=0;
+    if(curve&&plan){
+      // Swing out away from the cook, or towards the middle on the way up or
+      // down the page. Keep his hat and whiskers on the screen.
+      const side=Math.abs(dx)>length*.35?Math.sign(dx):Math.sign(dy)*(Math.sign(W()/2-x)||1);
+      const out=side*Math.min(length*.17,S*.46)/length;
+      const middle=(x+X)/2;
+      bowX=clamp(middle+dy*out,S*.5,W()-S*.5)-middle;
+      bowY=clamp(-dx*out*tilt,Math.min(0,S+8-Math.min(y,Y)),Math.max(0,bottom()-Math.max(y,Y)));
+    }
+    move={x,y,size,X,Y,S,begin:performance.now(),seconds,done,plan,bowX,bowY,climb};
   }
-  // Biscuit runs in from the left to the place layout() chose for him. When
-  // the card has open floor beside it, he hops up onto its edge on the way.
+  // His place on the floor part of the way along. The arc is gentle at first
+  // and tightest as he comes round to the end.
+  function route(m,way){
+    const out=Math.sin(Math.PI*way**1.3);
+    return [mix(m.x,m.X,way)+m.bowX*out,mix(m.y,m.Y,way)+m.bowY*out];
+  }
+  // Biscuit bounds in from the left to the place layout() chose for him. When
+  // the card has open floor beside it, he leaps up onto its edge on the way.
   function arrive(done){
-    const X=x,Y=y,S=size,edge=card.offsetLeft;
+    const X=x,Y=y,S=size,edge=card.offsetLeft,unit=S/TALL;
     const climb=Math.abs(Y-card.offsetTop)<S*.2&&edge>S*.7;
     x=-S*.75;
     if(climb)y=Y+S*.48;
-    yaw=1.18;speed=1;started=-10000;
-    const length=X-x;
-    journey(X,Y,S,clamp(length*1.6,1050,1750),done);
+    started=-10000;gait.stand(1.2,true);
+    const from=(edge-S*.3-x)/unit;
+    journey(X,Y,S,clamp((X-x)*1.6,1050,1750),done,{
+      climb,rolling:true,leap:climb?[from,Math.min((X-x)/unit*.94,from+2.4)]:null
+    });
     if(!move)return;
     move.enter=true;move.asked=move.begin;move.begin+=330;
-    if(climb){
-      move.leap=(edge-S*.3-x)/length;
-      move.land=Math.min(.97,move.leap+S*.72/length);
-    }
   }
   // Leave a real hole in the shade around the live control. On phones the
   // recipe scrolls under the tour. Fixed navigation stays exactly where it is.
@@ -331,8 +358,8 @@ export function initTour(play,discover) {
     eyes(spotlight?b.left+b.width/2:X,spotlight?b.top+b.height/2:Y-S*.53);
     if(!run&&move?.enter){move.X=X;move.Y=Y;move.S=S;return;}
     if(!run&&move&&Math.abs(move.X-X)<1&&Math.abs(move.Y-Y)<1&&Math.abs(move.S-S)<1)return;
-    const duration=run?clamp(Math.hypot(X-x,Y-y)*.93,370,860):0;
-    journey(X,Y,S,duration,null,run?.085:0);
+    const duration=run?clamp(Math.hypot(X-x,Y-y)*1.15,420,1080):0;
+    journey(X,Y,S,duration,null,{curve:true});
   }
   function lips(){
     if(!mouths.hi)fetch(asset('biscuit/say/mouths.json')).then(r=>r.json()).then(v=>mouths=v).catch(()=>{});
@@ -407,7 +434,7 @@ export function initTour(play,discover) {
     if(skip||reduce.matches)state('away');
     else{
       goodbye=Infinity;
-      journey(W()+size,y,size,730,()=>state('away'),.11);
+      journey(W()+size,y,size,clamp((W()+size-x)*.95,730,1150),()=>state('away'),{through:true});
     }
     if(card.contains(document.activeElement)||document.activeElement===bubble)$('shuffle').focus({preventScroll:true});
   }
@@ -440,8 +467,10 @@ export function initTour(play,discover) {
   };
   function drop(px,py){
     const S=normalSize(),X=clamp(px,S*.48,W()-S*.48),Y=clamp(py+S*.18,S+12,bottom());
-    if(!visible){
+    const rolling=!visible;
+    if(rolling){
       x=X<W()/2?-S:W()+S;y=Y;size=S;started=-10000;welcome();
+      gait.stand(x<X?1.2:-1.2,true);
     }
     hunger=1;wakes=0;
     state('run');eyes(X,Y);
@@ -451,7 +480,7 @@ export function initTour(play,discover) {
       {transform:'translateY(-6px)',offset:.85},{transform:'none'}],{duration:425});
     journey(X,Y,S,clamp(Math.hypot(x-X,y-Y)*1.05,550,1280),()=>{
       state('eat');play('almond');
-    },.105);
+    },{curve:!rolling,rolling});
   }
   document.addEventListener('click',e=>{
     if(stage!=='treat'||treat.contains(e.target)||toys.contains(e.target))return;
@@ -477,7 +506,7 @@ export function initTour(play,discover) {
     hunger=petUntil=0;
     state('leaving');
     const exit=x<W()/2?-size:W()+size;
-    journey(exit,y,size,clamp(Math.abs(exit-x)*1.12,520,1200),()=>state('away'),.09);
+    journey(exit,y,size,clamp(Math.abs(exit-x)*1.12,560,1250),()=>state('away'),{through:true});
   }
   $('sendHome').onclick=sendHome;
   function spark(text='♥'){
@@ -492,7 +521,8 @@ export function initTour(play,discover) {
     const sign=x>W()/2?-1:1;
     const X=zoom===3?(sign>0?W()+size:-size):sign>0?W()-size*.41:size*.41;
     const Y=mix(size+10,bottom(),[.12,.83,.31,.58][zoom++]);
-    play('breeze');journey(X,Y,size,reduce.matches?0:clamp(W()*.47,410,710),dash,.19);
+    play('breeze');
+    journey(X,Y,size,reduce.matches?0:clamp(W()*.56,470,860),dash,{power:1.15,through:zoom>3});
   }
   function wake(){
     if(++wakes>=3){
@@ -500,7 +530,7 @@ export function initTour(play,discover) {
     }
     state('run');
     const X=x>W()/2?size*.62:W()-size*.62;
-    journey(X,bottom()-15,size,clamp(Math.abs(X-x)*1.25,820,1500),()=>state('sleep'),.063);
+    journey(X,bottom()-15,size,clamp(Math.abs(X-x)*1.25,820,1500),()=>state('sleep'),{curve:true});
   }
   let lastHeart=0;
   function rub(event){
@@ -565,19 +595,19 @@ export function initTour(play,discover) {
       peekSide=-side;
       x=peekSide<0?-size:W()+size;
       y=mix(size+12,bottom(),Math.random());
-      journey(peekSide<0?size*.106:W()-size*.106,y,size,355,()=>{
+      journey(peekSide<0?size*.106:W()-size*.106,y,size,400,()=>{
         hit.disabled=false;
         nextPeek=Date.now()+(reduce.matches?10000:2650);
-      });
-    });
+      },{rolling:true});
+    },{through:true});
   }
   function endSeek(win=false){
     peekSide=0;
     state('run');
-    journey(W()/2,bottom(),size,650,()=>{
+    journey(W()/2,bottom(),size,clamp(W()*.7,650,1050),()=>{
       state('idle');
       if(win){rub();spark('✦');}
-    },.2);
+    },{curve:true,power:win?1.25:1});
   }
   $('seek').onclick=()=>{
     if(stage==='seek'){endSeek();return;}
@@ -651,7 +681,7 @@ export function initTour(play,discover) {
     if(document.querySelector('dialog[open]'))return;
     const dt=Math.min(.085,(ms-previous)/1000);
     const rest=stage==='sleep'&&!move&&nap>.99&&!glance&&attention<.01;
-    if(ms-previous<(move||game?15:rest?115:reduce.matches?75:31))return;
+    if(ms-previous<(move||game||gait.busy?15:rest?115:reduce.matches?75:31))return;
     previous=ms;
     const now=Date.now(),t=ms/1000,age=now-since,still=reduce.matches;
     if(glance&&now>=glance.until){glance=null;delete host.dataset.looking;}
@@ -671,69 +701,74 @@ export function initTour(play,discover) {
     }
     if(stage==='sleep'&&!glance&&now>nextZ){nextZ=now+1540;spark('z');}
     if(game)gameTick(dt,now);
-    let arc=0,run=0;
+    let run=null,heading=null;
+    lift=0;
     if(move){
       const m=move;
       // On a slow connection he waits offstage for his coat.
       if(m.enter&&!ready&&ms-m.asked<4000)m.begin=ms+60;
-      const u=clamp((ms-m.begin)/m.duration,0,1);
-      let eased=u*u*(3-2*u),rise=eased;
-      if(m.enter){
-        // Already at full speed as he comes into view, then a gentle stop.
-        eased=1.5*u-.5*u*u*u;
-        const k=m.leap?clamp((eased-m.leap)/(m.land-m.leap),0,1):1;
-        rise=k*k*(3-2*k);
-        arc=Math.sin(Math.PI*k);run=clamp((1-u)*6,0,1);lift=arc*.17;
-      }else{
-        arc=Math.sin(Math.PI*u);
-        run=clamp(arc*2,0,1);
-        lift=arc*m.jump;
+      const spent=clamp((ms-m.begin)/1000,0,m.seconds),u=spent/m.seconds;
+      run=m.plan?.at(spent)??null;
+      const way=run?run.way:u*u*(3-2*u);
+      [x,y]=route(m,way);
+      if(m.climb){
+        // The hop up onto the card is height, not a stroll across the floor.
+        y=mix(m.y,m.Y,run?run.up:way);
+        if(run)lift=Math.sin(Math.PI*run.up)*.10;
       }
-      x=mix(m.x,m.X,eased);y=mix(m.y,m.Y,rise);
-      size=mix(m.size,m.S,eased);
+      size=mix(m.size,m.S,way);
+      const a=route(m,Math.max(0,way-.03)),b=route(m,Math.min(1,way+.03));
+      heading=Math.atan2(b[0]-a[0],m.climb?0:(b[1]-a[1])/tilt);
       if(u>=1){move=null;m.done?.();}
-    }else lift=0;
+    }
     if(!visible)return;
-    const distance=Math.hypot(x-x0,y-y0),ease=1-Math.exp(-dt*12);
-    if(game)run=Math.min(1,distance/(dt*375));
-    phase=(phase+distance/Math.max(60,size*.65)*Math.PI*2)%(Math.PI*2);
-    speed=mix(speed,still?0:run,ease);
-    const facing=game?(x-x0)/Math.max(distance,.1):move?Math.sign(move.X-move.x)||1:Math.sign(x-x0)||1;
-    yaw=mix(yaw,run>.15&&!still?facing*1.18:stage==='eat'?-.045:-.182,ease);
-    nap=mix(nap,stage==='sleep'?1:0,1-Math.exp(-dt*5));
-    stroke=mix(stroke,now<petUntil||grab!==null?1:0,ease);
+    const ease=1-Math.exp(-dt*12),unit=size/TALL,face=stage==='eat'?-.045:-.182;
+    const pose=still?gait.stand(face):gait.step(dt,{
+      dx:(x-x0)/unit,dz:run&&lift?0:(y-y0)/(tilt*unit),face,run,heading
+    });
+    const speed=pose.go;
+    nap=mood('nap',stage==='sleep'?1:0,move?16:7,dt);
+    stroke=mood('stroke',now<petUntil||grab!==null?1:0,16,dt);
     swat=Math.sign(swat)*Math.max(0,Math.abs(swat)-dt*2.7);
-    attention=mix(attention,glance?1:0,ease);
+    attention=mood('attention',glance?1:0,17,dt);
     const aimX=glance?.x??tx,aimY=glance?.y??ty;
     eyeX=mix(eyeX,clamp((aimX-x)/size,-1,1),ease*.62);
     eyeY=mix(eyeY,clamp((aimY-y+size*.52)/size,-1,1),ease*.62);
-    point=mix(point,move||!active()||glance?0:targetPoint,ease);
+    point=mood('point',move||!active()||glance?0:targetPoint,13,dt);
     const entry=still?1:clamp((ms-started)/800,0,1);
     const pop=1-Math.cos(entry*Math.PI*3.5)*Math.exp(-5.1*entry);
     const s=size*(.29+.71*pop);
     const f=y-size*lift;
     if(!$('sugarStars').hidden)rect($('sugarStars'),x-s*.5,f-s,s,s);
     const hello=active()&&(index===0||index===7);
+    const soft=(name,to,rate)=>still?to:mood(name,to,rate,dt);
+    const wave=soft('wave',hello&&!move&&age<3700?1:0,11);
+    const bite=soft('bite',stage==='eat'?1:0,14);
+    const paw=soft('swat',swat,30);
     const speak=mouths[lessons[index][0]]?.[Math.floor(audio.currentTime*25)];
     talk=mix(talk,audio.paused?0:Number(speak||0)/9,1-Math.exp(-dt*27));
     const wink=hello&&((age>460&&age<1670)||(age%6500>5140&&age%6500<5670));
-    rect(hit,x-s*.325,f-s*(.94-.22*nap),s*.65,s*(.924-.22*nap));
-    rect(shadow,x-s*.35,y-s*.083,s*.76,s*.15);
+    const hopped=Math.max(0,pose.height)*s/TALL;
+    rect(hit,x-s*.325,f-hopped-s*(.94-.22*nap),s*.65,s*(.924-.22*nap));
+    // The shadow stays on the floor and pulls in while he is off it.
+    const clear=Math.min(1,(pose.air+lift*TALL)*1.7),spread=1-.30*clear;
+    rect(shadow,x+s*(.03-.38*spread),y-s*(.008+.075*spread),s*.76*spread,s*.15*spread);
+    shadow.style.opacity=1-.5*clear;
     if(draw) {
       canvas.hidden=false;poster.hidden=true;
       try {
-        draw({t:still?.73:t,time:ms/1000,brush,x,y:f,size:s,phase,speed,yaw,nap,pet:stroke,swat,attention,yarn:game?.screen,
+        draw({t:still?.73:t,time:ms/1000,brush,x,y:f,size:s,gait:pose,nap,pet:stroke,swat:paw,attention,yarn:game?.screen,
           gazeX:still?0:eyeX*(1-speed)*(.67+.88*attention),gazeY:still?0:eyeY*(1-speed)*(.66+.69*attention),
-          bite:stage==='eat'?.7+.21*Math.sin(t*16):0,
+          bite:bite*(.7+.21*Math.sin(t*16)),
           point:point*(.77+.09*Math.sin(t*5)),wink:still?0:Number(wink),talk,
-          wave:hello&&!move&&age<3700?.85+.1*Math.sin(t*8):0,
-          squish:arc*.28+Math.abs(1-pop),still});
+          wave:wave*(.85+.1*Math.sin(t*8)),
+          squish:Math.abs(1-pop),still});
       }catch{fallback();}
       brush.length=0;
     }else {
       poster.hidden=false;
-      rect(poster,x-s*.413,f-s*(1-.26*nap),s*.985,s*(1-.26*nap));
-      poster.style.transform='scaleX('+(yaw>.4?-1:1)+') rotate('+(still?0:Math.sin(t*5)*stroke*6)+'deg)';
+      rect(poster,x-s*.413,f-hopped-s*(1-.26*nap),s*.985,s*(1-.26*nap));
+      poster.style.transform='scaleX('+(pose.yaw>.4?-1:1)+') rotate('+(still?0:Math.sin(t*5)*stroke*6)+'deg)';
     }
   }
   function adjust(){

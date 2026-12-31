@@ -120,7 +120,7 @@ async function checkBiscuit() {
   const {scene}=await new GLTFLoader().parseAsync(raw.buffer.slice(raw.byteOffset,raw.byteOffset+raw.length),'');
   const coat=scene.getObjectByName('Coat');
   if(!coat?.isSkinnedMesh||!coat.geometry.hasAttribute('color'))throw Error('Missing Biscuit coat skin or vertex colors.');
-  for(const name of ['Root','Hip','Chest','Head','Hat','Jaw','PawL','PawR','FootL','FootR','Tail5']) {
+  for(const name of ['Root','Hip','Loin','Back','Chest','Head','Hat','Jaw','PawL','PawR','FootL','FootR','Tail5']) {
     if(!coat.skeleton.getBoneByName(name))throw Error('Missing Biscuit joint '+name);
   }
   readWebP('biscuit/poster.webp');

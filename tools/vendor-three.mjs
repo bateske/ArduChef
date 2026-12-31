@@ -18,7 +18,7 @@ if(JSON.parse(read(join(three,'package.json'))).version!=='0.186.1'||esbuild.ver
 // The checked-in bundle exposes all of THREE. For a smaller custom build,
 // --trim collects direct member reads and lets esbuild discard unused classes.
 // Computed access or passing the whole namespace requires the full build.
-const renderers=['web/kitten.js','web/glove.js','web/pointer.js','web/tour.js'].filter(existsSync);
+const renderers=['web/kitten.js','web/pose.js','web/glove.js','web/pointer.js','web/tour.js'].filter(existsSync);
 const code=renderers.map(f=>read(f,'utf8')).join('\n');
 const direct=/\bTHREE\.([\w$]+)/g;
 const names=[...new Set(Array.from(code.matchAll(direct),m=>m[1]))].sort();

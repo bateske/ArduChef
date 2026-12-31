@@ -17,7 +17,7 @@ function dataURL(file) {
 }
 
 const {dishes,thumbs,editions}=await kitchen();
-const mascotModules=['wool','yarn','kitten','glove','pointer','tour'].filter(name=>existsSync('web/'+name+'.js'));
+const mascotModules=['wool','yarn','gait','pose','kitten','glove','pointer','tour'].filter(name=>existsSync('web/'+name+'.js'));
 const order=['codec','cart','serial','install','vendor/sqlite-rows','imports','art','catalog','sounds',
   'emulator','ui','setup','devices','vendor/three',...mascotModules,'loading','app'];
 const provided=new Map();

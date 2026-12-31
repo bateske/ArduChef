@@ -152,7 +152,7 @@ export class Yarn {
   bat(){
     this.hits++;
     this.side=this.screen.x>=this.catX?1:-1;
-    this.chaseX=this.chaseY=0;
+    // He coasts to a stop from here. See `watch` in step().
     if(this.still){this.wait=Infinity;return;}
     // Alternate longer chases with short pats. Sometimes a paw just rolls
     // the ball along the floor. Bias the next target toward open space.

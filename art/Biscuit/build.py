@@ -25,8 +25,12 @@ def joint(name, parent, at, end=None):
     return name
 
 joint('Root', None, (0,0,0))
-joint('Hip','Root',(0,.57,-.60),(0,.66,-.04))
-joint('Chest','Hip',(0,.66,-.04),(0,.92,.38))
+# Three joints between the hips and the chest let the back arch, stretch and
+# curve sideways. Cats bend most just ahead of the hips.
+joint('Hip','Root',(0,.57,-.60),(0,.599,-.42))
+joint('Loin','Hip',(0,.599,-.42),(0,.6295,-.23))
+joint('Back','Loin',(0,.6295,-.23),(0,.66,-.04))
+joint('Chest','Back',(0,.66,-.04),(0,.92,.38))
 joint('Head','Chest',(0,1.06,.40),(0,2.2,.47))
 joint('Hat','Head',(0,2.29,.39),(-.16,3.1,.35))
 joint('Jaw','Head',(0,1.54,1.26))
@@ -58,6 +62,15 @@ def mix(a,b,f):
 def weights(a,b,f):
     f = max(0,min(1,f))
     return {a:1-f,b:f} if a!=b else {a:1}
+
+# The jacket and the furry hindquarters share one spread of weights along the
+# spine, so they stay together however far the back bends.
+def spine(x,y,z):
+    stops = [(-.66,'Hip'),(-.36,'Loin'),(-.13,'Back'),(.12,'Chest')]
+    for (a,low),(b,high) in zip(stops,stops[1:]):
+        if z<b:
+            return weights(low,high,(z-a)/(b-a))
+    return {'Chest':1}
 
 bags = defaultdict(lambda:[[],[],[],[]])
 def surface(mat,bone,color,fn,N,M):
@@ -189,8 +202,8 @@ ball('Linen','Hat','fff9ea',hat(0,.55,0),(.481,.351,.49),28,18,turn=.205)
 ball('Linen','Hat','fff0d9',hat(0,.108,0),(.692,.181,.67),44,16,turn=.205,
     form=lambda x,y,z:(x*(1+y*y*.61),y,z*(1+y*y*.61)))
 # Soft jacket, rounded hindquarters, and paws
-ball('Linen',lambda x,y,z:weights('Hip','Chest',(z+.62)*1.45),'fff2da',(0,.62,-.17),(.565,.521,.885),28,22)
-ball('Coat','Hip',cream,(0,.574,-.699),(.565,.508,.571),22,16)
+ball('Linen',spine,'fff2da',(0,.62,-.17),(.565,.521,.885),28,22)
+ball('Coat',spine,cream,(0,.574,-.699),(.565,.508,.571),22,16)
 for s,k in [(-1,'L'),(1,'R')]:
     for front,A,B,C in [(True,'Shoulder','Elbow','Paw'),(False,'Thigh','Hock','Foot')]:
         x=s*(.346 if front else .405)

@@ -1,6 +1,7 @@
 import {THREE,GLTFLoader} from './vendor/three.js';
 import {asset,breathe} from './ui.js';
 import {makeWool} from './wool.js';
+import {animator} from './pose.js';
 
 // Root normals carry broad light smoothly across neighboring fibres. Long,
 // combed guard hairs catch a second, warmer light coming through from behind.
@@ -140,7 +141,7 @@ function comb(root,normal,region,seed,random,out,i){
     down=-.6;
   }else if(region.startsWith('Tail')){
     mask=.72;down=.04;
-  }else if(region==='Hip'||region.startsWith('Thigh'))mask=.57;
+  }else if(/^(Hip|Loin|Back|Thigh)/.test(region))mask=.57;
   else if(/^(Paw|Foot)/.test(region))mask=.152;
   // Longest guard hairs reach .69 units, ten times the old .069 maximum.
   const lock=sin(x*15+y*5)*cos(y*14+z*11);
@@ -339,76 +340,6 @@ async function grow(coat,count,material) {
     const amount=Math.min(budget,Math.max(16384,Math.round(size*179)));
     geom.setDrawRange(0,amount*18);
     material.uniforms.loft.value=Math.min(2.1,Math.sqrt(count/amount));
-  };
-}
-
-// Adapt the artist's local bone axes to rotations in neutral character space.
-function animator(model) {
-  model.updateMatrixWorld(true);
-  const bones={},e=new THREE.Euler(),q=new THREE.Quaternion();
-  model.traverse(b=>{
-    if(!b.isBone)return;
-    const basis=b.getWorldQuaternion(new THREE.Quaternion());
-    bones[b.name]={b,basis,origin:b.position.clone(),parent:b.parent.getWorldQuaternion(new THREE.Quaternion()).invert(),pre:b.quaternion.clone().multiply(basis.clone().invert())};
-  });
-  function shift(name,x,y,z){
-    const {b,origin,parent}=bones[name];
-    b.position.set(x,y,z).applyQuaternion(parent).add(origin);
-  }
-  function pose(name,x=0,y=0,z=0,size=1) {
-    const {b,basis,pre}=bones[name];
-    b.quaternion.copy(pre).multiply(q.setFromEuler(e.set(x,y,z,'YXZ'))).multiply(basis);
-    b.scale.setScalar(size);
-    return q;
-  }
-  const arm=new THREE.Quaternion(),middle=new THREE.Quaternion();
-  return ({t,phase=0,speed=0,yaw=0,gazeX=0,gazeY=0,pet=0,nap=0,bite=0,
-      wave=0,point=0,wink=0,talk=0,hop=0,squish=0,swat=0,still=false,attention=0})=>{
-    const {sin,cos,max,abs}=Math;
-    const breath=sin(t*3.1), beat=sin(phase*2), step=cos(phase), jog=speed;
-    const bob=abs(step)*jog*.104+breath*.022+hop;
-    const tilt=.068+.04*sin(t*1.7)+.11*wave+pet*(.084*sin(t*7)-.24*gazeX)-.28*nap+.185*attention;
-    const blink=still?false:((t+1.3)%4.8<.138||(t+1.57)%9.6<.095);
-    const nod=.48*bite+(.105+cos(t*14)*.055)*pet+.10*nap+.11*talk;
-    model.rotation.y=yaw;
-    model.position.y=bob+.029-.096*nap-.083*bite;
-    model.scale.set(1+.07*squish,1-.115*squish-.10*nap,1);
-    pose('Hip',-.056*jog*beat,0,-.07*jog*step);
-    pose('Chest',.102*jog*beat+.09*bite,.08*sin(phase)*jog,.125*step*jog);
-    pose('Head',gazeY*.21+nod-.077*jog*beat,gazeX*.38+.18*point+.22*nap-yaw*jog*.225,tilt-.056*step*jog);
-    shift('Head',.056*nap,-.45*nap-.20*bite+attention*(.036+.18*nap),.32*nap+.056*bite);
-    pose('Hat',-.055*breath+.105*jog*sin(phase*2-1),.04*sin(t*2),-.096+.095*pet*cos(t*7)-.11*hop);
-    pose('Jaw',0,0,0,.44+.55*max(pet,bite,wave,talk)+.55*talk-.43*nap);
-    for(let s of [-1,1]) {
-      const k=s===-1?'L':'R';
-      const twitch=max(0,cos(t*1.47+s))**44*sin(26*t)*.25;
-      pose('Ear'+k,-.11*pet+.12*jog*beat,.08*s*sin(t*2.75),s*(twitch-.26*pet-.24*nap+.075*jog*step+.24*attention));
-      const shut=blink||pet>.44||(nap>.5||s===1&&wink>.48)&&attention<.32;
-      pose('Eye'+k,0,0,0,shut?.001:1);
-      pose('Lid'+k,0,0,0,shut?1:.001);
-      // Diagonal contacts. The hocks load before the shoulders catch up.
-      const leg=sin(phase)*s, reach=jog*max(0,s*step), hock=jog*max(0,-s*cos(phase+.40));
-      const bat=max(0,s*swat);
-      const raise=s===1?wave:0, indicate=point*s>0?abs(point):0;
-      arm.copy(pose('Shoulder'+k,.91*jog*leg-.905*nap-.56*raise-.44*indicate-.37*bite-.22*bat,0,s*(1.16*raise+1.06*indicate-.07*jog+.31*nap+.46*bat)));
-      arm.multiply(pose('Elbow'+k,-.9*reach+.38*nap-.65*raise-.49*indicate,0,s*(.35*raise+.2*indicate)));
-      pose('Paw'+k,.42*reach-.22*raise-.13*indicate+.53*nap-.35*bat,raise*.45*sin(t*9),raise*.32*sin(t*9)-s*.42*bat);
-      // Turn the waving paw out so the pink toe beans face the cook.
-      if(raise>0){
-        const {b,basis,pre}=bones['Paw'+k];
-        middle.setFromEuler(e.set(-1.68,.23*sin(t*9),-.64+.47*sin(t*9)));
-        b.quaternion.slerp(pre.clone().multiply(arm.invert()).multiply(middle).multiply(basis),Math.min(1,raise*1.3));
-      }
-      shift('Elbow'+k,s*(.22*(raise+indicate)+.29*bat),-.27*nap+.10*bat,.16*nap+.23*raise+.1*indicate+.24*bat);
-      pose('Thigh'+k,-.79*jog*s*sin(phase+.4)-.65*nap-.28*bite,0,s*nap*.55);
-      pose('Hock'+k,1.01*hock+1.29*nap+.56*bite);
-      pose('Foot'+k,-.88*hock-.68*nap);
-    }
-    for(let i=0;i<6;i++) {
-      const lag=t*(pet?5:2.95)-i*.52;
-      pose('Tail'+i,.11*sin(lag)-.13*jog,.18*cos(lag)+.09*jog*sin(phase-i*.56),
-           .098*sin(lag)+.048*pet-.14*jog-.137*nap);
-    }
   };
 }
 
