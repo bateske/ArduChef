@@ -32,7 +32,7 @@ export function initSounds() {
     button.setAttribute('aria-pressed',String(Boolean(Context&&enabled)));
   }
   function preload() {
-    loading??=fetch(sprite).then(r=>r.ok?r.arrayBuffer():null).catch(()=>null);
+    loading??=fetch(globalThis.chefFiles?.[sprite]||sprite).then(r=>r.ok?r.arrayBuffer():null).catch(()=>null);
     return loading;
   }
   function hush() {
@@ -127,8 +127,17 @@ export function initSounds() {
       decoded=loading=null;
     }
   }
+  // Decode ahead of the first tap. An offline context needs no permission,
+  // and its buffers play in any other context.
+  async function warm() {
+    if(!Context||!globalThis.OfflineAudioContext)return;
+    const decoder=new OfflineAudioContext(1,1,48000),path='biscuit/purr.mp3';
+    const purrFile=fetch(globalThis.chefFiles?.[path]||path).then(r=>r.arrayBuffer());
+    decoded??=preload().then(b=>b&&decoder.decodeAudioData(b));
+    await decoded;
+    purrBuffer??=await decoder.decodeAudioData(await purrFile);
+  }
   update();
-  if(Context&&enabled&&!navigator.connection?.saveData)preload();
   button?.addEventListener('click',()=>{
     enabled=!enabled;
     try {localStorage.setItem(preference,enabled?'on':'off');} catch {}
@@ -147,5 +156,5 @@ export function initSounds() {
     if(event.isTrusted&&event.target.matches('select, input[type="range"]'))play(soundFor(event.target));
   },true);
   // The timer may ring while the cook has another tab in front.
-  return Object.assign(name=>play(name,true),{purr});
+  return Object.assign(name=>play(name,true),{purr,warm});
 }

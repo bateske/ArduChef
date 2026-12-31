@@ -6,8 +6,9 @@ import {pathToFileURL} from 'node:url';
 import assert from 'node:assert/strict';
 
 const {chromium}=createRequire(import.meta.url)('playwright');
-const target=process.argv[2]?new URL(process.argv[2]):pathToFileURL(resolve('build/ArduChef.html'));
-if(process.argv[2])assert.ok(['127.0.0.1','localhost'].includes(target.hostname));
+const address=process.argv.slice(2).find(arg=>arg.startsWith('http'));
+const target=address?new URL(address):pathToFileURL(resolve('build/ArduChef.html'));
+if(address)assert.ok(['127.0.0.1','localhost'].includes(target.hostname));
 const browser=await chromium.launch({headless:true,executablePath:process.env.CHROMIUM});
 const memoryKey='ArduChef.tour.v1';
 const targets={pick:'shuffle',find:'search',save:'add',cook:'timer',pocket:'device',pet:null};
@@ -534,13 +535,7 @@ async function phone(width,height,label,webgl) {
   await page.close();
 }
 
-try {
-  await unhurried();
-  console.log('The greeting waited its turn and Biscuit ran in.');
-  await phone(932,430,'wide-phone',false);
-  await phone(780,360,'landscape',false);
-  assert.deepEqual(errors,[]);
-  console.log('Checked the landscape tour, highlights and touch controls.');
+async function desktop() {
   const page=await visit();
   await fullTour(page);
   console.log('First visit, voice clips, back, next, farewell and saved completion passed.');
@@ -565,8 +560,24 @@ try {
   await replayFromTray(page);
   console.log('Glove, jam, snapping, native context menus and reduced motion passed.');
   await page.close();
+}
+async function landscape() {
+  await unhurried();
+  console.log('The greeting waited its turn and Biscuit ran in.');
+  await phone(932,430,'wide-phone',false);
+  await phone(780,360,'landscape',false);
+  console.log('Checked the landscape tour, highlights and touch controls.');
+}
+async function portrait() {
   await phone(320,568,'compact',true);
   await phone(390,844,'phone',false);
-  assert.deepEqual(errors,[]);
   console.log('Replay, skip, touch input, narrow layout and WebGL fallback passed.');
+}
+
+// Name one part to run it alone, or to run the parts side by side.
+const parts={desktop,landscape,portrait};
+const chosen=process.argv.slice(2).filter(arg=>Object.hasOwn(parts,arg));
+try {
+  for(const name of chosen.length?chosen:Object.keys(parts))await parts[name]();
+  assert.deepEqual(errors,[]);
 } finally {await browser.close();}

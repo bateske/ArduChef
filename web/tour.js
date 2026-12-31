@@ -103,7 +103,7 @@ export function initTour(play,discover) {
   let stroke=0,petUntil=0,wakes=0,zoom=0,nap=0,grab=null,hunger=0,game=null;
   let speed=0,swat=0,lift=0,targetPoint=0,armedFrom='away';
   let found=0,nextPeek=0,peekSide=0;
-  let greeting=0,visiting=false,ready=false;
+  let greeting=0,visiting=false,ready=false,coat;
   const W=()=>host.clientWidth,H=()=>host.clientHeight;
   // offsetTop follows the footer and safe area, ignoring the sliding transform.
   const bottom=()=>toys.offsetTop-10;
@@ -177,10 +177,10 @@ export function initTour(play,discover) {
   }
   canvas.addEventListener('webglcontextlost',fallback);
   function load(){
-    if(loaded)return;
+    if(loaded)return coat;
     loaded=true;
     poster.src=asset('biscuit/poster.webp');
-    createKitten(canvas).then(render=>{
+    return coat=createKitten(canvas).then(render=>{
       draw=render;host.dataset.renderer='webgl';
       if(!visible){
         // Compile his shaders on one unseen frame, so his first steps on
@@ -747,8 +747,9 @@ export function initTour(play,discover) {
     else request();
   });
   state('away');
-  initPointer(look,play);
-  if(!read(key)){
+  const glove=initPointer(look,play);
+  function greet(){
+    if(read(key)||active())return;
     // Let the page settle and the cook look around before Biscuit drops in.
     // The beat only counts while the page is on screen, and he never cuts in
     // on a click, a scroll, some typing, an open window or a treat.
@@ -758,7 +759,6 @@ export function initTour(play,discover) {
     for(const type of signs)document.addEventListener(type,busy,{passive:true,capture:true});
     const wait=()=>{
       if(!document.hidden)waited+=150;
-      if(waited>=900){load();lips();}
       if(waited>=3600&&(ready||waited>=8000)&&!document.hidden&&stage==='away'&&
           performance.now()-touched>1300&&!document.querySelector('dialog[open]')&&
           !document.activeElement?.matches('input,textarea,select')){
@@ -768,4 +768,9 @@ export function initTour(play,discover) {
     };
     greeting=setTimeout(wait,150);
   }
+  async function warm(){
+    glove();lips();
+    await load();
+  }
+  return {warm,greet};
 }

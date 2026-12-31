@@ -33,6 +33,12 @@ export function decorate(root=document){
   for(const node of root.querySelectorAll('[data-icon]'))node.insertAdjacentHTML('afterbegin',icon(node.dataset.icon));
 }
 export function asset(path){return globalThis.chefFiles?.[path]||path;}
+// Give the page a turn. Unlike a timer this is not slowed in a hidden tab.
+export const breathe=()=>new Promise(ok=>{
+  const {port1,port2}=new MessageChannel();
+  port1.onmessage=()=>{port1.close();ok();};
+  port2.postMessage(0);
+});
 export const ui={busy:false};
 let noticeTimer;
 export function tell(s,bad=false){

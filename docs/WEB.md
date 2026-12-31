@@ -36,6 +36,12 @@ Choose **Finish** to end either game. On a phone, the game’s icon turns into a
 
 With a mouse, hold the glove over his ears and rub gently. Right-click nearby to snap your fingers. He’ll look over, but you’ll need a treat to bring him closer. Shift and right-click open the usual menu.
 
+## The loading screen
+
+A [loading screen](../web/loading.js) covers the page until the first recipe, its pictures, the sounds and Biscuit are ready. It also decodes the sounds and draws Biscuit’s first frame so he can run in smoothly. Once the page opens, the other pictures and the emulator arrive in the background. The browser keeps the files, about 25 MB, for the next visit. A recipe opened before its picture has arrived loads that picture straight away. Browsers with data saving turned on skip the background pictures. The five installers and the recipe credits still download on request.
+
+`web/pantry.json` lists each file with its size and a hash of its contents. After changing any of that media, run `node tools/kitchen.mjs` to refresh the list. Returning visitors then fetch only the changed files. The [loading checks](../tests/loading-browser.mjs) cover saved copies, updates and failed downloads.
+
 ## Take it offline
 
 With Node.js 22 or later, run `node tools/offline.mjs`. Open `build/ArduChef.html` directly or copy it to another computer. It includes Biscuit and his voice, the pictures, both fonts, kitchen sounds, emulator, recipes, five installers and credits. The file contains no personal cookbook data. A browser that limits device access for local files may still need the local server for USB.

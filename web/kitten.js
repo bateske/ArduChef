@@ -1,5 +1,5 @@
 import {THREE,GLTFLoader} from './vendor/three.js';
-import {asset} from './ui.js';
+import {asset,breathe} from './ui.js';
 import {makeWool} from './wool.js';
 
 // Root normals carry broad light smoothly across neighboring fibres. Long,
@@ -247,7 +247,7 @@ function makeBrush(coat,roots,count,material){
 
 // Stratified area sampling keeps the large cheeks as fluffy as the tiny feet.
 // Blend the three corners' bone influences so hairs never detach at a joint.
-function grow(coat,count,material) {
+async function grow(coat,count,material) {
   const {attributes:a,index}=coat.geometry, n=index.count;
   let seed=911,total=0;
   const random=()=>((seed=Math.imul(1664525,seed)+1013904223>>>0)/4294967296);
@@ -270,7 +270,10 @@ function grow(coat,count,material) {
     out[name]=new THREE.InterleavedBufferAttribute(records,4,i*4);
   });
   const indices=[],weights=[],top=[];
+  let turn=performance.now();
   for(let i=0;i<count;i++) {
+    // Comb in short sittings, so the page can keep moving.
+    if(!(i&255)&&performance.now()-turn>7){await breathe();turn=performance.now();}
     for(let j=0;j<4;j++){
       const t=[0,43,91,127][j];
       const k=i*24+j*6;
@@ -432,13 +435,15 @@ export async function createKitten(canvas) {
     obj.material.dispose();
     obj.material=surface(types[obj.name]);
   });
-  const groom=grow(coat,matchMedia('(pointer:coarse)').matches?24576:65536,surface('HAIR'));
+  const groom=await grow(coat,matchMedia('(pointer:coarse)').matches?24576:65536,surface('HAIR'));
   const animate=animator(model);
   // Use a separate root so the ball's virtual floor never tilts Biscuit.
   const axis=new THREE.Vector3();
-  let wool,spinner;
+  const wool=new THREE.Group(),spinner=makeWool();
+  wool.add(spinner);wool.visible=false;scene.add(wool);
   let w,h,previous=0,slow=0;
   renderer.setClearColor(0,0);
+  await renderer.compileAsync(scene,camera);
   return frame=>{
     const width=canvas.clientWidth,height=canvas.clientHeight;
     if(width!==w||height!==h){
@@ -459,10 +464,6 @@ export async function createKitten(canvas) {
     anchor.scale.setScalar(size/3.37);
     animate(frame);
     if(frame.yarn){
-      if(!wool){
-        wool=new THREE.Group();spinner=makeWool();
-        wool.add(spinner);scene.add(wool);
-      }
       const p=frame.yarn;
       wool.visible=true;
       wool.position.set(p.x,h-p.y,p.ground<y-size*.18&&!p.held?-size:size);
@@ -470,7 +471,7 @@ export async function createKitten(canvas) {
       const turn=Math.hypot(p.dz,p.dx);
       if(turn)spinner.rotateOnWorldAxis(axis.set(p.dz,.6*p.dx,-.8*p.dx).normalize(),turn);
       wool.scale.set(p.r*(1+p.squash*.58),p.r*(1-p.squash),p.r);
-    }else if(wool)wool.visible=false;
+    }else wool.visible=false;
     renderer.render(scene,camera);
   };
 }

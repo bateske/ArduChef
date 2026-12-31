@@ -224,5 +224,6 @@ export function initPointer(look,play){
     if(renderer&&document.querySelector('dialog[open]'))front();
   });
   for(const dialog of document.querySelectorAll('dialog'))dialogs.observe(dialog,{attributes:true,attributeFilter:['open']});
-  if(allowed())(window.requestIdleCallback||window.setTimeout)(setup);
+  // The loading screen draws the first glove, ready for the first movement.
+  return setup;
 }

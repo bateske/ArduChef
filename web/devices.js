@@ -244,4 +244,5 @@ export function initDevices({cartTools,recipe,recipes,saveRead}){
   }
   on('transfer',transfers);
   on('send',async()=>{await open();transfers();});
+  return {warm:emu.prepare};
 }

@@ -11,7 +11,8 @@ const SAVE_KEY='ArduChef.emulator.512KiB.v1';
 async function asset(name) {
   const embedded=globalThis.arduChefEmulation?.[name];
   if(embedded)return Uint8Array.from(atob(embedded),c=>c.charCodeAt(0));
-  const response=await fetch('vendor/emulator/'+name);
+  const path='vendor/emulator/'+name;
+  const response=await fetch(globalThis.chefFiles?.[path]||path);
   if(!response.ok)throw Error('The Arduboy preview could not load. Try again when online.');
   return new Uint8Array(await response.arrayBuffer());
 }
@@ -319,7 +320,7 @@ export function createEmulator({storage,load=asset,onError=()=>{},muted=true,fxC
     slots:SLOTS,
     get count(){return count;},
     get persistent(){return !!storage;},
-    mount,unmount,key,pause,locate,openCard,
+    prepare:loadCore,mount,unmount,key,pause,locate,openCard,
     mute(value){muted=!!value;sound.enable(!!canvas&&!paused&&!muted);},
     async reset(){if(core){start();lastTime=0;}},
     close:unmount,

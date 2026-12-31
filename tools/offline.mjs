@@ -19,7 +19,7 @@ function dataURL(file) {
 const {dishes,thumbs,editions}=await kitchen();
 const mascotModules=['wool','yarn','kitten','glove','pointer','tour'].filter(name=>existsSync('web/'+name+'.js'));
 const order=['codec','cart','serial','install','vendor/sqlite-rows','imports','art','catalog','sounds',
-  'emulator','ui','setup','devices','vendor/three',...mascotModules,'app'];
+  'emulator','ui','setup','devices','vendor/three',...mascotModules,'loading','app'];
 const provided=new Map();
 let js='"use strict";\nconst modules = Object.create(null);\n';
 for(const name of order) {
@@ -68,6 +68,9 @@ for(const file of ['style.css','tour.css']) {
   if(!template.includes(tag))throw Error('Check '+file+' tag in web/index.html.');
   template=template.replace(tag,()=>inlineStyle(file));
 }
+// The whole site is in this file. There is nothing left to preload.
+template=template.replace(/<link rel="modulepreload"[^>]*>\n/g,'')
+  .replace('<script type="module" async src="loading.js"></script>\n','');
 const appTag='<script type="module" src="app.js"></script>';
 if(!template.includes(appTag))throw Error('Check app.js tag in web/index.html.');
 const html=template

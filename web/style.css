@@ -344,6 +344,30 @@ meter{width:100%;accent-color:#85a75c}
   #book h1{font-size:23px}
   #picker .circle{width:36px;height:36px}
 }
+/* The loading screen. The hat only uses transforms, so it keeps turning
+   smoothly while Biscuit's fur and the emulator are being prepared. */
+html:has(#loading:not(.open)){overflow:hidden}
+#loading{position:fixed;inset:0;z-index:2000;display:grid;place-content:center;justify-items:center;gap:24px;
+  background:radial-gradient(ellipse at 50% 45%,#fffdf6,#fff3e0 60%,#ffe8cd);transition:opacity .5s ease-out .08s}
+#loading:before{content:"";position:absolute;inset:0 0 auto;height:10px;background:var(--gingham);border-bottom:1px solid #f4d9bd}
+.oven{position:relative;width:clamp(170px,34vmin,250px);aspect-ratio:1;transition:transform .55s cubic-bezier(.5,-.5,.6,1)}
+.oven>svg{display:block;width:100%;height:100%;overflow:visible;filter:drop-shadow(0 5px 7px #a4572433)}
+.oven circle{fill:none;stroke-linecap:round}
+#beanDish{stroke:#fbdfbe;stroke-width:29}
+/* Starts as one small bean, before the script takes over. */
+.oven g circle{stroke-dasharray:2 200}
+#beanEdge{stroke:#b5150b;stroke-width:23}
+#beanBody{stroke:url(#jelly);stroke-width:19.6}
+#beanShine{stroke:#fff;stroke-width:4.4;opacity:.68}
+.toque{position:absolute;inset:29%;animation:toque 1.7s cubic-bezier(.45,-.22,.35,1.18) infinite;will-change:transform}
+.toque svg{display:block;width:100%;height:100%;overflow:visible}
+@keyframes toque{to{transform:rotate(1turn)}}
+#loading.open{opacity:0;pointer-events:none}
+#loading.open .oven{transform:scale(1.22)}
+#loadingHelp{display:none;max-width:min(380px,86vw);text-align:center;color:var(--sub)}
+html.stuck #loadingHelp{display:block}
+html.stuck .toque{animation-play-state:paused}
+#loadingHelp button{display:flex;margin:14px auto 0}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important}}
 
 /* Recipe file cards and their matching entries in Help. */

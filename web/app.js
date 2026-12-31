@@ -6,6 +6,7 @@ import {featured} from './catalog.js';
 import {initTour} from './tour.js';
 import {initSounds} from './sounds.js';
 import {initDevices} from './devices.js';
+import {fetchFirst,fetchSoon,openKitchen,stockUp} from './loading.js';
 import {$,ui,icon,decorate,asset,tell,safe,on,modal,action,status,progress,download} from './ui.js';
 
 decorate();
@@ -13,7 +14,8 @@ const play=initSounds();
 let rows=[],selected=-1,dirty=false,cursor=0,image=null,live=false,backedUp=false;
 let sessionOnly=false,restoring=true,current,rank=-1;
 const pageSize=12;
-const dishURL=(i,folder='dishes')=>asset(folder+'/'+String(i+1).padStart(3,'0')+'.webp');
+const dishPath=(i,folder='dishes')=>folder+'/'+String(i+1).padStart(3,'0')+'.webp';
+const dishURL=(i,folder)=>asset(dishPath(i,folder));
 const same=(r,k)=>r.title===k.title && r.source===k.source &&
   r.ingredients.join('\n')===k.ingredients.join('\n') && r.steps.join('\n')===k.steps.join('\n');
 const match=(r,q)=>!q||[r.title,...r.ingredients].some(v=>v.toLowerCase().includes(q));
@@ -70,6 +72,7 @@ function pick(i,{remember=true,stay=false}={}){
     return card(featured[j],j,()=>pick(j),true);
   }));
   displayRecipe(stay);
+  fetchSoon([1,-1].map(n=>dishPath((i+n+featured.length)%featured.length)));
 }
 function showMine(i){
   selected=i;current=rows[i];rank=rankOf(current);displayRecipe();
@@ -551,7 +554,7 @@ function timerPanel(){
 setInterval(clock,500);
 on('timer',timerPanel);
 
-initDevices({
+const devices=initDevices({
   cartTools,
   recipe:()=>$('book').hidden?current:null,
   recipes:()=>rows,
@@ -584,7 +587,17 @@ async function restore() {
   pick(initial);
 }
 document.body.inert=true;
-restore().finally(()=>{
-  restoring=false;document.body.inert=false;
-  initTour(play,()=>{if($('recipe').hidden||selected>=0)pick(initial);});
-});
+const tour=initTour(play,()=>{if($('recipe').hidden||selected>=0)pick(initial);});
+fetchFirst([dishPath(initial),...[1,2,3,4].map(n=>dishPath((initial+n)%featured.length,'thumbs'))])
+  .then(restore).finally(async()=>{
+    restoring=false;
+    await openKitchen([
+      ()=>Promise.all(['620 20px Fredoka','650 17px Nunito'].map(font=>document.fonts.load(font))),
+      ()=>Promise.all([...document.images].filter(img=>img.src).map(img=>{img.loading='eager';return img.decode().catch(()=>{});})),
+      play.warm,tour.warm
+    ]);
+    document.body.inert=false;
+    tour.greet();
+    await stockUp();
+    devices.warm().catch(()=>{});
+  });
