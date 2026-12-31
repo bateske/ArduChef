@@ -5,6 +5,12 @@ import {makeGlove} from './glove.js';
 // painted tick is part of the same glove target as the rest of its label.
 const editable='input:not([type="checkbox"],[type="radio"]),textarea,select,[contenteditable]:not([contenteditable="false"]),[role="textbox"]';
 const hot='button,a[href],summary,label,input[type="checkbox"],input[type="radio"],[role="button"],[role="tab"],[data-key]';
+// Icing is for things that answer a press. The caption of a text box only
+// moves the caret, so it stays as quiet as the box itself.
+const works=node=>{
+  const el=node.closest(hot);
+  return !!el&&!el.matches(':disabled,[aria-disabled="true"]')&&!el.control?.matches(editable);
+};
 const clamp=(value,min,max)=>Math.min(max,Math.max(min,value));
 const random=(min,max)=>min+Math.random()*(max-min);
 
@@ -164,7 +170,7 @@ export function initPointer(look,play){
     if(loading()||!e.isPrimary||e.button!==0)return;
     if(show){down=true;lastDown=performance.now();request();}
     if(reduced.matches||contrast.matches||e.target.closest(editable)||e.target.isContentEditable||
-       document.body.classList.contains('feeding'))return;
+       document.body.classList.contains('feeding')||!works(e.target))return;
     if(e.pointerType==='touch')finger={x:e.clientX,y:e.clientY,id:e.pointerId};
     else splash(layer,e.target,e.clientX,e.clientY);
   },true);

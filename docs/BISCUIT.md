@@ -51,7 +51,7 @@ The [purr](../web/biscuit/purr.mp3) is a local audio loop. Repeated strokes keep
 
 The [glove rig](GLOVE.md) has articulated fingers. The thumb meets the middle finger for the snap, then rubs against the index finger. It stays visible over the ticks in the recipe. Text fields keep the native text cursor.
 
-The [glove](../web/glove.js) is a separate Three.js mesh. The fingertip tracks the real pointer and the cuff swings behind it. [Pointer handling](../web/pointer.js) uses a small transparent canvas above the page. Its movement follows the approach in [Digital Candle](https://digitalcandle.ai/). One to three little drops take their color from the button, label or illustration under a tap. Only the wrist and fingers react to a press. The native button still receives the event.
+The [glove](../web/glove.js) is a separate Three.js mesh. The fingertip tracks the real pointer and the cuff swings behind it. [Pointer handling](../web/pointer.js) uses a small transparent canvas above the page. Its movement follows the approach in [Digital Candle](https://digitalcandle.ai/). Pressing a button, link or tick box sends up one to three little drops of white icing with a red outline. A press anywhere else only taps the finger. The native button still receives the event.
 
 A right click makes Biscuit glance at the snap. His feet stay put and a sleepy glance never counts as waking him. The click keeps its usual menu on links, text fields and selected text. Shift with right click also leaves the menu available. Touch, reduced motion, forced colors or a missing WebGL context keep the system pointer.
 

@@ -363,6 +363,38 @@ async function rightClick(page,selector,expectSnap) {
   if(!expectSnap)assert.equal(await page.locator('#gloveLayer[data-snap=true], #biscuit[data-looking=true]').count(),0);
 }
 
+// Count drops as they are added, since each one lasts under half a second.
+async function icing(page,action) {
+  await page.evaluate(()=>{
+    window.icingCount=0;
+    window.icingWatch=new MutationObserver(list=>{
+      for(const {addedNodes} of list)for(const node of addedNodes)if(node.matches?.('.icingDrop'))window.icingCount++;
+    });
+    window.icingWatch.observe(document.querySelector('#gloveLayer'),{childList:true});
+  });
+  await action();
+  return page.evaluate(()=>new Promise(done=>requestAnimationFrame(()=>requestAnimationFrame(()=>{
+    window.icingWatch.disconnect();done(window.icingCount);
+  }))));
+}
+
+// Text, pictures and switched-off buttons don't squirt.
+async function plain(page) {
+  await click(page,'discover');
+  // locator.click also checks that nothing, such as Biscuit's tray, is in the way.
+  for(const spot of ['#name','#hero','#more h2'])
+    assert.equal(await icing(page,()=>page.locator(spot).click({position:{x:40,y:12}})),0,'Icing on '+spot);
+  const box=await page.locator('#shuffle').boundingBox();
+  const press=()=>page.mouse.click(box.x+box.width/2,box.y+box.height/2);
+  await page.locator('#shuffle').evaluate(el=>el.disabled=true);
+  assert.equal(await icing(page,press),0,'Icing on a disabled button');
+  await page.locator('#shuffle').evaluate(el=>el.disabled=false);
+  for(const spot of ['#items','.line'])
+    assert.ok(await icing(page,()=>page.locator(spot).first().click())>=1,'No icing on '+spot);
+  await page.locator('.line').first().click();
+  await click(page,'library');
+}
+
 async function glove(page) {
   await page.locator('#name').hover();
   await cursor(page,true);
@@ -378,6 +410,7 @@ async function glove(page) {
   await page.waitForSelector(drops,{state:'attached'});
   const count=await page.locator(drops).count();
   assert.ok(count>=1&&count<=3,'Expected 1–3 icing drops per click, saw '+count);
+  await plain(page);
   await page.locator('#filter').hover();
   await cursor(page,false);
   await rightClick(page,'#filter',false);
