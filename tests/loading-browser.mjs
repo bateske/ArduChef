@@ -35,6 +35,12 @@ async function open({reducedMotion}={}) {
       requestAnimationFrame(watch);
     }
     watch();
+    // The glove is still being made. It must never join the native pointer.
+    window.gloveEarly=0;
+    document.addEventListener('pointermove',()=>requestAnimationFrame(()=>{
+      const hand=document.getElementById('gloveCanvas');
+      if(document.getElementById('loading')&&hand&&!hand.hidden)window.gloveEarly++;
+    }),true);
   });
   return page;
 }
@@ -48,7 +54,12 @@ async function visits() {
   await page.goto(target.href);
   assert.ok(await page.isVisible('#loading .toque'),'No chef hat');
   assert.ok(await page.evaluate(()=>document.body.inert),'Page was usable while loading');
-  await opened(page);
+  let nudge=0;
+  while(await page.locator('#loading').count())await page.mouse.move(500+(nudge+=3)%200,400);
+  assert.ok(nudge>30,'The pointer barely moved while loading');
+  assert.equal(await page.evaluate(()=>window.gloveEarly),0,'The glove came out during loading');
+  await page.mouse.move(640,420,{steps:3});
+  await page.waitForSelector('body.gloved #gloveCanvas');
   const bar=await page.evaluate(()=>window.bar);
   assert.ok(bar.every((n,i)=>!i||n>=bar[i-1]),'The bar ran backwards');
   assert.ok(new Set(bar).size>8,'The bar jumped');

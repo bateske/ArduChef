@@ -117,7 +117,10 @@ export function initPointer(look,play){
     }
     if(ms-lastMove<680||snap>=0||pet>.01||Math.abs(aim-angle)>.005||Math.abs(Number(holding)-carry)>.005)request();
   }
+  // Leave the native pointer alone until the loading screen has gone.
+  const loading=()=>!!document.getElementById('loading');
   function track(e){
+    if(loading())return;
     const node=e.target;
     if(e.pointerType==='touch'||!allowed()||node.closest?.(editable)||node.isContentEditable||
        !node.closest||(!layer.showPopover&&document.querySelector('dialog[open]'))){
@@ -158,7 +161,7 @@ export function initPointer(look,play){
   document.addEventListener('pointerover',track,{capture:true,passive:true});
   document.addEventListener('pointerdown',e=>{
     track(e);
-    if(!e.isPrimary||e.button!==0)return;
+    if(loading()||!e.isPrimary||e.button!==0)return;
     if(show){down=true;lastDown=performance.now();request();}
     if(reduced.matches||contrast.matches||e.target.closest(editable)||e.target.isContentEditable||
        document.body.classList.contains('feeding'))return;
