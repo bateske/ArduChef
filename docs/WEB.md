@@ -20,7 +20,7 @@ Open **My cookbook**. Each file button has a short guide the first time you use 
 
 ## Meet Biscuit
 
-Biscuit offers a tour the first time you open the cookbook. Tap his speech bubble to hear a line again. Use the speaker on the card for his voice or the speaker at the top of the page for all kitchen sounds. If the first greeting is silent, tap the bubble to let the browser play it. To repeat the tour later, open **Help & recipe credits** at the bottom of the page and choose **Take a tour with Biscuit**.
+The first time you open the cookbook, Biscuit gives you a moment to look around, then runs in to offer a tour. Tap his speech bubble to hear a line again. Use the speaker on the card for his voice or the speaker at the top of the page for all kitchen sounds. If the first greeting is silent, tap the bubble to let the browser play it. To repeat the tour later, open **Help & recipe credits** at the bottom of the page and choose **Take a tour with Biscuit**.
 
 Tap the fish beside Search, then tap where you want to drop the treat. With a keyboard, press Enter on the fish twice to call Biscuit to the middle of the page. Escape puts the treat away.
 

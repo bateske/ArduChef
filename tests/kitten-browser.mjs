@@ -27,8 +27,7 @@ async function visit({phone=false,webgl=true,viewport={width:1366,height:920}}={
     Object.defineProperty(navigator,'serial',{value:undefined});
     // Inspect the browser's real contextmenu event after dispatch.
     document.addEventListener('contextmenu',e=>{window.latestMenu=e;},true);
-    // The greeting can finish springing in before the first model load.
-    // Observe its animation on insertion without changing the timing.
+    // Observe the card's animation on insertion without changing the timing.
     const entry=new MutationObserver(()=>{
       const card=document.getElementById('tourCard');
       if(card?.dataset.step==='hi'){
@@ -100,10 +99,11 @@ async function step(page,id) {
 
 async function introduction(page,renderer) {
   await step(page,'hi');
-  assert.ok(await page.evaluate(()=>window.greetingAnimated),'Greeting did not spring into view');
+  assert.ok(await page.evaluate(()=>window.greetingAnimated),'Greeting did not ease into view');
   await page.waitForSelector('#biscuit[data-renderer="'+renderer+'"]',{state:'attached'});
   assert.equal(await page.locator('#biscuitCanvas').evaluate(el=>getComputedStyle(el).pointerEvents),'none');
   await state(page,'tour');
+  await page.waitForSelector('#tourRepeat');
   await page.waitForSelector('#biscuitHit');
   assert.match(await page.textContent('#tourCard'),/Biscuit/i);
   if(renderer==='webgl'){
@@ -114,6 +114,49 @@ async function introduction(page,renderer) {
     await page.waitForSelector('#biscuitPoster');
     await page.locator('#biscuitPoster').evaluate(el=>el.decode());
   }
+}
+
+async function unhurried() {
+  // A first visit starts with the recipe alone. Biscuit waits for a quiet
+  // moment, runs in from beyond the edge, and speaks once he has arrived.
+  const page=await visit();
+  assert.ok(await page.locator('#tourCard').isHidden(),'Greeting did not wait');
+  assert.equal(await saved(page),null);
+  await page.waitForTimeout(1500);
+  assert.ok(await page.locator('#tourCard').isHidden(),'Greeting came too soon');
+  await click(page,'search');
+  await page.locator('#query').pressSequentially('rice');
+  await page.waitForTimeout(4500);
+  assert.ok(await page.locator('#tourCard').isHidden(),'Greeting interrupted a search');
+  assert.equal(await page.inputValue('#query'),'rice');
+  await page.evaluate(()=>{
+    const probe=window.entryProbe={path:[],early:false};
+    const hit=document.querySelector('#biscuitHit'),bubble=document.querySelector('#tourRepeat');
+    function sample(){
+      const box=hit.getBoundingClientRect();
+      if(box.width){
+        probe.path.push(box.x+box.width/2);
+        if(bubble.checkVisibility({visibilityProperty:true})){
+          probe.early=box.x+box.width/2<innerWidth*.45;
+          return;
+        }
+      }
+      requestAnimationFrame(sample);
+    }
+    sample();
+  });
+  await click(page,'close');
+  await page.waitForSelector('#tourCard[data-step="hi"]');
+  await page.waitForSelector('#tourRepeat');
+  const {path,early}=await page.evaluate(()=>window.entryProbe);
+  assert.ok(path[0]<0,'Biscuit did not start offscreen');
+  assert.ok(path.filter(x=>x>0).length>8,'Biscuit did not run in');
+  assert.ok(path.every((x,i)=>!i||x>=path[i-1]-1),'Biscuit doubled back');
+  assert.ok(!early,'Biscuit spoke before he arrived');
+  assert.equal(await saved(page),'seen');
+  await click(page,'tourSkip');
+  await state(page,'away');
+  await page.close();
 }
 
 async function voiceClips(page) {
@@ -492,6 +535,8 @@ async function phone(width,height,label,webgl) {
 }
 
 try {
+  await unhurried();
+  console.log('The greeting waited its turn and Biscuit ran in.');
   await phone(932,430,'wide-phone',false);
   await phone(780,360,'landscape',false);
   assert.deepEqual(errors,[]);

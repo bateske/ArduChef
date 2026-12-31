@@ -103,6 +103,7 @@ export function initTour(play,discover) {
   let stroke=0,petUntil=0,wakes=0,zoom=0,nap=0,grab=null,hunger=0,game=null;
   let speed=0,swat=0,lift=0,targetPoint=0,armedFrom='away';
   let found=0,nextPeek=0,peekSide=0;
+  let greeting=0,visiting=false,ready=false;
   const W=()=>host.clientWidth,H=()=>host.clientHeight;
   // offsetTop follows the footer and safe area, ignoring the sliding transform.
   const bottom=()=>toys.offsetTop-10;
@@ -175,16 +176,25 @@ export function initTour(play,discover) {
     poster.src=asset('biscuit/poster.webp');poster.hidden=!visible;
   }
   canvas.addEventListener('webglcontextlost',fallback);
+  function load(){
+    if(loaded)return;
+    loaded=true;
+    poster.src=asset('biscuit/poster.webp');
+    createKitten(canvas).then(render=>{
+      draw=render;host.dataset.renderer='webgl';
+      if(!visible){
+        // Compile his shaders on one unseen frame, so his first steps on
+        // the page are not spent waiting for the graphics card.
+        canvas.hidden=false;
+        draw({t:0,x:-600,y:300,size:200,still:true});
+      }
+      request();
+    }).catch(fallback).finally(()=>{ready=true;});
+  }
   function welcome(){
     visible=true;
     hit.hidden=shadow.hidden=false;
-    if(!loaded){
-      loaded=true;
-      poster.src=asset('biscuit/poster.webp');
-      createKitten(canvas).then(render=>{
-        draw=render;host.dataset.renderer='webgl';request();
-      }).catch(fallback);
-    }
+    load();
     request();
   }
   function mutedUI(){
@@ -229,6 +239,23 @@ export function initTour(play,discover) {
       x=X;y=Y;size=S;move=null;done?.();return;
     }
     move={x,y,size,X,Y,S,begin:performance.now(),duration,done,jump,length};
+  }
+  // Biscuit runs in from the left to the place layout() chose for him. When
+  // the card has open floor beside it, he hops up onto its edge on the way.
+  function arrive(done){
+    const X=x,Y=y,S=size,edge=card.offsetLeft;
+    const climb=Math.abs(Y-card.offsetTop)<S*.2&&edge>S*.7;
+    x=-S*.75;
+    if(climb)y=Y+S*.48;
+    yaw=1.18;speed=1;started=-10000;
+    const length=X-x;
+    journey(X,Y,S,clamp(length*1.6,1050,1750),done);
+    if(!move)return;
+    move.enter=true;move.asked=move.begin;move.begin+=330;
+    if(climb){
+      move.leap=(edge-S*.3-x)/length;
+      move.land=Math.min(.97,move.leap+S*.72/length);
+    }
   }
   // Leave a real hole in the shade around the live control. On phones the
   // recipe scrolls under the tour. Fixed navigation stays exactly where it is.
@@ -291,15 +318,25 @@ export function initTour(play,discover) {
     bubble.style.setProperty('--tip',clamp(X-bx,24,bw-24)+'px');
     bubble.classList.toggle('below',below);
     eyes(spotlight?b.left+b.width/2:X,spotlight?b.top+b.height/2:Y-S*.53);
+    if(!run&&move?.enter){move.X=X;move.Y=Y;move.S=S;return;}
     if(!run&&move&&Math.abs(move.X-X)<1&&Math.abs(move.Y-Y)<1&&Math.abs(move.S-S)<1)return;
     const duration=run?clamp(Math.hypot(X-x,Y-y)*.93,370,860):0;
     journey(X,Y,S,duration,null,run?.085:0);
   }
-  function step(n){
-    const [id,target,title,body,line]=lessons[n];
+  function lips(){
     if(!mouths.hi)fetch(asset('biscuit/say/mouths.json')).then(r=>r.json()).then(v=>mouths=v).catch(()=>{});
+  }
+  // A greeting that arrives by itself leaves the reader's page and scroll
+  // position alone. The tour opens the recipe page once they say yes.
+  function step(n,greet=false){
+    const [id,,title,body,line]=lessons[n];
+    clearTimeout(greeting);
+    lips();
     const entry=card.hidden,bye=id==='bye';
-    if(entry||$('picker').hidden||$('recipe').hidden){discover();window.scrollTo(0,0);}
+    if(greet)visiting=true;
+    else if(entry||visiting||$('picker').hidden||$('recipe').hidden){
+      visiting=false;discover();window.scrollTo(0,0);
+    }
     index=n;
     state(bye?'bye':'tour');
     card.hidden=bubble.hidden=false;
@@ -317,24 +354,44 @@ export function initTour(play,discover) {
     mutedUI();
     layout(true,!entry);
     welcome();
-    if(entry)started=performance.now();
-    if(!reduce.matches){
+    for(const el of [card,bubble])el.getAnimations().forEach(a=>a.cancel());
+    bubble.style.visibility='';
+    if(entry){
+      // Loading here, inside the click that asked for a replay, also lets
+      // Safari play the line once he has finished running in.
+      audio.src=asset('biscuit/say/'+id+'.mp3');audio.load();
+      if(!reduce.matches){
+        const ease='cubic-bezier(.16,1,.3,1)';
+        $('tourGlow').animate([{opacity:0},{opacity:1}],{duration:900,easing:'ease-out'});
+        card.animate([{transform:'translateY(46px) scale(.965)',opacity:0},{transform:'none',opacity:1}],
+          {duration:1000,easing:ease});
+        bubble.style.visibility='hidden';
+        $('sugarStars').hidden=true;
+      }
+      arrive(()=>{
+        since=Date.now();
+        bubble.style.visibility='';
+        $('sugarStars').hidden=false;
+        if(!reduce.matches)bubble.animate([{transform:'translateY(12px) scale(.86)',opacity:0},{transform:'none',opacity:1}],
+          {duration:460,easing:'cubic-bezier(.2,1.25,.4,1)'});
+        say();
+      });
+    }else if(!reduce.matches){
       for(const el of [card,bubble]) {
-        el.getAnimations().forEach(a=>a.cancel());
         el.animate([{transform:'translateY(28px) scale(.58)',opacity:0},
           {transform:'translateY(-6px) scale(1.045)',opacity:1,offset:.60},
           {transform:'translateY(2px) scale(.981)',offset:.82},
-          {transform:'none',opacity:1}],{duration:entry?590:340,delay:el===bubble&&!entry?240:0,fill:'backwards'});
+          {transform:'none',opacity:1}],{duration:340,delay:el===bubble?240:0,fill:'backwards'});
       }
     }
     (bye?$('tourSkip'):$('tourNext')).focus({preventScroll:true});
-    say();
+    if(!entry)say();
     if(bye){remember(key,'done');goodbye=Date.now()+5600;}
   }
   function finish(skip=false){
     audio.pause();remember(key,'done');
     card.hidden=bubble.hidden=ring.hidden=$('tourGlow').hidden=true;
-    window.scrollTo(0,0);
+    if(!visiting)window.scrollTo(0,0);
     $('sugarStars').hidden=true;
     if(skip||reduce.matches)state('away');
     else{
@@ -605,12 +662,23 @@ export function initTour(play,discover) {
     if(game)gameTick(dt,now);
     let arc=0,run=0;
     if(move){
-      const m=move,u=clamp((ms-m.begin)/m.duration,0,1);
-      const eased=u*u*(3-2*u);
-      arc=Math.sin(Math.PI*u);
-      run=clamp(arc*2,0,1);
-      lift=arc*m.jump;
-      x=mix(m.x,m.X,eased);y=mix(m.y,m.Y,eased);
+      const m=move;
+      // On a slow connection he waits offstage for his coat.
+      if(m.enter&&!ready&&ms-m.asked<4000)m.begin=ms+60;
+      const u=clamp((ms-m.begin)/m.duration,0,1);
+      let eased=u*u*(3-2*u),rise=eased;
+      if(m.enter){
+        // Already at full speed as he comes into view, then a gentle stop.
+        eased=1.5*u-.5*u*u*u;
+        const k=m.leap?clamp((eased-m.leap)/(m.land-m.leap),0,1):1;
+        rise=k*k*(3-2*k);
+        arc=Math.sin(Math.PI*k);run=clamp((1-u)*6,0,1);lift=arc*.17;
+      }else{
+        arc=Math.sin(Math.PI*u);
+        run=clamp(arc*2,0,1);
+        lift=arc*m.jump;
+      }
+      x=mix(m.x,m.X,eased);y=mix(m.y,m.Y,rise);
       size=mix(m.size,m.S,eased);
       if(u>=1){move=null;m.done?.();}
     }else lift=0;
@@ -681,7 +749,23 @@ export function initTour(play,discover) {
   state('away');
   initPointer(look,play);
   if(!read(key)){
-    step(0);
-    remember(key,'seen');
+    // Let the page settle and the cook look around before Biscuit drops in.
+    // The beat only counts while the page is on screen, and he never cuts in
+    // on a click, a scroll, some typing, an open window or a treat.
+    let waited=0,touched=-Infinity;
+    const busy=()=>{touched=performance.now();};
+    const signs=['pointerdown','keydown','wheel','touchmove','scroll'];
+    for(const type of signs)document.addEventListener(type,busy,{passive:true,capture:true});
+    const wait=()=>{
+      if(!document.hidden)waited+=150;
+      if(waited>=900){load();lips();}
+      if(waited>=3600&&(ready||waited>=8000)&&!document.hidden&&stage==='away'&&
+          performance.now()-touched>1300&&!document.querySelector('dialog[open]')&&
+          !document.activeElement?.matches('input,textarea,select')){
+        for(const type of signs)document.removeEventListener(type,busy,{capture:true});
+        step(0,true);remember(key,'seen');
+      }else greeting=setTimeout(wait,150);
+    };
+    greeting=setTimeout(wait,150);
   }
 }

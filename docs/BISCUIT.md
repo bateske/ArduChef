@@ -42,6 +42,6 @@ Biscuit follows the shadow, waits for the ball to come within reach and bats it 
 
 See the [recordings and script](VOICE.md) for the eight clips. The jaw follows a volume sample every 40 milliseconds. Each speech bubble doubles as a play button. A refused autoplay request leaves the line on screen.
 
-The first visit sets `ArduChef.tour.v1` in local storage. Skip or finish sets it to `done`. Use the curved arrow in Biscuit’s tray or **Help & recipe credits** to replay the tour without affecting any saved recipes. `ArduChef.voice` remembers whether Biscuit can speak. The kitchen sound switch mutes him too.
+On a first visit the greeting waits about four seconds, then for a pause in clicking, scrolling and typing. His model loads during the wait so that he can run in smoothly. The greeting sets `ArduChef.tour.v1` in local storage. Skip or finish sets it to `done`. Use the curved arrow in Biscuit’s tray or **Help & recipe credits** to replay the tour without affecting any saved recipes. `ArduChef.voice` remembers whether Biscuit can speak. The kitchen sound switch mutes him too.
 
 The [browser checks](../tests/kitten-browser.mjs) exercise the interactive tour and games. [Build notes](../BUILDING.md#website) cover the standalone HTML, release checks and local Three.js dependency.
