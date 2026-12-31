@@ -8,58 +8,23 @@ const hot='button,a[href],summary,label,input[type="checkbox"],input[type="radio
 const clamp=(value,min,max)=>Math.min(max,Math.max(min,value));
 const random=(min,max)=>min+Math.random()*(max-min);
 
-// Read only the one local illustration pixel under the pointer. CSS surfaces
-// use their own solid paint or their gradient stops, including pressed states.
-function dyeAt(target,x,y) {
-  if(target instanceof HTMLImageElement && target.complete&&target.naturalWidth){
-    const r=target.getBoundingClientRect(),w=target.naturalWidth,h=target.naturalHeight;
-    const fit=getComputedStyle(target).objectFit;
-    const scale=fit==='cover'?Math.max(r.width/w,r.height/h):Math.min(r.width/w,r.height/h);
-    const u=(x-r.left-r.width/2)/scale+w/2,v=(y-r.top-r.height/2)/scale+h/2;
-    if(u>=0&&u<w&&v>=0&&v<h){
-      try{
-        const square=document.createElement('canvas');
-        square.width=square.height=1;
-        const sample=square.getContext('2d');
-        sample.drawImage(target,Math.floor(u),Math.floor(v),1,1,0,0,1,1);
-        const [r,g,b,a]=sample.getImageData(0,0,1,1).data;
-        if(a>112)return 'rgb('+r+','+g+','+b+')';
-      }catch{/* A restricted image still has a CSS surface. */}
-    }
-  }
-  if(target.closest('#biscuitHit'))return '#ffb973';
-  for(let node=target;node;node=node.parentElement){
-    const style=getComputedStyle(node);
-    const stops=(style.backgroundImage.match(/rgb\([^)]+\)/g)||[]);
-    if(stops.length) {
-      const r=node.getBoundingClientRect();
-      const t=clamp((y-r.top)/Math.max(1,r.height),0,1);
-      const k=t*(stops.length-1),i=Math.floor(k);
-      const a=stops[i].match(/\d+/g),b=stops[Math.ceil(k)].match(/\d+/g);
-      return 'rgb('+a.map((v,j)=>Math.round(+v+(b[j]-v)*(k-i))).join(',')+')';
-    }
-    if(style.backgroundColor!=='rgba(0, 0, 0, 0)'&&style.backgroundColor!=='transparent')return style.backgroundColor;
-    if(node.matches(hot+',h1,h2,h3'))return style.color;
-  }
-  return '#ffd691';
-}
-
+// Little drops of icing, white with a red outline like the chef hat. They
+// look the same on every surface, so they never read as a spill.
 function splash(layer,target,x,y){
-  const dye=dyeAt(target,x,y);
   const count=1+Math.floor(Math.random()*3);
   const rim=target.closest('button,summary,.line')?.getBoundingClientRect();
-  // Start just inside a button's lip so jam of the same color shows up
-  // against the paper beyond it. Keep large pictures anchored to the tap.
+  // Start just inside a button's lip so the drops stand out against
+  // the paper beyond it. Keep large pictures anchored to the tap.
   const lip=rim&&rim.height<92&&rim.top>25?clamp(y-rim.top-5,0,28):0;
   const centre=x<40?1:x>innerWidth-40?-1:random(-.56,.09);
   for(let i=0;i<count;i++){
     const angle=centre+(i-(count-1)/2)*.65+random(-.13,.13)+(y<30?Math.PI:0);
     const distance=random(21,33),dx=Math.sin(angle)*distance,dy=-Math.cos(angle)*distance;
     const drop=document.createElementNS('http://www.w3.org/2000/svg','svg');
-    drop.classList.add('jamDrop');
-    drop.setAttribute('viewBox','0 0 12 21');
-    drop.style.cssText='color:'+dye+';left:'+x+'px;top:'+(y-lip)+'px;width:'+random(7.5,11.5)+'px';
-    drop.innerHTML='<path fill="currentColor" stroke="#88351345" d="M6 20C5 15 1 12 1 7a5 5 0 0 1 10-1c1 5-3 9-5 14Z"/><path stroke="#fff" stroke-linecap="round" stroke-width="1.6" fill="none" d="M3.3 7Q3.1 4.8 5 4"/>';
+    drop.classList.add('icingDrop');
+    drop.setAttribute('viewBox','-1.5 -1.5 15 24');
+    drop.style.cssText='left:'+x+'px;top:'+(y-lip)+'px;width:'+random(13,17.5)+'px';
+    drop.innerHTML='<path fill="#fffdf6" stroke="#d81f13" stroke-width="2.6" stroke-linejoin="round" d="M6 20C5 15 1 12 1 7a5 5 0 0 1 10-1c1 5-3 9-5 14Z"/>';
     layer.append(drop);
     const key=(at,lift,sx,sy,opacity)=>({
       transform:'translate(-50%,-50%) translate('+dx*at+'px,'+(dy*at+lift)+'px) rotate('+angle+'rad) scale('+sx+','+sy+')',opacity

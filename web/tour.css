@@ -154,7 +154,7 @@ body.gloved,body.gloved *,body.gloved *:hover,body.gloved dialog::backdrop{curso
 #gloveLayer,#gloveLayer *,#gloveLayer::backdrop{pointer-events:none}
 #gloveLayer::backdrop{background:transparent}
 #gloveCanvas{position:absolute;left:0;top:0;width:156px;height:156px;filter:drop-shadow(0 2px 1.3px #4b170c50) drop-shadow(0 4px 4px #843d232e);will-change:transform}
-.jamDrop{display:block;position:absolute;height:auto;filter:drop-shadow(0 1px 1px #87311040);will-change:transform}
+.icingDrop{display:block;position:absolute;height:auto;filter:drop-shadow(0 1px 1px #87311040);will-change:transform}
 #snapMarks{position:absolute;margin:-3px 0 0 -3px;width:5px;height:5px;filter:drop-shadow(0 1px 2px #8c3d1538)}
 #snapMarks:before,#snapMarks:after{content:"";position:absolute;width:4px;height:12px;background:#ffab15;border:1px solid #fff6d9;border-radius:60%;transform-origin:50% 30px;top:-29px;transform:rotate(-42deg)}
 #snapMarks:after{transform:rotate(10deg);height:9px}

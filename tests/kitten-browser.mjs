@@ -372,12 +372,12 @@ async function glove(page) {
   await cursor(page,false);
   await page.locator('#library').hover();
   await cursor(page,true);
-  const drops='#gloveLayer .jamDrop';
+  const drops='#gloveLayer .icingDrop';
   await page.waitForSelector(drops,{state:'detached'});
   await click(page,'library');
   await page.waitForSelector(drops,{state:'attached'});
   const count=await page.locator(drops).count();
-  assert.ok(count>=1&&count<=3,'Expected 1–3 jam drops per click, saw '+count);
+  assert.ok(count>=1&&count<=3,'Expected 1–3 icing drops per click, saw '+count);
   await page.locator('#filter').hover();
   await cursor(page,false);
   await rightClick(page,'#filter',false);
@@ -558,7 +558,7 @@ async function desktop() {
   await click(page,'yarn');
   await state(page,'play');
   await replayFromTray(page);
-  console.log('Glove, jam, snapping, native context menus and reduced motion passed.');
+  console.log('Glove, icing, snapping, native context menus and reduced motion passed.');
   await page.close();
 }
 async function landscape() {
